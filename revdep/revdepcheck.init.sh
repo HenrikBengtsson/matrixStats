@@ -11,20 +11,33 @@ false && R --quiet --no-save <<EOF
     message("TeX root: ", tinytex::tinytex_root())
     tinytex::tlmgr_update()
 
+    tinytex::tlmgr_install(c("xy" ,"underscore", "bbm"))
+
     # Other R packages
     tinytex::tlmgr_install(c(
+     "adjustbox",
+     "appendix",
      "bbm",
+     "bbm-macros",
      "breakurl",
      "cite",
+     "collectbox",
      "comment",
      "listings",
      "mathabx",
      "nameref",
+     "pdfcol",
      "relsize",
      "sectsty",
+     "subfig",
+     "tcolorbox",
+     "tikzfill",
      "tocbibind",
+     "tocloft",
+     "underscore",
      "units",
-     "vmargin"
+     "vmargin",
+     "xypic"
     ))
 EOF
 

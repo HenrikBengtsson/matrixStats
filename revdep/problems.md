@@ -572,46 +572,6 @@ Run `revdepcheck::revdep_details(, "bumphunter")` for more info
        bootstraps
      ```
 
-# CARBayesST (4.0)
-
-* GitHub: <https://github.com/duncanplee/CARBayesST>
-* Email: <mailto:Duncan.Lee@glasgow.ac.uk>
-* GitHub mirror: <https://github.com/cran/CARBayesST>
-
-Run `revdepcheck::revdep_details(, "CARBayesST")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     if this sub-graph count seems unexpected, try increasing the snap argument.
-     Warning in poly2nb(GGHB.IZ, row.names = GGHB.IZ$IZ) :
-       neighbour object has 2 sub-graphs;
-     if this sub-graph count seems unexpected, try increasing the snap argument.
-     Error: processing vignette 'CARBayesST.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'CARBayesST.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `listings.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.11 ^^M
-             
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘CARBayesST.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘CARBayesST.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 # CATALYST (1.38.0)
 
 * GitHub: <https://github.com/HelenaLC/CATALYST>
@@ -799,44 +759,6 @@ Run `revdepcheck::revdep_details(, "cliqueMS")` for more info
        Obsolete C++11 standard request will be ignored
      ```
 
-# Clomial (1.50.0)
-
-* Email: <mailto:zare@u.washington.edu>
-
-Run `revdepcheck::revdep_details(, "Clomial")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-       Use c() or as.vector() instead.
-     Warning in (Rj - Xj)/(1 - piBinom) :
-       Recycling array of length 1 in vector-array arithmetic is deprecated.
-       Use c() or as.vector() instead.
-     Error: processing vignette 'Clonal_decomposition_by_Clomial.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'Clonal_decomposition_by_Clomial.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `cite.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.15 ^^M
-             
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘Clonal_decomposition_by_Clomial.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘Clonal_decomposition_by_Clomial.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 # clusterExperiment (2.34.0)
 
 * GitHub: <https://github.com/epurdom/clusterExperiment>
@@ -913,45 +835,6 @@ Run `revdepcheck::revdep_details(, "cmapR")` for more info
      ```
      Found the following files/directories:
        ‘dataset_n272x978.gct’ ‘dataset_n272x978.gctx’
-     ```
-
-# cna (4.1.0)
-
-* Email: <mailto:mathias.ambuehl@consultag.ch>
-* GitHub mirror: <https://github.com/cran/cna>
-
-Run `revdepcheck::revdep_details(, "cna")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     --- re-building ‘cna.Rnw’ using Sweave
-     Registered S3 method overwritten by 'cna':
-       method          from
-       some.data.frame car 
-     Error: processing vignette 'cna.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'cna.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `nicefrac.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.13 \usepackage
-                     {float}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building 'cna.Rnw'
-     
-     SUMMARY: processing the following file failed:
-       'cna.Rnw'
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # coin (1.4-6)
@@ -1154,34 +1037,6 @@ Run `revdepcheck::revdep_details(, "condiments")` for more info
 Run `revdepcheck::revdep_details(, "consensus")` for more info
 
 ## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘consensus.Rnw’ using knitr
-     Error: processing vignette 'consensus.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'consensus.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `breakurl.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.55 \usepackage
-                     {amsmath}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘consensus.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘consensus.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
      ```
@@ -1388,7 +1243,7 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
        Error in crlmm(cels[c(1, 1, 2)]) : sample identifiers are not unique
        
        
-       RUNIT TEST PROTOCOL -- Tue Dec  1 06:23:49 2026 
+       RUNIT TEST PROTOCOL -- Mon Dec  7 10:08:14 2026 
        *********************************************** 
        Number of test functions: 3 
        Number of errors: 1 
@@ -1412,10 +1267,10 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
 *   checking re-building of vignette outputs ... ERROR
      ```
      ...
-     LaTeX2e <2026-06-01>
-     L3 programming layer <2026-09-09>
+     LaTeX2e <2026-11-01>
+     L3 programming layer <2026-11-26>
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/article.cls
-     Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+     Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/share/texmf/tex/latex/Sweave.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/fontenc.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
      No file genotyping.aux.
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/grfext/grfext.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg)))
@@ -1896,36 +1751,6 @@ Run `revdepcheck::revdep_details(, "DepecheR")` for more info
 Run `revdepcheck::revdep_details(, "DEqMS")` for more info
 
 ## In both
-
-*   checking examples ... ERROR
-     ```
-     ...
-         mapply, match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
-         rank, rbind, rownames, sapply, saveRDS, scale, sequence, table,
-         tapply, transform, unique, unsplit, which.max, which.min
-     
-     Loading required package: AnnotationHub
-     Loading required package: BiocFileCache
-     Loading required package: dbplyr
-     
-     Attaching package: ‘dbplyr’
-     
-     The following objects are masked from ‘package:dplyr’:
-     
-         ident, sql, sql_escape_ident, sql_escape_string
-     
-     Warning: replacing previous import ‘BiocGenerics::version’ by ‘BiocManager::version’ when loading ‘AnnotationHub’
-     > eh = ExperimentHub(localHub=TRUE)
-     Using 'localHub=TRUE'
-       If offline, please also see BiocManager vignette section on offline use
-     > query(eh, "DEqMS")
-     ExperimentHub with 0 records
-     # snapshotDate(): 2026-11-16
-     > dat.psm = eh[["EH1663"]]
-     Error: File not previously downloaded.
-       Run with 'localHub=FALSE'
-     Execution halted
-     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
      ```
@@ -2747,34 +2572,6 @@ Run `revdepcheck::revdep_details(, "flowCore")` for more info
      See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
      ```
 
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘HowTo-flowCore.Rnw’ using knitr
-     Error: processing vignette 'HowTo-flowCore.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'HowTo-flowCore.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `comment.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.65 \usepackage
-                     {graphicx}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘HowTo-flowCore.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘HowTo-flowCore.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 *   checking dependencies in R code ... NOTE
      ```
      Namespace in Imports field not imported from: ‘Rcpp’
@@ -3009,34 +2806,6 @@ Run `revdepcheck::revdep_details(, "footBayes")` for more info
 Run `revdepcheck::revdep_details(, "FRASER")` for more info
 
 ## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘FRASER.Rnw’ using knitr
-     Error: processing vignette 'FRASER.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'FRASER.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `tocbibind.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.47 ^^M
-             
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘FRASER.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘FRASER.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
      ```
@@ -3630,7 +3399,7 @@ Run `revdepcheck::revdep_details(, "hermes")` for more info
        Expected `normalize(hermes_data)` to run silently.
        Actual noise: messages.
        
-       [ FAIL 17 | WARN 5 | SKIP 15 | PASS 739 ]
+       [ FAIL 20 | WARN 7 | SKIP 15 | PASS 736 ]
        Error:
        ! Test failures.
        Execution halted
@@ -3644,57 +3413,27 @@ Run `revdepcheck::revdep_details(, "hipathia")` for more info
 
 ## Newly fixed
 
-*   checking tests ...
-     ```
-     ...
-       [1] "try-error"
-       attr(,"condition")
-       <simpleError in download.file(url = URLencode(file$download), destfile = target_file,     quiet = quiet, mode = "wb"): cannot open URL 'https://zenodo.org/api/records/18268423/files/xref_hsa_v3.rda/content'>
-       [zen4R][ERROR] Error while downloading file 'xref_hsa_v3.rda' (size: 4.1 MiB): Error in download.file(url = URLencode(file$download), destfile = target_file,  : 
-         cannot open URL 'https://zenodo.org/api/records/18268423/files/xref_hsa_v3.rda/content'
-       
-       [zen4R][ERROR] File download failed!
-       Saving _problems/test-translate-matrix-8.R
-       [ FAIL 1 | WARN 3 | SKIP 0 | PASS 115 ]
-       
-       ══ Failed tests ════════════════════════════════════════════════════════════════
-       ── Error ('test-translate-matrix.R:8:1'): (code run outside of `test_that()`) ──
-       Error in `readChar(con, 5L, useBytes = TRUE)`: cannot open the connection
-       Backtrace:
-           ▆
-        1. └─hipathia:::translate_matrix(brca_data, "hsa") at test-translate-matrix.R:8:1
-        2.   └─hipathia:::load_xref(species) at hipathia/R/utils.R:129:5
-        3.     └─hipathia:::get_file(file) at hipathia/R/load.R:134:5
-        4.       └─base::load(file.path(filepath, file)) at hipathia/R/load.R:42:3
-        5.         └─base::readChar(con, 5L, useBytes = TRUE)
-       
-       [ FAIL 1 | WARN 3 | SKIP 0 | PASS 115 ]
-       Error:
-       ! Test failures.
-       Execution halted
-     ```
-
 *   checking re-building of vignette outputs ... ERROR
      ```
      ...
-     Quitting from hipathia-vignette.Rmd:239-242 [unnamed-chunk-7]
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      <error/rlang_error>
-     Error in `readChar()`:
-     ! cannot open the connection
+     Error in `initialize()`:
+     ! Failed to create server
      ---
      Backtrace:
          x
-      1. \-hipathia::translate_data(brca_data, "hsa")
-      2.   \-hipathia:::translate_matrix(mat, species) at hipathia/R/utils.R:103:5
-      3.     \-hipathia:::load_xref(species) at hipathia/R/utils.R:129:5
-      4.       \-hipathia:::get_file(file) at hipathia/R/load.R:134:5
-      5.         \-base::load(file.path(filepath, file)) at hipathia/R/load.R:42:3
-      6.           \-base::readChar(con, 5L, useBytes = TRUE)
+      1. \-hipathia::visualize_report(report_colors)
+      2.   \-servr::httd(...) at hipathia/R/save.R:749:5
+      3.     \-servr::create_server(dir, ..., handler = serve_dir(dir, response))
+      4.       \-res$start_server(app)
+      5.         \-httpuv::startServer(host, port, app)
+      6.           \-WebServer$new(host, port, app, quiet)
+      7.             \-httpuv (local) initialize(...)
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      
      Error: processing vignette 'hipathia-vignette.Rmd' failed with diagnostics:
-     cannot open the connection
+     Failed to create server
      --- failed re-building ‘hipathia-vignette.Rmd’
      
      SUMMARY: processing the following file failed:
@@ -3705,25 +3444,6 @@ Run `revdepcheck::revdep_details(, "hipathia")` for more info
      ```
 
 ## In both
-
-*   checking examples ... ERROR
-     ```
-     Running examples in ‘hipathia-Ex.R’ failed
-     The error most likely occurred in:
-     
-     > ### Name: get_go_names
-     > ### Title: Tranlates GO IDs to GO names
-     > ### Aliases: get_go_names
-     > 
-     > ### ** Examples
-     > 
-     > data(go_vals)
-     > get_go_names(rownames(go_vals), "hsa")
-     Error: lexical error: invalid char in json text.
-                                            <html>  <head><title>504 Gatewa
-                          (right here) ------^
-     Execution halted
-     ```
 
 *   checking R code for possible problems ... NOTE
      ```
@@ -3858,41 +3578,13 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
 
 ## In both
 
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘irace-package.Rnw’ using knitr
-     Error: processing vignette 'irace-package.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'irace-package.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `relsize.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.78 \usepackage
-                     {fancyvrb}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘irace-package.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘irace-package.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid238731: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid238731.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid353704: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid353704.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -3903,9 +3595,9 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid238731: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid238731.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid353704: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid353704.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -4304,26 +3996,26 @@ Run `revdepcheck::revdep_details(, "MEAL")` for more info
 *   checking re-building of vignette outputs ... ERROR
      ```
      ...
+     
+     Quitting from caseExample.Rmd:106-109 [Manhattans]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      <error/rlang_error>
      Error in `data.frame()`:
      ! arguments imply differing number of rows: 0, 1
      ---
      Backtrace:
          ▆
-      1. ├─base::plot(resAdj, rid = "DiffMean", type = "manhattan", highlight = targetRange)
+      1. ├─base::plot(...)
       2. └─MultiDataSet::plot(...)
       3.   └─MultiDataSet (local) .local(x, y, ...)
       4.     └─qqman::manhattan(...)
       5.       └─base::data.frame(...)
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      
-     Error: processing vignette 'MEAL.Rmd' failed with diagnostics:
+     Error: processing vignette 'caseExample.Rmd' failed with diagnostics:
      arguments imply differing number of rows: 0, 1
-     --- failed re-building ‘MEAL.Rmd’
+     --- failed re-building ‘caseExample.Rmd’
      
-     sh: line 1: 131260 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/hb/Rtmp3zZiCG/working_dir/RtmpxGUe7N/file1d4ee69dca1d9' 2>&1 < '/scratch/hb/Rtmp3zZiCG/working_dir/RtmpxGUe7N/file1d4ee11f1a10a'
-     --- re-building ‘caseExample.Rmd’ using rmarkdown
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/caseExample_files/figure-html/Plot QQ 1-1.png" but not available.
      SUMMARY: processing the following files failed:
        ‘MEAL.Rmd’ ‘caseExample.Rmd’
      
@@ -4505,45 +4197,6 @@ Run `revdepcheck::revdep_details(, "MetabolicSurv")` for more info
      checkRd: (-1) CVLasoelacox.Rd:86-87: Lost braces in \itemize; \value handles \item{}{} directly
      ```
 
-# metagenomeSeq (1.56.0)
-
-* GitHub: <https://github.com/nosson/metagenomeSeq>
-* Email: <mailto:josephpaulson@gmail.com>
-
-Run `revdepcheck::revdep_details(, "metagenomeSeq")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘fitTimeSeries.Rnw’
-     
-     --- re-building ‘metagenomeSeq.Rnw’ using knitr
-     Error: processing vignette 'metagenomeSeq.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'metagenomeSeq.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `cite.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.59 \geometry
-                   {hmargin=2.5cm, vmargin=2.5cm}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘metagenomeSeq.Rnw’
-     
-     SUMMARY: processing the following files failed:
-       ‘fitTimeSeries.Rnw’ ‘metagenomeSeq.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 # methrix (1.28.0)
 
 * GitHub: <https://github.com/CompEpigen/methrix>
@@ -4583,13 +4236,16 @@ Run `revdepcheck::revdep_details(, "methrix")` for more info
 
 Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
 
-## In both
+## Newly broken
 
 *   checking re-building of vignette outputs ... ERROR
      ```
      ...
-     Error in `req_perform()`:
-     ! HTTP 504 Gateway Timeout.
+     Quitting from methylationArrayAnalysis.Rmd:459-464 [figure10]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `.getAttributes()`:
+     ! biomaRt error: looks like we're connecting to incompatible version of BioMart.
      ---
      Backtrace:
          ▆
@@ -4598,14 +4254,11 @@ Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
       3.   │ └─base::withCallingHandlers(...)
       4.   └─biomaRt::useEnsembl(...)
       5.     └─biomaRt::useDataset(mart = mart, dataset = dataset, verbose = verbose)
-      6.       └─biomaRt:::checkDataset(dataset = dataset, mart = mart, useCache = useCache)
-      7.         └─biomaRt:::.listDatasets(mart, sort = FALSE, useCache = useCache)
-      8.           └─biomaRt:::bmRequest(...)
-      9.             └─httr2::req_perform(request)
+      6.       └─biomaRt:::.getAttributes(mart, verbose = verbose, useCache = useCache)
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      
      Error: processing vignette 'methylationArrayAnalysis.Rmd' failed with diagnostics:
-     HTTP 504 Gateway Timeout.
+     biomaRt error: looks like we're connecting to incompatible version of BioMart.
      --- failed re-building ‘methylationArrayAnalysis.Rmd’
      
      SUMMARY: processing the following file failed:
@@ -4614,6 +4267,26 @@ Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
      Error: Vignette re-building failed.
      Execution halted
      ```
+
+## Newly fixed
+
+*   checking re-building of vignette outputs ...sh: line 1: 3479506 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/RtmpHr81DO/file347b0f7fc51fcf'
+     ```
+      ERROR
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘methylationArrayAnalysis.Rmd’ using rmarkdown
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure2-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure3-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure4-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure5-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure6-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure7-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure8-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure9-1.png" but not available.
+     ```
+
+## In both
 
 *   checking whether package ‘methylationArrayAnalysis’ can be installed ... WARNING
      ```
@@ -4997,34 +4670,6 @@ Run `revdepcheck::revdep_details(, "monocle")` for more info
 
 ## In both
 
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘monocle-vignette.Rnw’ using knitr
-     Error: processing vignette 'monocle-vignette.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'monocle-vignette.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `nameref.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.128 \RequirePackage{nameref}[2012/07/28]
-                                               ^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘monocle-vignette.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘monocle-vignette.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 *   checking dependencies in R code ... NOTE
      ```
      Namespaces in Imports field not imported from:
@@ -5242,45 +4887,6 @@ Run `revdepcheck::revdep_details(, "msqrob2")` for more info
      Execution halted
      ```
 
-# MultiBD (1.0.2)
-
-* Email: <mailto:msuchard@ucla.edu>
-* GitHub mirror: <https://github.com/cran/MultiBD>
-
-Run `revdepcheck::revdep_details(, "MultiBD")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     Running 'texi2dvi' on 'SIRtrans.tex' failed.
-     LaTeX errors:
-     ! Font T1/pplx/m/n/12=pplr9e at 12.0pt not loadable: Metric (TFM) file not found.
-     <to be read again> 
-                        relax 
-     l.116 ...\familydefault\seriesdefault\shapedefault
-                                                       
-     ! LaTeX Error: File `bbm.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.75 \usepackage
-                     {amsmath}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘SIRtrans.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘SIRtrans.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 # muscat (1.27.4)
 
 * GitHub: <https://github.com/HelenaLC/muscat>
@@ -5450,36 +5056,6 @@ Run `revdepcheck::revdep_details(, "NanoStringDiff")` for more info
      All user-level objects in a package should have documentation entries.
      See chapter ‘Writing R documentation files’ in the ‘Writing R
      Extensions’ manual.
-     ```
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-         Vignettes contain introductory material; view with
-         'browseVignettes()'. To cite Bioconductor, see
-         'citation("Biobase")', and for packages 'citation("pkgname")'.
-     
-     Error: processing vignette 'NanoStringDiff.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'NanoStringDiff.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `sectsty.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.37 \sectionfont
-                      {\sffamily\bfseries\color{BiocBlue}\sectionrule{0pt}{0pt}{-...
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘NanoStringDiff.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘NanoStringDiff.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 *   checking Rd contents ... NOTE
@@ -5896,36 +5472,6 @@ Run `revdepcheck::revdep_details(, "OUTRIDER")` for more info
 
 ## In both
 
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     The magick package is required to crop "figure/visualization2-1.png" but not available.
-     The magick package is required to crop "figure/visualization3-1.png" but not available.
-     The magick package is required to crop "figure/visualization4-1.png" but not available.
-     The magick package is required to crop "figure/visualizationSigLevels-1.png" but not available.
-     Error: processing vignette 'OUTRIDER.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'OUTRIDER.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `tocbibind.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.45 ^^M
-             
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘OUTRIDER.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘OUTRIDER.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 *   checking DESCRIPTION meta-information ... NOTE
      ```
      License components which are templates and need '+ file LICENSE':
@@ -6123,44 +5669,6 @@ Run `revdepcheck::revdep_details(, "PepsNMR")` for more info
 *   checking Rd files ... NOTE
      ```
      checkRd: (-1) Normalization.Rd:47: Escaped LaTeX specials: \&
-     ```
-
-# phosphonormalizer (1.38.0)
-
-* Email: <mailto:sohrab.saraei@blueprintgenetics.com>
-
-Run `revdepcheck::revdep_details(, "phosphonormalizer")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     
-     --- re-building ‘phosphonormalizer.Rnw’ using Sweave
-     The number of peptides in the intersect is: 54
-     1 plots generated. Browse through them.
-     Error: processing vignette 'phosphonormalizer.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'phosphonormalizer.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `cite.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.7 \usepackage
-                    {graphicx}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘phosphonormalizer.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘phosphonormalizer.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # Pigengene (1.40.0)
@@ -6797,36 +6305,6 @@ Run `revdepcheck::revdep_details(, "RNAmodR")` for more info
 Run `revdepcheck::revdep_details(, "RnBeads")` for more info
 
 ## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘RnBeads.Rnw’
-     
-     --- re-building ‘RnBeads_Annotations.Rnw’ using Sweave
-     Error: processing vignette 'RnBeads_Annotations.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'RnBeads_Annotations.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `vmargin.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.10 \usepackage
-                     [english,american]{babel}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘RnBeads_Annotations.Rnw’
-     
-     SUMMARY: processing the following files failed:
-       ‘RnBeads.Rnw’ ‘RnBeads_Annotations.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
 
 *   checking for hidden files and directories ... NOTE
      ```
@@ -7725,11 +7203,6 @@ Run `revdepcheck::revdep_details(, "spqn")` for more info
 
 Run `revdepcheck::revdep_details(, "StatescopeR")` for more info
 
-## Newly broken
-
-*   R CMD check timed out
-
-
 ## In both
 
 *   checking whether package ‘StatescopeR’ can be installed ... NOTE
@@ -7754,46 +7227,6 @@ Run `revdepcheck::revdep_details(, "summarytools")` for more info
      Found the following significant warnings:
        Warning: no DISPLAY variable so Tk is not available
      See ‘/scratch/henrik/revdep/matrixStats/checks/summarytools/new/summarytools.Rcheck/00install.out’ for details.
-     ```
-
-# susieR (0.14.2)
-
-* GitHub: <https://github.com/stephenslab/susieR>
-* Email: <mailto:peter.carbonetto@gmail.com>
-* GitHub mirror: <https://github.com/cran/susieR>
-
-Run `revdepcheck::revdep_details(, "susieR")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
-     --- finished re-building ‘trend_filtering.Rmd’
-     
-     --- re-building ‘trendfiltering_derivations.Rnw’ using Sweave
-     Error: processing vignette 'trendfiltering_derivations.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'trendfiltering_derivations.tex' failed.
-     LaTeX errors:
-     ! LaTeX Error: File `mathabx.sty' not found.
-     
-     Type X to quit or <RETURN> to proceed,
-     or enter new name. (Default extension: sty)
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.8 \usepackage
-                    {xspace}^^M
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘trendfiltering_derivations.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘trendfiltering_derivations.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # sva (3.60.0)
@@ -8215,8 +7648,8 @@ Run `revdepcheck::revdep_details(, "vsclust")` for more info
 *   checking examples ... ERROR
      ```
      ...
-     > xx <- clusterProfiler::compareCluster(gcSample, fun="enrichKEGG",
-     +                      organism="hsa", pvalueCutoff=0.05)
+     Warning in for (jjj in order(jseq)[p:1L]) { :
+       closing unused connection 4 (<-localhost:11988)
      Error in `yulab_abort()`:
      ! Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
      Caused by error in `handle_data()`:

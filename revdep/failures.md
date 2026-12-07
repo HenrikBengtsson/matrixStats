@@ -540,27 +540,6 @@ Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
 *   R CMD check timed out
 
 
-# StatescopeR (1.2.0)
-
-* GitHub: <https://github.com/tgac-vumc/StatescopeR>
-* Email: <mailto:m.f.b.steketee@amsterdamumc.nl>
-
-Run `revdepcheck::revdep_details(, "StatescopeR")` for more info
-
-## Newly broken
-
-*   R CMD check timed out
-
-
-## In both
-
-*   checking whether package ‘StatescopeR’ can be installed ... NOTE
-     ```
-     Found the following notes/warnings:
-       Non-staged installation was used
-     See ‘/scratch/henrik/revdep/matrixStats/checks/StatescopeR/new/StatescopeR.Rcheck/00install.out’ for details.
-     ```
-
 # variancePartition ()
 
 * GitHub: <https://github.com/HenrikBengtsson/matrixStats>
@@ -667,75 +646,6 @@ In addition: Warning messages:
   installation of package ‘zenith’ had non-zero exit status
 2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
   installation of package ‘zenith’ had non-zero exit status
-
-
-```
-# WeMix ()
-
-* GitHub: <https://github.com/HenrikBengtsson/matrixStats>
-* Email: <mailto:henrikb@braju.com>
-
-Run `revdepcheck::revdep_details(, "WeMix")` for more info
-
-## Error before installation
-
-### Devel
-
-```
-
-
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘backports’ ...
-* package ‘backports’ successfully unpacked and SHA256 sums checked
-* DONE (backports)
-* installing *binary* package ‘base64enc’ ...
-* package ‘base64enc’ successfully unpacked and SHA256 sums checked
-* DONE (base64enc)
-* installing *binary* package ‘boot’ ...
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpkYYO9q/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘EdSurvey’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘EdSurvey’ had non-zero exit status
-
-
-```
-### CRAN
-
-```
-
-
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘backports’ ...
-* package ‘backports’ successfully unpacked and SHA256 sums checked
-* DONE (backports)
-* installing *binary* package ‘base64enc’ ...
-* package ‘base64enc’ successfully unpacked and SHA256 sums checked
-* DONE (base64enc)
-* installing *binary* package ‘boot’ ...
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpkYYO9q/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘EdSurvey’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘EdSurvey’ had non-zero exit status
 
 
 ```
