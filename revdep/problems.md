@@ -1,12359 +1,8511 @@
-# abcrf
+# AGHmatrix (3.0.3)
 
-<details>
+* GitHub: <https://github.com/rramadeu/AGHmatrix>
+* Email: <mailto:rramadeu@gmail.com>
+* GitHub mirror: <https://github.com/cran/AGHmatrix>
 
-* Version: 1.9
-* GitHub: NA
-* Source code: https://github.com/cran/abcrf
-* Date/Publication: 2022-08-09 15:30:19 UTC
-* Number of recursive dependencies: 39
-
-Run `revdepcheck::revdep_details(, "abcrf")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.7Mb
-      sub-directories of 1Mb or more:
-        data   2.6Mb
-        libs   5.9Mb
-    ```
-
-# airpart
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/Wancen/airpart
-* Source code: https://github.com/cran/airpart
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 175
-
-Run `revdepcheck::revdep_details(, "airpart")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) cellQC.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) cellQC.Rd:45: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) cellQC.Rd:46: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) cellQC.Rd:47-49: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) cellQC.Rd:50-52: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) cellQC.Rd:53-55: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) featureQC.Rd:29-30: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) featureQC.Rd:31: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) featureQC.Rd:32-33: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) featureQC.Rd:34: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) makeSimulatedData.Rd:43: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) makeSimulatedData.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) makeSimulatedData.Rd:45-46: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) summaryAllelicRatio.Rd:19: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) summaryAllelicRatio.Rd:20: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) summaryAllelicRatio.Rd:21: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# AlpsNMR
-
-<details>
-
-* Version: 4.8.0
-* GitHub: https://github.com/sipss/AlpsNMR
-* Source code: https://github.com/cran/AlpsNMR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 189
-
-Run `revdepcheck::revdep_details(, "AlpsNMR")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "AGHmatrix")` for more info
 
 ## In both
 
 *   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘Vig01-introduction-to-alpsnmr.Rmd’ using rmarkdown
-    Error: processing vignette 'Vig01-introduction-to-alpsnmr.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/AlpsNMR/new/AlpsNMR.Rcheck/vign_test/AlpsNMR/vignettes/Vig01-introduction-to-alpsnmr.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips.
-    --- failed re-building ‘Vig01-introduction-to-alpsnmr.Rmd’
-    
-    --- re-building ‘Vig01b-introduction-to-alpsnmr-old-api.Rmd’ using rmarkdown
-    Error: processing vignette 'Vig01b-introduction-to-alpsnmr-old-api.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/AlpsNMR/new/AlpsNMR.Rcheck/vign_test/AlpsNMR/vignettes/Vig01b-introduction-to-alpsnmr-old-api.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips.
-    ...
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/AlpsNMR/new/AlpsNMR.Rcheck/vign_test/AlpsNMR/vignettes/Vig02-handling-metadata-and-annotations.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips.
-    --- failed re-building ‘Vig02-handling-metadata-and-annotations.Rmd’
-    
-    SUMMARY: processing the following files failed:
-      ‘Vig01-introduction-to-alpsnmr.Rmd’
-      ‘Vig01b-introduction-to-alpsnmr-old-api.Rmd’
-      ‘Vig02-handling-metadata-and-annotations.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
+     ```
+     ...
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     loadNamespace(x)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from Tutorial_AGHmatrix.Rmd:27-29 [unnamed-chunk-1]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     codetools
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from Tutorial_AGHmatrix.Rmd:27-29 [unnamed-chunk-1]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     NULL
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'Tutorial_AGHmatrix.Rmd' failed with diagnostics:
+     there is no package called 'codetools'
+     --- failed re-building ‘Tutorial_AGHmatrix.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘Tutorial_AGHmatrix.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-# AMARETTO
+# airpart (1.22.0)
 
-<details>
+* GitHub: <https://github.com/Wancen/airpart>
+* Email: <mailto:wancen@live.unc.edu>
 
-* Version: 1.22.0
-* GitHub: NA
-* Source code: https://github.com/cran/AMARETTO
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 154
+Run `revdepcheck::revdep_details(, "airpart")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) cellQC.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) cellQC.Rd:45: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) cellQC.Rd:46: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) cellQC.Rd:47-49: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) cellQC.Rd:50-52: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) cellQC.Rd:53-55: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) featureQC.Rd:29-30: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) featureQC.Rd:31: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) featureQC.Rd:32-33: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) featureQC.Rd:34: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) makeSimulatedData.Rd:43: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) makeSimulatedData.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) makeSimulatedData.Rd:45-46: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) summaryAllelicRatio.Rd:19: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) summaryAllelicRatio.Rd:20: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) summaryAllelicRatio.Rd:21: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# AlpsNMR (4.16.0)
+
+* GitHub: <https://github.com/sipss/AlpsNMR>
+* Email: <mailto:sergioller@gmail.com>
+
+Run `revdepcheck::revdep_details(, "AlpsNMR")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘Vig01-introduction-to-alpsnmr.Rmd’ using rmarkdown
+     Warning: LaTeX Warning: You have requested package `/scratch/henrik/revdep/matrixStats/library/AlpsNMR/BiocStyle/resources/tex/Bioconductor',
+     Warning:                but the package provides `Bioconductor'.
+     --- finished re-building ‘Vig01-introduction-to-alpsnmr.Rmd’
+     
+     --- re-building ‘Vig01b-introduction-to-alpsnmr-old-api.Rmd’ using rmarkdown
+     Warning: LaTeX Warning: You have requested package `/scratch/henrik/revdep/matrixStats/library/AlpsNMR/BiocStyle/resources/tex/Bioconductor',
+     Warning:                but the package provides `Bioconductor'.
+     --- finished re-building ‘Vig01b-introduction-to-alpsnmr-old-api.Rmd’
+     
+     --- re-building ‘Vig02-handling-metadata-and-annotations.Rmd’ using rmarkdown
+     ! LaTeX Error: No counter 'none' defined.
+     
+     Error: processing vignette 'Vig02-handling-metadata-and-annotations.Rmd' failed with diagnostics:
+     LaTeX failed to compile /scratch/henrik/revdep/matrixStats/checks/AlpsNMR/new/AlpsNMR.Rcheck/vign_test/AlpsNMR/vignettes/Vig02-handling-metadata-and-annotations.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See Vig02-handling-metadata-and-annotations.log for more info.
+     --- failed re-building ‘Vig02-handling-metadata-and-annotations.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘Vig02-handling-metadata-and-annotations.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# AMARETTO (1.29.0)
+
+* Email: <mailto:olivier.gevaert@gmail.com>
 
 Run `revdepcheck::revdep_details(, "AMARETTO")` for more info
 
-</details>
-
 ## In both
 
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'get_firehoseData.Rd':
-    get_firehoseData
-      Code: function(TargetDirectory = "./", TCGA_acronym_uppercase =
-                     "LUAD", dataType = "stddata", dataFileTag =
-                     "mRNAseq_Preprocess.Level_3", FFPE = FALSE, fileType =
-                     "tar.gz", gdacURL =
-                     "https://gdac.broadinstitute.org/runs/", untarUngzip =
-                     TRUE, printDisease_abbr = FALSE)
-      Docs: function(TargetDirectory = "./", TCGA_acronym_uppercase =
-                     "LUAD", dataType = "stddata", dataFileTag =
-                     "mRNAseq_Preprocess.Level_3", FFPE = FALSE, fileType =
-                     "tar.gz", gdacURL =
-                     "http://gdac.broadinstitute.org/runs/", untarUngzip =
-                     TRUE, printDisease_abbr = FALSE)
-      Mismatches in argument default values:
-        Name: 'gdacURL' Code: "https://gdac.broadinstitute.org/runs/" Docs: "http://gdac.broadinstitute.org/runs/"
-    ```
+*   checking examples ... ERROR
+     ```
+     ...
+      <body>
+     <h1>Index of /runs/analyses__2016_01_28/data/CHOL/20160128</h1>
+       <table>
+        <tr><th valign="top"><img src="/icons/blank.gif" alt="[ICO]"></th><th><a href="?C=N;O=D">Name</a></th><th><a href="?C=M;O=A">Last modified</a></th><th><a href="?C=S;O=A">Size</a></th><th><a href="?C=D;O=A">Description</a></th></tr>
+        <tr><th colspan="5"><hr></th></tr>
+     <tr><td valign="top"><img src="/icons/back.gif" alt="[PARENTDIR]"></td><td><a href="/runs/analyses__2016_01_28/data/CHOL/">Parent Directory</a></td><td>&nbsp;</td><td align="right">  - </td><td>&nbsp;</td></tr>
+     <tr><td valign="top"><img src="/icons/compressed.gif" alt="[   ]"></td><td><a href="gdac.broadinstitute.org_CHOL-TP.Aggregate_AnalysisFeatures.Level_4.2016012800.0.0 [... truncated]
+     Warning: bfcadd() failed; resource removed
+       rid: BFC1
+       fpath: ‘https://gdac.broadinstitute.org/runs/analyses__2016_01_28/data/CHOL/20160128/<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+     <html>
+      <head>
+       <title>Index of /runs/analyses__2016_01_28/data/CHOL/20160128</title>
+      </head>
+      <body>
+     <h1>Index of /runs/analyses__2016_01_28/data/CHOL/20160128</h1>
+       <table>
+        <tr><th valign="top"><img src="/icons/blank.gif" alt="[ICO]"></th><th><a href="?C=N;O=D">Name</a></th><th><a href="?C=M;O=A">Last modified</a></th><th><a href="?C=S;O=A">Size</a></th><th><a href="?C=D;O=A">Description</a></th></tr>
+        <tr><th colspan="5"><hr></th></tr>
+     <tr><td valign="top"><img src="/icons/back.gif" alt="[PARENTDIR]"></td><td><a href="/runs/analyses__2016_01_28/data/CHOL/">Parent Directory</a></td><td>&nbsp;</td><td align="right">  - </td><td>&nbsp;</td></tr>
+     <tr><td valign="top"><img src="/icons/compressed.gif" alt="[   ]"></td><td><a href="gdac.broadinstitute.org_CHOL-TP.Aggregate_AnalysisFeatures.Leve [... truncated]
+     Error in .util_download(x, rid[i], proxy, progress, config, "bfcadd()",  : 
+       bfcadd() failed; see warnings()
+     Calls: AMARETTO_Download ... cacheResource -> <Anonymous> -> <Anonymous> -> .util_download
+     Execution halted
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.4Mb
-      sub-directories of 1Mb or more:
-        data   1.5Mb
-        doc    2.4Mb
-    ```
+*   checking for code/documentation mismatches ... WARNING
+     ```
+     Codoc mismatches from Rd file 'get_firehoseData.Rd':
+     get_firehoseData
+       Code: function(TargetDirectory = "./", TCGA_acronym_uppercase =
+                      "LUAD", dataType = "stddata", dataFileTag =
+                      "mRNAseq_Preprocess.Level_3", FFPE = FALSE, fileType =
+                      "tar.gz", gdacURL =
+                      "https://gdac.broadinstitute.org/runs/", untarUngzip =
+                      TRUE, printDisease_abbr = FALSE)
+       Docs: function(TargetDirectory = "./", TCGA_acronym_uppercase =
+                      "LUAD", dataType = "stddata", dataFileTag =
+                      "mRNAseq_Preprocess.Level_3", FFPE = FALSE, fileType =
+                      "tar.gz", gdacURL =
+                      "http://gdac.broadinstitute.org/runs/", untarUngzip =
+                      TRUE, printDisease_abbr = FALSE)
+       Mismatches in argument default values:
+         Name: 'gdacURL' Code: "https://gdac.broadinstitute.org/runs/" Docs: "http://gdac.broadinstitute.org/runs/"
+     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License components with restrictions not permitted:
-      Apache License (== 2.0) + file LICENSE
-    Package listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘knitr’
-    A package should be listed in only one of these fields.
-    'LinkingTo' field is unused: package has no 'src' directory
-    ```
+     ```
+     License components with restrictions not permitted:
+       Apache License (== 2.0) + file LICENSE
+     Package listed in more than one of Depends, Imports, Suggests, Enhances:
+       ‘knitr’
+     A package should be listed in only one of these fields.
+     'LinkingTo' field is unused: package has no 'src' directory
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     filter:
+       function(.data, ..., .by, .preserve)
+     filter.absent:
+       function(x, pct)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    AMARETTO_HTMLreport: no visible binding for global variable ‘ModuleNr’
-    AMARETTO_HTMLreport: no visible binding for global variable ‘Weights’
-    AMARETTO_HTMLreport: no visible binding for global variable
-      ‘RegulatorIDs’
-    AMARETTO_HTMLreport: no visible binding for global variable ‘TargetIDs’
-    AMARETTO_HTMLreport: no visible binding for global variable ‘moduleNr’
-    AMARETTO_HTMLreport: no visible binding for global variable ‘Testset’
-    AMARETTO_HTMLreport: no visible binding for global variable ‘padj’
-    AMARETTO_HTMLreport: no visible binding for global variable
-      ‘n_Overlapping’
-    ...
-    GmtFromModules: no visible binding for global variable ‘GeneNames’
-    HyperGTestGeneEnrichment: no visible binding for global variable ‘i’
-    HyperGTestGeneEnrichment: no visible binding for global variable ‘j’
-    read_gct: no visible binding for global variable ‘Description’
-    Undefined global functions or variables:
-      Color Description GeneNames Genes Geneset Geneset_length ModuleNr
-      Modules MsigdbMapping NumberGenes Overlapping_genes RegulatorIDs
-      TargetIDs Testset Type Weights dt_gensesetsall i j moduleNr
-      n_Overlapping overlap_perc p.value p_value padj q.value value
-      variable
-    ```
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:316)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘i’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:272)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘i’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:273)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘j’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:273)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘j’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:275)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘i’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:279)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘j’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:279)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘i’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:282)
+     HyperGTestGeneEnrichment: no visible binding for global variable ‘j’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_htmlreport.R:282)
+     read_gct: no visible binding for global variable ‘Description’
+       (/scratch/henrik/revdep/matrixStats/checks/AMARETTO/new/AMARETTO.Rcheck/00_pkg_src/AMARETTO/R/amaretto_initialize.R:186)
+     Undefined global functions or variables:
+       Color Description GeneNames Genes Geneset Geneset_length ModuleNr
+       Modules MsigdbMapping NumberGenes Overlapping_genes RegulatorIDs
+       TargetIDs Testset Type Weights dt_gensesetsall i j moduleNr
+       n_Overlapping overlap_perc p.value p_value padj q.value value
+       variable
+     ```
 
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 152 marked UTF-8 strings
-    ```
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘Downloads’
+     ```
 
-# amplican
+# amplican (1.35.6)
 
-<details>
-
-* Version: 1.28.0
-* GitHub: https://github.com/valenlab/amplican
-* Source code: https://github.com/cran/amplican
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 133
+* GitHub: <https://github.com/valenlab/amplican>
+* Email: <mailto:eivind.valen@gmail.com>
 
 Run `revdepcheck::revdep_details(, "amplican")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 17.6Mb
-      sub-directories of 1Mb or more:
-        doc   15.1Mb
-        libs   1.6Mb
-    ```
+*   checking for portable file names ... WARNING
+     ```
+     Found the following files with non-portable file names:
+       vignettes/figures/amplican event level resolution.png
+       vignettes/figures/amplican event level resolution.svg
+     These are not fully portable file names.
+     See section ‘Package structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+# anglemania (1.4.0)
+
+* GitHub: <https://github.com/BIMSBbioinfo/anglemania>
+* Email: <mailto:aaron.kollotzek@mdc-berlin.de>
+
+Run `revdepcheck::revdep_details(, "anglemania")` for more info
+
+## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      ‘get_seq’
-    ```
+     ```
+     Unexported object imported by a ':::' call: ‘bigstatsr:::check_args’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) amplicanAlign.Rd:64: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanAlign.Rd:65-68: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanAlign.Rd:69: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanAlign.Rd:70: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:58-59: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:60-70: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:71: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:72-73: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:106: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanPipeline.Rd:107-110: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) amplicanPipelineConservative.Rd:112: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanSummarize.Rd:26-27: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) amplicanSummarize.Rd:28-29: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) makeAlignment.Rd:52: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) makeAlignment.Rd:53-56: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) makeAlignment.Rd:57: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) makeAlignment.Rd:58: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plot_variants.Rd:74-75: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plot_variants.Rd:76: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plot_variants.Rd:77-78: Lost braces in \itemize; meant \describe ?
-    ```
+*   checking R code for possible problems ... NOTE
+     ```
+     .set_weights: no visible binding for global variable ‘anglemania_batch’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/prepare_anglemania.R:187-201)
+     .set_weights: no visible binding for global variable ‘n_samples’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/prepare_anglemania.R:187-201)
+     .set_weights: no visible binding for global variable ‘.’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/prepare_anglemania.R:187-201)
+     .set_weights: no visible binding for global variable ‘weight’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/prepare_anglemania.R:187-201)
+     .set_weights: no visible binding for global variable ‘anglemania_batch’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/prepare_anglemania.R:203-209)
+     select_genes: no visible binding for global variable ‘mean_zscore’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/select_genes.R:172-184)
+     select_genes: no visible binding for global variable ‘sd_zscore’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/select_genes.R:172-184)
+     select_genes: no visible binding for global variable ‘rank_mean_zscore’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/select_genes.R:172-184)
+     select_genes: no visible binding for global variable ‘rank_sd_zscore’
+       (/scratch/henrik/revdep/matrixStats/checks/anglemania/new/anglemania.Rcheck/00_pkg_src/anglemania/R/select_genes.R:172-184)
+     Undefined global functions or variables:
+       . anglemania_batch mean_zscore n_samples rank_mean_zscore
+       rank_sd_zscore sd_zscore weight
+     ```
 
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘CrispRVariants’
-    ```
+# aroma.light (3.44.0)
 
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'getEventInfo.Rd':
-      ‘ampl_len’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# apollo
-
-<details>
-
-* Version: 0.3.4
-* GitHub: NA
-* Source code: https://github.com/cran/apollo
-* Date/Publication: 2024-10-01 21:30:08 UTC
-* Number of recursive dependencies: 78
-
-Run `revdepcheck::revdep_details(, "apollo")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.2Mb
-      sub-directories of 1Mb or more:
-        R      1.3Mb
-        libs   3.3Mb
-    ```
-
-# aroma.affymetrix
-
-<details>
-
-* Version: 3.2.2
-* GitHub: https://github.com/HenrikBengtsson/aroma.affymetrix
-* Source code: https://github.com/cran/aroma.affymetrix
-* Date/Publication: 2024-02-18 20:40:03 UTC
-* Number of recursive dependencies: 85
-
-Run `revdepcheck::revdep_details(, "aroma.affymetrix")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.4Mb
-      sub-directories of 1Mb or more:
-        R             2.3Mb
-        help          1.1Mb
-        testScripts   1.1Mb
-    ```
-
-# aroma.core
-
-<details>
-
-* Version: 3.3.1
-* GitHub: https://github.com/HenrikBengtsson/aroma.core
-* Source code: https://github.com/cran/aroma.core
-* Date/Publication: 2024-02-19 08:40:02 UTC
-* Number of recursive dependencies: 67
-
-Run `revdepcheck::revdep_details(, "aroma.core")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages suggested but not available for checking:
-      'sfit', 'expectile', 'HaarSeg', 'mpcbs'
-    ```
-
-# aroma.light
-
-<details>
-
-* Version: 3.36.0
-* GitHub: https://github.com/HenrikBengtsson/aroma.light
-* Source code: https://github.com/cran/aroma.light
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 6
+* GitHub: <https://github.com/HenrikBengtsson/aroma.light>
+* Email: <mailto:henrikb@braju.com>
 
 Run `revdepcheck::revdep_details(, "aroma.light")` for more info
 
-</details>
-
 ## In both
 
 *   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      inst/rsp/.rspPlugins
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     Found the following hidden files and directories:
+       inst/rsp/.rspPlugins
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
-# autonomics
+# autonomics (1.21.0)
 
-<details>
-
-* Version: 1.14.6
-* GitHub: NA
-* Source code: https://github.com/cran/autonomics
-* Date/Publication: 2024-11-15
-* Number of recursive dependencies: 278
+* Email: <mailto:aditya.bhagwat@uni-marburg.de>
 
 Run `revdepcheck::revdep_details(, "autonomics")` for more info
 
-</details>
-
 ## In both
+
+*   checking examples ... ERROR
+     ```
+     ...
+                               2:       t2-t0    lme       8     3     8     3
+                               3:       t3-t0    lme       2     1     4     2
+     class: SummarizedExperiment 
+     dim: 20 67 
+     metadata(2): analysis file
+     assays(2): log2metabolon is_imputed
+     rownames(20): 10-nonadecenoate (19:1n9) 2-ethylhexanoate ... X - 21583
+       X - 22775
+     rowData names(26): feature_id feature_name ... p~t2-t0~lme p~t3-t0~lme
+     colnames(67): t0.C01 t0.C02 ... t3.D18 t3.D19
+     colData names(12): sample_id SAMPLE_NAME ... Sample subgroup
+     >   linmod_lmer(    object, ~subgroup, block =     'Subject'     )  # Yet more powerful random effects
+                   Code `subgroup`
+                                    level
+                         coefficient t0  t1  t2  t3 
+                           Intercept 1/4 1/4 1/4 1/4
+                           t1-t0      -1   1   .   .
+                           t2-t0      -1   .   1   .
+                           t3-t0      -1   .   .   1
+                   Keep 19/20 features: fullrank design AND residual dof
+                   linmod_lmer( ~subgroup + (1 | Subject), coding = 'code_control')
+     Error in model.frame.default(data = sd, weights = weights, na.action = stats::na.omit,  : 
+       invalid type (closure) for variable '(weights)'
+     Calls: linmod_lmer ... mkFormula -> eval -> eval -> <Anonymous> -> model.frame.default
+     Execution halted
+     ```
+
+*   checking tests ...
+     ```
+     ...
+         2. │ └─testthat::quasi_label(enquo(object), label)
+         3. │   └─rlang::eval_bare(expr, quo_get_env(quo))
+         4. ├─autonomics (local) sumexp_contains_fit(...)
+         5. │ └─methods::is(object, "SummarizedExperiment") at test-8_fit.R:2:5
+         6. ├─base::suppressWarnings(linmod_lmer(object, ~subgroup, block = "Subject"))
+         7. │ └─base::withCallingHandlers(...)
+         8. ├─autonomics::linmod_lmer(object, ~subgroup, block = "Subject")
+         9. │ └─autonomics:::lmx(...) at autonomics/R/26_linmod_lmx.R:534:5
+        10. │   ├─...[] at autonomics/R/26_linmod_lmx.R:398:5
+        11. │   └─data.table:::`[.data.table`(...) at autonomics/R/26_linmod_lmx.R:398:5
+        12. └─autonomics (local) fitmethod(...)
+        13.   ├─lme4::lmer(...) at autonomics/R/26_linmod_lmx.R:92:5
+        14.   │ └─base::eval(mc, parent.frame(1L))
+        15.   │   └─base::eval(mc, parent.frame(1L))
+        16.   ├─lme4::lFormula(...)
+        17.   │ └─lme4:::mkFormula(...)
+        18.   │   └─base::eval(mf, parent_env)
+        19.   │     └─base::eval(mf, parent_env)
+        20.   ├─stats::model.frame(...)
+        21.   └─stats::model.frame.default(...)
+       
+       [ FAIL 4 | WARN 3 | SKIP 0 | PASS 148 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
 
 *   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.3Mb
-      sub-directories of 1Mb or more:
-        doc   3.1Mb
-    ```
+# bdsvd (1.2.1)
 
-# bage
+* Email: <mailto:j.bauer@vu.nl>
+* GitHub mirror: <https://github.com/cran/bdsvd>
 
-<details>
-
-* Version: 0.7.4
-* GitHub: https://github.com/bayesiandemography/bage
-* Source code: https://github.com/cran/bage
-* Date/Publication: 2024-08-28 08:10:20 UTC
-* Number of recursive dependencies: 77
-
-Run `revdepcheck::revdep_details(, "bage")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "bdsvd")` for more info
 
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 91.7Mb
-      sub-directories of 1Mb or more:
-        libs  89.6Mb
-    ```
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘matrixStats’
+       All declared Imports should be used.
+     ```
 
-# bahc
+# betterChromVAR (2.0.0)
 
-<details>
+* GitHub: <https://github.com/plger/betterChromVAR>
+* Email: <mailto:pierre-luc.germain@hest.ethz.ch>
 
-* Version: 0.3.0
-* GitHub: NA
-* Source code: https://github.com/cran/bahc
-* Date/Publication: 2020-09-21 16:40:02 UTC
-* Number of recursive dependencies: 2
-
-Run `revdepcheck::revdep_details(, "bahc")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "betterChromVAR")` for more info
 
 ## In both
 
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# Banksy
-
-<details>
-
-* Version: 1.2.0
-* GitHub: https://github.com/prabhakarlab/Banksy
-* Source code: https://github.com/cran/Banksy
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 265
-
-Run `revdepcheck::revdep_details(, "Banksy")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.3Mb
-      sub-directories of 1Mb or more:
-        doc    3.7Mb
-        help   1.4Mb
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) computeBanksy.Rd:81: Lost braces in \itemize; meant \describe ?
-    ```
-
-# BASiCS
-
-<details>
-
-* Version: 2.18.0
-* GitHub: https://github.com/catavallejos/BASiCS
-* Source code: https://github.com/cran/BASiCS
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 198
-
-Run `revdepcheck::revdep_details(, "BASiCS")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 14.7Mb
-      sub-directories of 1Mb or more:
-        data   2.0Mb
-        doc    1.6Mb
-        libs  10.1Mb
-    ```
-
-# BatchQC
-
-<details>
-
-* Version: 2.2.0
-* GitHub: https://github.com/wejlab/BatchQC
-* Source code: https://github.com/cran/BatchQC
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 235
-
-Run `revdepcheck::revdep_details(, "BatchQC")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.7Mb
-      sub-directories of 1Mb or more:
-        data   1.0Mb
-        doc    6.4Mb
-    ```
-
-# BayesfMRI
-
-<details>
-
-* Version: 0.3.11
-* GitHub: https://github.com/mandymejia/BayesfMRI
-* Source code: https://github.com/cran/BayesfMRI
-* Date/Publication: 2023-12-18 08:50:21 UTC
-* Number of recursive dependencies: 120
-
-Run `revdepcheck::revdep_details(, "BayesfMRI")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘INLA’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 23.1Mb
-      sub-directories of 1Mb or more:
-        libs  22.7Mb
-    ```
-
-# BayesianPlatformDesignTimeTrend
-
-<details>
-
-* Version: 1.2.3
-* GitHub: https://github.com/ZXW834/BayesianPlatformDesignTimeTrend
-* Source code: https://github.com/cran/BayesianPlatformDesignTimeTrend
-* Date/Publication: 2023-12-07 11:00:02 UTC
-* Number of recursive dependencies: 120
-
-Run `revdepcheck::revdep_details(, "BayesianPlatformDesignTimeTrend")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 126.6Mb
-      sub-directories of 1Mb or more:
-        data    1.3Mb
-        help    1.9Mb
-        libs  122.3Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# bcf
-
-<details>
-
-* Version: 2.0.2
-* GitHub: NA
-* Source code: https://github.com/cran/bcf
-* Date/Publication: 2024-02-27 17:30:05 UTC
-* Number of recursive dependencies: 98
-
-Run `revdepcheck::revdep_details(, "bcf")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.9Mb
-      sub-directories of 1Mb or more:
-        libs   8.8Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# bingat
-
-<details>
-
-* Version: 1.3
-* GitHub: NA
-* Source code: https://github.com/cran/bingat
-* Date/Publication: 2017-07-05 18:30:37 UTC
-* Number of recursive dependencies: 32
-
-Run `revdepcheck::revdep_details(, "bingat")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘genalg’
-    ```
-
-# BioNERO
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/almeidasilvaf/BioNERO
-* Source code: https://github.com/cran/BioNERO
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 175
-
-Run `revdepcheck::revdep_details(, "BioNERO")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.3Mb
-      sub-directories of 1Mb or more:
-        data   2.2Mb
-        doc    4.6Mb
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) SFT_fit.Rd:23: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) SFT_fit.Rd:24: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) exp2grn.Rd:28: Lost braces
-        28 | say (ij), is removed if its weight is below min{(ik),(jk)} - eps. Default: 0.}
-           |                                                ^
-    checkRd: (-1) grn_combined.Rd:27: Lost braces
-        27 | is removed if its weight is below min{(ik),(jk)} - eps. Default: 0.1.}
-           |                                      ^
-    checkRd: (-1) grn_infer.Rd:39: Lost braces
-        39 | is removed if its weight is below min{(ik),(jk)} - eps. Default: 0.1.}
-           |                                      ^
-    ```
-
-# biscuiteer
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/trichelab/biscuiteer
-* Source code: https://github.com/cran/biscuiteer
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 221
+*   checking R code for possible problems ... NOTE
+     ```
+     .corDesign: no visible global function definition for ‘lm.fit’
+       (/scratch/henrik/revdep/matrixStats/checks/betterChromVAR/new/betterChromVAR.Rcheck/00_pkg_src/betterChromVAR/R/motifInteractions.R:297)
+     Undefined global functions or variables:
+       lm.fit
+     Consider adding
+       importFrom("stats", "lm.fit")
+     to your NAMESPACE file.
+     ```
+
+# biscuiteer (1.28.0)
+
+* GitHub: <https://github.com/trichelab/biscuiteer>
+* Email: <mailto:jacob.morrison@vai.org>
 
 Run `revdepcheck::revdep_details(, "biscuiteer")` for more info
-
-</details>
 
 ## In both
 
 *   checking whether package ‘biscuiteer’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘BiocParallel::bpstart’ by ‘QDNAseq::bpstart’ when loading ‘biscuiteer’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/biscuiteer/new/biscuiteer.Rcheck/00install.out’ for details.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data      1.1Mb
-        extdata   3.4Mb
-    ```
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘BiocParallel::bpstart’ by ‘QDNAseq::bpstart’ when loading ‘biscuiteer’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/biscuiteer/new/biscuiteer.Rcheck/00install.out’ for details.
+     ```
 
 *   checking package subdirectories ... NOTE
-    ```
-    Problems with news in ‘NEWS.md’:
-    No news entries found.
-    ```
+     ```
+     Problems with news in ‘NEWS.md’:
+     No news entries found.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: ‘QDNAseq:::expectedVariance’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Unexported object imported by a ':::' call: ‘QDNAseq:::expectedVariance’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
-# blackbox
+# BloodGen3Module (1.22.0)
 
-<details>
-
-* Version: 1.1.46
-* GitHub: NA
-* Source code: https://github.com/cran/blackbox
-* Date/Publication: 2023-12-08 03:20:11 UTC
-* Number of recursive dependencies: 60
-
-Run `revdepcheck::revdep_details(, "blackbox")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 14.3Mb
-      sub-directories of 1Mb or more:
-        libs  13.7Mb
-    ```
-
-# BloodGen3Module
-
-<details>
-
-* Version: 1.14.0
-* GitHub: NA
-* Source code: https://github.com/cran/BloodGen3Module
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 170
+* Email: <mailto:drinchai@gmail.com>
 
 Run `revdepcheck::revdep_details(, "BloodGen3Module")` for more info
-
-</details>
 
 ## In both
 
 *   checking whether package ‘BloodGen3Module’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘SummarizedExperiment::rowRanges’ by ‘matrixStats::rowRanges’ when loading ‘BloodGen3Module’
-      Warning: replacing previous import ‘SummarizedExperiment::start’ by ‘stats::start’ when loading ‘BloodGen3Module’
-      Warning: replacing previous import ‘SummarizedExperiment::end’ by ‘stats::end’ when loading ‘BloodGen3Module’
-      Warning: replacing previous import ‘matrixStats::rowRanges’ by ‘SummarizedExperiment::rowRanges’ when loading ‘BloodGen3Module’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/BloodGen3Module/new/BloodGen3Module.Rcheck/00install.out’ for details.
-    ```
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘SummarizedExperiment::rowRanges’ by ‘matrixStats::rowRanges’ when loading ‘BloodGen3Module’
+       Warning: replacing previous import ‘SummarizedExperiment::start’ by ‘stats::start’ when loading ‘BloodGen3Module’
+       Warning: replacing previous import ‘SummarizedExperiment::end’ by ‘stats::end’ when loading ‘BloodGen3Module’
+       Warning: replacing previous import ‘matrixStats::rowRanges’ by ‘SummarizedExperiment::rowRanges’ when loading ‘BloodGen3Module’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/BloodGen3Module/new/BloodGen3Module.Rcheck/00install.out’ for details.
+     ```
 
 *   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
 
-# bmm
+# bnem (1.22.0)
 
-<details>
-
-* Version: 1.0.1
-* GitHub: https://github.com/venpopov/bmm
-* Source code: https://github.com/cran/bmm
-* Date/Publication: 2024-05-27 18:10:05 UTC
-* Number of recursive dependencies: 131
-
-Run `revdepcheck::revdep_details(, "bmm")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘cmdstanr’
-    ```
-
-# bnbc
-
-<details>
-
-* Version: 1.28.0
-* GitHub: https://github.com/hansenlab/bnbc
-* Source code: https://github.com/cran/bnbc
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 145
-
-Run `revdepcheck::revdep_details(, "bnbc")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.4Mb
-      sub-directories of 1Mb or more:
-        cooler   2.9Mb
-        data     2.4Mb
-        libs     1.6Mb
-    ```
-
-# bnclassify
-
-<details>
-
-* Version: 0.4.8
-* GitHub: https://github.com/bmihaljevic/bnclassify
-* Source code: https://github.com/cran/bnclassify
-* Date/Publication: 2024-03-13 12:20:02 UTC
-* Number of recursive dependencies: 101
-
-Run `revdepcheck::revdep_details(, "bnclassify")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘methods.Rmd’ using rmarkdown
-    --- finished re-building ‘methods.Rmd’
-    
-    --- re-building ‘overview.Rmd’ using rmarkdown
-    --- finished re-building ‘overview.Rmd’
-    
-    --- re-building ‘usage.rmd’ using rmarkdown
-    ! Undefined control sequence.
-    ...
-    
-    Error: processing vignette 'usage.rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/bnclassify/new/bnclassify.Rcheck/vign_test/bnclassify/vignettes/usage.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See usage.log for more info.
-    --- failed re-building ‘usage.rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘usage.rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 11.5Mb
-      sub-directories of 1Mb or more:
-        libs  10.7Mb
-    ```
-
-# bnem
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/MartinFXP/bnem
-* Source code: https://github.com/cran/bnem
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 172
+* GitHub: <https://github.com/MartinFXP/bnem>
+* Email: <mailto:martinpirkl@yahoo.de>
 
 Run `revdepcheck::revdep_details(, "bnem")` for more info
 
-</details>
-
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘rmarkdown’
-      All declared Imports should be used.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘rmarkdown’
+       All declared Imports should be used.
+     ```
 
-# brms
+# BulkSignalR (1.6.0)
 
-<details>
+* GitHub: <https://github.com/jcolinge/BulkSignalR>
+* Email: <mailto:jpvillemin@gmail.com>
 
-* Version: 2.22.0
-* GitHub: https://github.com/paul-buerkner/brms
-* Source code: https://github.com/cran/brms
-* Date/Publication: 2024-09-23 13:00:29 UTC
-* Number of recursive dependencies: 203
-
-Run `revdepcheck::revdep_details(, "brms")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "BulkSignalR")` for more info
 
 ## In both
 
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘cmdstanr’
-    ```
+*   checking whether package ‘BulkSignalR’ can be installed ... ERROR
+     ```
+     Installation failed.
+     See ‘/scratch/henrik/revdep/matrixStats/checks/BulkSignalR/new/BulkSignalR.Rcheck/00install.out’ for details.
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.8Mb
-      sub-directories of 1Mb or more:
-        R     3.8Mb
-        doc   3.6Mb
-    ```
+## Installation
 
-# BSgenome
+### Devel
 
-<details>
+```
+* installing *source* package ‘BulkSignalR’ ...
+** this is package ‘BulkSignalR’ version ‘1.6.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+...
+  fpath: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
+  reason: download failed
+Error: package or namespace load failed for ‘BulkSignalR’:
+ .onLoad failed in loadNamespace() for 'BulkSignalR', details:
+  call: .util_download(x, rid[i], proxy, progress, config, "bfcadd()", 
+  error: bfcadd() failed; see warnings()
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/BulkSignalR/new/BulkSignalR.Rcheck/BulkSignalR’
 
-* Version: 1.74.0
-* GitHub: https://github.com/Bioconductor/BSgenome
-* Source code: https://github.com/cran/BSgenome
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 83
 
-Run `revdepcheck::revdep_details(, "BSgenome")` for more info
+```
+### CRAN
 
-</details>
+```
+* installing *source* package ‘BulkSignalR’ ...
+** this is package ‘BulkSignalR’ version ‘1.6.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+...
+  fpath: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
+  reason: download failed
+Error: package or namespace load failed for ‘BulkSignalR’:
+ .onLoad failed in loadNamespace() for 'BulkSignalR', details:
+  call: .util_download(x, rid[i], proxy, progress, config, "bfcadd()", 
+  error: bfcadd() failed; see warnings()
+Error: loading failed
+Execution halted
+ERROR: loading failed
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/BulkSignalR/old/BulkSignalR.Rcheck/BulkSignalR’
 
-## In both
 
-*   checking examples ... ERROR
-    ```
-    Running examples in ‘BSgenome-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: SNPlocs-class
-    > ### Title: SNPlocs objects
-    > ### Aliases: class:SNPlocs SNPlocs-class SNPlocs class:ODLT_SNPlocs
-    > ###   ODLT_SNPlocs-class ODLT_SNPlocs class:OldFashionSNPlocs
-    > ###   OldFashionSNPlocs-class OldFashionSNPlocs provider,SNPlocs-method
-    > ###   providerVersion,SNPlocs-method releaseDate,SNPlocs-method releaseName
-    > ###   releaseName,SNPlocs-method referenceGenome
-    ...
-    [1] "UCSC"
-    > seqlevelsStyle(snps)    # NCBI
-    [1] "NCBI"
-    > seqlevelsStyle(my_cds) <- seqlevelsStyle(snps)
-    Warning in download.file(url, destfile, method, quiet = TRUE) :
-      cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/': FTP status was '400 Unknown Error'
-    Error in download.file(url, destfile, method, quiet = TRUE) : 
-      cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/'
-    Calls: seqlevelsStyle<- ... .form_assembly_report_url -> find_NCBI_assembly_ftp_dir
-    Execution halted
-    ```
+```
+# bumphunter (1.56.0)
 
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘MaskedBSgenome’ ‘OnDiskLongTable’ ‘OnDiskLongTable_old’
-      ‘as.data.frame.BSgenomeViews’ ‘batchsizes’ ‘blocksizes’ ‘breakpoints’
-      ‘getBatchesByOverlapsFromOnDiskLongTable’
-      ‘getBatchesBySeqnameFromOnDiskLongTable’
-      ‘getBatchesFromOnDiskLongTable’ ‘getBatchesFromOnDiskLongTable_old’
-      ‘getRowsByIdFromOnDiskLongTable’
-      ‘getRowsByIndexFromOnDiskLongTable_old’ ‘getRowsFromOnDiskLongTable’
-      ‘saveAsOnDiskLongTable_old’ ‘saveRowidsForOnDiskLongTable_old’
-      ‘spatialIndex’ ‘writeOnDiskLongTable’ ‘writeOnDiskLongTableRowids’
-    ...
-      generic 'seqinfo' and siglist 'TwobitNamedSequences'
-      generic 'seqnames' and siglist 'OnDiskNamedSequences'
-      generic 'show' and siglist 'OnDiskLongTable'
-      generic 'show' and siglist 'OnDiskLongTable_old'
-      generic 'show' and siglist 'OnDiskNamedSequences'
-      generic 'spatialIndex' and siglist 'OnDiskLongTable'
-    All user-level objects in a package (including S4 classes and methods)
-    should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'BiocGenerics', 'S4Vectors', 'IRanges', 'GenomeInfoDb',
-      'GenomicRanges', 'Biostrings', 'BiocIO', 'rtracklayer'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.4Mb
-      sub-directories of 1Mb or more:
-        R         1.6Mb
-        extdata   5.2Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    ':::' calls which should be '::':
-      ‘S4Vectors:::makeClassinfoRowForCompactPrinting’
-      ‘S4Vectors:::makePrettyMatrixForCompactPrinting’
-      See the note in ?`:::` about the use of this operator.
-    Unexported objects imported by ':::' calls:
-      ‘rtracklayer:::.DNAString_to_twoBit’ ‘rtracklayer:::.TwoBits_export’
-      ‘rtracklayer:::checkArgFormat’ ‘rtracklayer:::twoBitPath’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-# BSW
-
-<details>
-
-* Version: 0.1.1
-* GitHub: https://github.com/adam-bec/BSW
-* Source code: https://github.com/cran/BSW
-* Date/Publication: 2021-03-22 16:20:09 UTC
-* Number of recursive dependencies: 45
-
-Run `revdepcheck::revdep_details(, "BSW")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# bulkAnalyseR
-
-<details>
-
-* Version: 1.1.0
-* GitHub: https://github.com/Core-Bioinformatics/bulkAnalyseR
-* Source code: https://github.com/cran/bulkAnalyseR
-* Date/Publication: 2022-12-15 12:20:02 UTC
-* Number of recursive dependencies: 195
-
-Run `revdepcheck::revdep_details(, "bulkAnalyseR")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.1Mb
-      sub-directories of 1Mb or more:
-        doc       2.3Mb
-        extdata   3.4Mb
-    ```
-
-# bumphunter
-
-<details>
-
-* Version: 1.48.0
-* GitHub: https://github.com/rafalab/bumphunter
-* Source code: https://github.com/cran/bumphunter
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 118
+* GitHub: <https://github.com/rafalab/bumphunter>
+* Email: <mailto:selvi@ds.dfci.harvard.edu>
 
 Run `revdepcheck::revdep_details(, "bumphunter")` for more info
 
-</details>
-
 ## In both
 
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'S4Vectors', 'IRanges', 'GenomeInfoDb', 'GenomicRanges', 'foreach',
-      'iterators', 'parallel', 'locfit'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Malformed Description field: should contain one or more complete sentences.
-    ```
+     ```
+     Malformed Description field: should contain one or more complete sentences.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: ‘doParallel:::.options’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Unexported object imported by a ':::' call: ‘doParallel:::.options’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    bumphunterEngine: no visible binding for global variable ‘bootstraps’
-    Undefined global functions or variables:
-      bootstraps
-    ```
+     ```
+     bumphunterEngine: no visible binding for global variable ‘bootstraps’
+       (/scratch/henrik/revdep/matrixStats/checks/bumphunter/new/bumphunter.Rcheck/00_pkg_src/bumphunter/R/bumphunter.R:157-172)
+     Undefined global functions or variables:
+       bootstraps
+     ```
 
-# CARBayesST
+# CARBayesST (4.0)
 
-<details>
-
-* Version: 4.0
-* GitHub: https://github.com/duncanplee/CARBayesST
-* Source code: https://github.com/cran/CARBayesST
-* Date/Publication: 2023-10-30 16:40:02 UTC
-* Number of recursive dependencies: 106
+* GitHub: <https://github.com/duncanplee/CARBayesST>
+* Email: <mailto:Duncan.Lee@glasgow.ac.uk>
+* GitHub mirror: <https://github.com/cran/CARBayesST>
 
 Run `revdepcheck::revdep_details(, "CARBayesST")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.1Mb
-      sub-directories of 1Mb or more:
-        R      2.0Mb
-        libs  10.0Mb
-    ```
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     if this sub-graph count seems unexpected, try increasing the snap argument.
+     Warning in poly2nb(GGHB.IZ, row.names = GGHB.IZ$IZ) :
+       neighbour object has 2 sub-graphs;
+     if this sub-graph count seems unexpected, try increasing the snap argument.
+     Error: processing vignette 'CARBayesST.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'CARBayesST.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `listings.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.11 ^^M
+             
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘CARBayesST.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘CARBayesST.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-# cardelino
+# CATALYST (1.38.0)
 
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/single-cell-genetics/cardelino
-* Source code: https://github.com/cran/cardelino
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 152
-
-Run `revdepcheck::revdep_details(, "cardelino")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘doMC’
-    ```
-
-# CATALYST
-
-<details>
-
-* Version: 1.30.2
-* GitHub: https://github.com/HelenaLC/CATALYST
-* Source code: https://github.com/cran/CATALYST
-* Date/Publication: 2024-12-02
-* Number of recursive dependencies: 223
+* GitHub: <https://github.com/HelenaLC/CATALYST>
+* Email: <mailto:helena@crowell.eu>
 
 Run `revdepcheck::revdep_details(, "CATALYST")` for more info
 
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 15.7Mb
-      sub-directories of 1Mb or more:
-        data   3.1Mb
-        doc   11.2Mb
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) plotDiffHeatmap.Rd:87: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotDiffHeatmap.Rd:88: Lost braces in \itemize; meant \describe ?
-    ```
-
-# causalOT
-
-<details>
-
-* Version: 1.0.2
-* GitHub: NA
-* Source code: https://github.com/cran/causalOT
-* Date/Publication: 2024-02-18 22:50:08 UTC
-* Number of recursive dependencies: 105
-
-Run `revdepcheck::revdep_details(, "causalOT")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘rkeops’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.6Mb
-      sub-directories of 1Mb or more:
-        R      2.3Mb
-        libs   6.7Mb
-    ```
-
-# CDI
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/jichunxie/CDI
-* Source code: https://github.com/cran/CDI
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 174
-
-Run `revdepcheck::revdep_details(, "CDI")` for more info
-
-</details>
-
 ## In both
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) one_batch_matrix_label_df.Rd:18: Lost braces; missing escapes or markup?
-        18 | be {2,3,..., 7}. 
-           |    ^
-    checkRd: (-1) two_batch_matrix_label_df.Rd:20: Lost braces; missing escapes or markup?
-        20 | The number of clusters are set to be {2,3,..., 10}. 
-           |                                      ^
-    ```
+     ```
+     checkRd: (-1) plotDiffHeatmap.Rd:87: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) plotDiffHeatmap.Rd:88: Lost braces in \itemize; meant \describe ?
+     ```
 
-# celda
+# cellmigRation (1.22.0)
 
-<details>
-
-* Version: 1.22.0
-* GitHub: https://github.com/campbio/celda
-* Source code: https://github.com/cran/celda
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 391
-
-Run `revdepcheck::revdep_details(, "celda")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘singleCellTK’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 15.2Mb
-      sub-directories of 1Mb or more:
-        doc    3.5Mb
-        libs  10.2Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) semiPheatmap.Rd:319-323: Lost braces
-       319 | callback = function(hc, mat) {
-           |                              ^
-    ```
-
-# CelliD
-
-<details>
-
-* Version: 1.14.0
-* GitHub: NA
-* Source code: https://github.com/cran/CelliD
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 282
-
-Run `revdepcheck::revdep_details(, "CelliD")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘CelliD’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘data.table::shift’ by ‘tictoc::shift’ when loading ‘CelliD’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/CelliD/new/CelliD.Rcheck/00install.out’ for details.
-    ```
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.6Mb
-      sub-directories of 1Mb or more:
-        doc    3.4Mb
-        libs   3.6Mb
-    ```
-
-# cellmigRation
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/ocbe-uio/cellmigRation
-* Source code: https://github.com/cran/cellmigRation
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 137
+* GitHub: <https://github.com/ocbe-uio/cellmigRation>
+* Email: <mailto:w.l.netto@medisin.uio.no>
 
 Run `revdepcheck::revdep_details(, "cellmigRation")` for more info
-
-</details>
 
 ## In both
 
 *   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'fixDA.Rd':
-      ‘object’
-    
-    Documented arguments not in \usage in Rd file 'fixFM1.Rd':
-      ‘object’
-    
-    Documented arguments not in \usage in Rd file 'fixFM2.Rd':
-      ‘object’
-    
-    Documented arguments not in \usage in Rd file 'fixFM3.Rd':
-    ...
-      ‘x’
-    
-    Documented arguments not in \usage in Rd file 'innerBondRaster.Rd':
-      ‘i’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+     ```
+     ...
+       ‘TimeInterval’
+     
+     Documented arguments not in \usage in Rd file 'fixID3.Rd':
+       ‘TimeInterval’
+     
+     Documented arguments not in \usage in Rd file 'fixID4.Rd':
+       ‘TimeInterval’
+     
+     Documented arguments not in \usage in Rd file 'fixMSD.Rd':
+       ‘object’
+     
+     Documented arguments not in \usage in Rd file 'fixPER1.Rd':
+       ‘x’
+     
+     Documented arguments not in \usage in Rd file 'fixPER2.Rd':
+       ‘x’
+     
+     Documented arguments not in \usage in Rd file 'innerBondRaster.Rd':
+       ‘i’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
-# cellWise
+# CEMiTool (1.38.0)
 
-<details>
-
-* Version: 2.5.3
-* GitHub: NA
-* Source code: https://github.com/cran/cellWise
-* Date/Publication: 2023-10-25 13:00:02 UTC
-* Number of recursive dependencies: 66
-
-Run `revdepcheck::revdep_details(, "cellWise")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 20.2Mb
-      sub-directories of 1Mb or more:
-        data   3.2Mb
-        doc    2.0Mb
-        libs  14.5Mb
-    ```
-
-# CEMiTool
-
-<details>
-
-* Version: 1.30.0
-* GitHub: NA
-* Source code: https://github.com/cran/CEMiTool
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 196
+* Email: <mailto:hnakaya@usp.br>
 
 Run `revdepcheck::revdep_details(, "CEMiTool")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.9Mb
-      sub-directories of 1Mb or more:
-        data      3.1Mb
-        doc       2.4Mb
-        extdata   2.8Mb
-    ```
-
 *   checking R code for possible problems ... NOTE
-    ```
-    flip_vector: no visible global function definition for ‘setNames’
-    select_genes: no visible global function definition for ‘var’
-    get_hubs,CEMiTool : <anonymous>: no visible global function definition
-      for ‘head’
-    get_merged_mods,CEMiTool: no visible global function definition for
-      ‘as.dist’
-    get_mods,CEMiTool: no visible global function definition for ‘as.dist’
-    get_phi,CEMiTool: no visible global function definition for ‘tail’
-    get_phi,CEMiTool: no visible global function definition for ‘head’
-    mod_gene_num,CEMiTool: no visible binding for global variable ‘modules’
-    ...
-    save_plots,CEMiTool: no visible global function definition for
-      ‘dev.off’
-    Undefined global functions or variables:
-      ..eq.label.. ..rr.label.. := Mean Variance as.dist data dev.off dist
-      head modules num_genes setNames tail var
-    Consider adding
-      importFrom("grDevices", "dev.off")
-      importFrom("stats", "as.dist", "dist", "setNames", "var")
-      importFrom("utils", "data", "head", "tail")
-    to your NAMESPACE file.
-    ```
+     ```
+     ...
+     plot_sample_tree,CEMiTool: no visible global function definition for
+       ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/CEMiTool/new/CEMiTool.Rcheck/00_pkg_src/CEMiTool/R/diagnostics.R:102)
+     save_plots,CEMiTool : <anonymous>: no visible global function
+       definition for ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/CEMiTool/new/CEMiTool.Rcheck/00_pkg_src/CEMiTool/R/visualization.R:696)
+     save_plots,CEMiTool : <anonymous>: no visible global function
+       definition for ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/CEMiTool/new/CEMiTool.Rcheck/00_pkg_src/CEMiTool/R/visualization.R:700)
+     save_plots,CEMiTool: no visible global function definition for
+       ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/CEMiTool/new/CEMiTool.Rcheck/00_pkg_src/CEMiTool/R/visualization.R:707)
+     save_plots,CEMiTool: no visible global function definition for
+       ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/CEMiTool/new/CEMiTool.Rcheck/00_pkg_src/CEMiTool/R/visualization.R:724)
+     Undefined global functions or variables:
+       ..eq.label.. ..rr.label.. := Mean Variance as.dist data dev.off dist
+       head is modules num_genes setNames tail var
+     Consider adding
+       importFrom("grDevices", "dev.off")
+       importFrom("methods", "is")
+       importFrom("stats", "as.dist", "dist", "setNames", "var")
+       importFrom("utils", "data", "head", "tail")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
 
-# ChAMP
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘module.tsv’ ‘modules_genes.gmt’ ‘parameters.tsv’
+       ‘selected_genes.txt’ ‘summary_eigengene.tsv’ ‘summary_mean.tsv’
+       ‘summary_median.tsv’
+     ```
 
-<details>
+# ChAMP (2.44.0)
 
-* Version: 2.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/ChAMP
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 253
+* Email: <mailto:champ450k@gmail.com>
 
 Run `revdepcheck::revdep_details(, "ChAMP")` for more info
 
-</details>
+## In both
+
+*   checking package dependencies ... ERROR
+     ```
+     Package required but not available: ‘RPMM’
+     
+     Depends: includes the non-default packages:
+       'minfi', 'ChAMPdata', 'DMRcate', 'Illumina450ProbeVariants.db',
+       'IlluminaHumanMethylationEPICmanifest', 'DT', 'RPMM'
+     Adding so many packages to the search path is excessive and importing
+     selectively is preferable.
+     
+     See section ‘The DESCRIPTION file’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+# ChIPpeakAnno (3.48.0)
+
+* Email: <mailto:jou@morgridge.org>
+
+Run `revdepcheck::revdep_details(, "ChIPpeakAnno")` for more info
 
 ## In both
 
-*   checking whether package ‘ChAMP’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Note: possible error in 'dmrcate(myannotation, ': unused argument (mc.cores = cores) 
-      Warning: replacing previous import 'plyr::mutate' by 'plotly::mutate' when loading 'ChAMP'
-      Warning: replacing previous import 'plyr::rename' by 'plotly::rename' when loading 'ChAMP'
-      Warning: replacing previous import 'plyr::arrange' by 'plotly::arrange' when loading 'ChAMP'
-      Warning: replacing previous import 'plyr::summarise' by 'plotly::summarise' when loading 'ChAMP'
-      Warning: replacing previous import 'plotly::subplot' by 'Hmisc::subplot' when loading 'ChAMP'
-      Warning: replacing previous import 'plyr::summarize' by 'Hmisc::summarize' when loading 'ChAMP'
-      Warning: replacing previous import 'plyr::is.discrete' by 'Hmisc::is.discrete' when loading 'ChAMP'
-      Warning: replacing previous import 'plotly::last_plot' by 'ggplot2::last_plot' when loading 'ChAMP'
-      Warning: replacing previous import 'globaltest::model.matrix' by 'stats::model.matrix' when loading 'ChAMP'
-      Warning: replacing previous import 'globaltest::p.adjust' by 'stats::p.adjust' when loading 'ChAMP'
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/ChAMP/new/ChAMP.Rcheck/00install.out’ for details.
-    Information on the location(s) of code generating the ‘Note’s can be
-    obtained by re-running with environment variable R_KEEP_PKG_SOURCE set
-    to ‘yes’.
-    ```
+*   checking tests ...
+     ```
+     ...
+       • empty test (6): 'test_binOverGene.R:1:1', 'test_binOverRegions.R:1:1',
+         'test_enrichmentPlot.R:1:1', 'test_getAnnotation.R:1:1',
+         'test_reCenterPeaks.R:1:1', 'test_write2FASTA.R:1:1'
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Error ('test_getAllPeakSequence.R:7:5'): getAllPeakSequence works not correct ──
+       Error in `.getOneSeqFromBSgenomeMultipleSequences(x, name, start, NA, width, strand, exact.match = TRUE)`: sequence MT not found
+       Backtrace:
+            ▆
+         1. ├─base::suppressWarnings(...) at test_getAllPeakSequence.R:7:5
+         2. │ └─base::withCallingHandlers(...)
+         3. └─ChIPpeakAnno::getAllPeakSequence(...)
+         4.   ├─Biostrings::getSeq(genome, myPeakList, as.character = TRUE) at ChIPpeakAnno/R/getAllPeakSequence.R:90:9
+         5.   └─BSgenome::getSeq(genome, myPeakList, as.character = TRUE)
+         6.     └─BSgenome (local) .local(x, ...)
+         7.       └─BSgenome:::.extractFromBSgenomeMultipleSequences(...)
+         8.         ├─BiocGenerics::lapply(...)
+         9.         └─base::lapply(...)
+        10.           └─BSgenome (local) FUN(X[[i]], ...)
+        11.             └─BSgenome:::.getOneSeqFromBSgenomeMultipleSequences(...)
+       
+       [ FAIL 1 | WARN 1 | SKIP 6 | PASS 320 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
 
-*   checking Rd \usage sections ... WARNING
-    ```
-    Duplicated \argument entries in Rd file 'champ.SVD.Rd':
-      ‘Rplot’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘testseq.fasta’
+     ```
 
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'minfi', 'ChAMPdata', 'DMRcate', 'Illumina450ProbeVariants.db',
-      'IlluminaHumanMethylationEPICmanifest', 'DT', 'RPMM'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
+# cliqueMS (1.28.0)
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        doc       3.6Mb
-        extdata   1.9Mb
-    ```
+* GitHub: <https://github.com/osenan/cliqueMS>
+* Email: <mailto:oriol.senan@praenoscere.com>
 
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Package listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘rmarkdown’
-    A package should be listed in only one of these fields.
-    ```
+Run `revdepcheck::revdep_details(, "cliqueMS")` for more info
 
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    No methods found in package 'RSQLite' for request: 'dbListFields' when loading 'lumi'
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
+## In both
+
+*   checking whether package ‘cliqueMS’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       SystemRequirements specified C++11: support has been removed
+     See ‘/scratch/henrik/revdep/matrixStats/checks/cliqueMS/new/cliqueMS.Rcheck/00install.out’ for details.
+     ```
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
+
+# Clomial (1.50.0)
+
+* Email: <mailto:zare@u.washington.edu>
+
+Run `revdepcheck::revdep_details(, "Clomial")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+       Use c() or as.vector() instead.
+     Warning in (Rj - Xj)/(1 - piBinom) :
+       Recycling array of length 1 in vector-array arithmetic is deprecated.
+       Use c() or as.vector() instead.
+     Error: processing vignette 'Clonal_decomposition_by_Clomial.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'Clonal_decomposition_by_Clomial.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `cite.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.15 ^^M
+             
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘Clonal_decomposition_by_Clomial.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘Clonal_decomposition_by_Clomial.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# clusterExperiment (2.34.0)
+
+* GitHub: <https://github.com/epurdom/clusterExperiment>
+* Email: <mailto:epurdom@stat.berkeley.edu>
+
+Run `revdepcheck::revdep_details(, "clusterExperiment")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: 'prettydoc'
-      All declared Imports should be used.
-    Package in Depends field not imported from: 'DT'
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘NMF’
+       All declared Imports should be used.
+     ```
+
+*   checking foreign function calls ... NOTE
+     ```
+     Foreign function calls to a different package:
+       .C(ape::node_depth, ...)
+       .C(ape::node_depth_edgelength, ...)
+       .C(ape::node_height, ...)
+       .C(ape::node_height_clado, ...)
+     See chapter ‘System and foreign language interfaces’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# clustifyr (1.26.0)
+
+* GitHub: <https://github.com/rnabioco/clustifyr>
+* Email: <mailto:ray.sinensis@gmail.com>
+
+Run `revdepcheck::revdep_details(, "clustifyr")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# cmapR (1.26.0)
+
+* GitHub: <https://github.com/cmap/cmapR>
+* Email: <mailto:ted.e.natoli@gmail.com>
+
+Run `revdepcheck::revdep_details(, "cmapR")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .dockerignore
+       docs/build/html/.buildinfo
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘BiocManager’
+     'library' or 'require' call not declared from: ‘BiocManager’
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘dataset_n272x978.gct’ ‘dataset_n272x978.gctx’
+     ```
+
+# cna (4.1.0)
+
+* Email: <mailto:mathias.ambuehl@consultag.ch>
+* GitHub mirror: <https://github.com/cran/cna>
+
+Run `revdepcheck::revdep_details(, "cna")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     --- re-building ‘cna.Rnw’ using Sweave
+     Registered S3 method overwritten by 'cna':
+       method          from
+       some.data.frame car 
+     Error: processing vignette 'cna.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'cna.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `nicefrac.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.13 \usepackage
+                     {float}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building 'cna.Rnw'
+     
+     SUMMARY: processing the following file failed:
+       'cna.Rnw'
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# coin (1.4-6)
+
+* Email: <mailto:Torsten.Hothorn@R-project.org>
+* GitHub mirror: <https://github.com/cran/coin>
+
+Run `revdepcheck::revdep_details(, "coin")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.81 ^^M
+             
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘LegoCondInf.Rnw’
+     
+     --- re-building ‘MAXtest.Rnw’ using Sweave
+     Loading required package: survival
+     --- finished re-building ‘MAXtest.Rnw’
+     
+     --- re-building ‘coin.Rnw’ using Sweave
+     Loading required package: coin
+     Loading required package: survival
+     Warning in .local(object, ...) :
+       p-values may be incorrect due to violation of the subset pivotality condition
+     --- finished re-building ‘coin.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘LegoCondInf.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# COINr (1.1.14)
+
+* GitHub: <https://github.com/bluefoxr/COINr>
+* Email: <mailto:william.becker@bluefoxdata.eu>
+* GitHub mirror: <https://github.com/cran/COINr>
+
+Run `revdepcheck::revdep_details(, "COINr")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+       Missing dependency on R >= 4.1.0 because package code uses the pipe
+       |> or function shorthand \(...) syntax added in R 4.1.0.
+       File(s) using such syntax:
+         ‘utils.R’
+     ```
+
+# cola (2.20.0)
+
+* GitHub: <https://github.com/jokergoo/cola>
+* Email: <mailto:guzuguang@suat-sz.edu.cn>
+
+Run `revdepcheck::revdep_details(, "cola")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# CompCausal (0.1.0.5)
+
+* GitHub: <https://github.com/UofUEpiBio/CompCausal>
+* Email: <mailto:jennifer.xu@hsc.utah.edu>
+* GitHub mirror: <https://github.com/cran/CompCausal>
+
+Run `revdepcheck::revdep_details(, "CompCausal")` for more info
+
+## In both
+
+*   checking package dependencies ... ERROR
+     ```
+     Package required but not available: ‘ManifoldOptim’
+     
+     See section ‘The DESCRIPTION file’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+# compcodeR (1.50.0)
+
+* GitHub: <https://github.com/csoneson/compcodeR>
+* Email: <mailto:charlottesoneson@gmail.com>
+
+Run `revdepcheck::revdep_details(, "compcodeR")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     length:
+       function(x)
+     length.matrix<-:
+       function(x, value)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     Documented arguments not in \usage in Rd file 'generateLengthsPhylo.Rd':
+       ‘lengths.lambda’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# ComplexHeatmap (2.30.0)
+
+* GitHub: <https://github.com/jokergoo/ComplexHeatmap>
+* Email: <mailto:guzuguang@suat-sz.edu.cn>
+
+Run `revdepcheck::revdep_details(, "ComplexHeatmap")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     print:
+       function(x, ...)
+     print.dendrogram:
+       function(x)
+     
+     rep:
+       function(x, ...)
+     rep.list:
+       function(x, n)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking package vignettes ... NOTE
+     ```
+     Package vignettes with \VignetteEngine{} not specifying an engine package:
+       ‘complex_heatmap.rmd’
+       ‘most_probably_asked_questions.Rmd’
+     Engines should be specified as \VignetteEngine{PKG::ENG}.
+     ```
+
+# condiments (1.22.0)
+
+* GitHub: <https://github.com/HectorRDB/condiments>
+* Email: <mailto:hector.rouxdebezieux@berkeley.edu>
+
+Run `revdepcheck::revdep_details(, "condiments")` for more info
+
+## In both
 
 *   checking R code for possible problems ... NOTE
-    ```
-    champ.DMR: possible error in dmrcate(myannotation, min.cpgs =
-      minProbes, lambda = lambda, C = C, mc.cores = cores): unused argument
-      (mc.cores = cores)
-    champ.ebGSEA : gseaWTfn: no visible global function definition for
-      'wilcox.test'
-    champ.ebGSEA: no visible global function definition for 'stopCluster'
-    champ.norm: no visible global function definition for 'stopCluster'
-    champ.process: no visible global function definition for 'champ.EpiMod'
-    Undefined global functions or variables:
-      champ.EpiMod stopCluster wilcox.test
-    Consider adding
-      importFrom("stats", "wilcox.test")
-    to your NAMESPACE file.
-    ```
+     ```
+     ...
+     .fateSelectionTest: no visible binding for global variable ‘pair’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/fateSelectionTest.R:13-48)
+     .fateSelectionTest: no visible binding for global variable ‘statistic’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/fateSelectionTest.R:13-48)
+     .fateSelectionTest: no visible binding for global variable ‘p.value’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/fateSelectionTest.R:13-48)
+     .multiple_samples: no visible binding for global variable ‘p.value’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/multiple_samples.R:18-25)
+     .progressionTest: no visible binding for global variable ‘lineage’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/progressionTest.R:24-86)
+     .progressionTest: no visible binding for global variable ‘statistic’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/progressionTest.R:24-86)
+     .progressionTest: no visible binding for global variable ‘p.value’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/progressionTest.R:24-86)
+     .topologyTest_multipleSamples: no visible binding for global variable
+       ‘p.value’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/multiple_samples.R:49-56)
+     fateSelectionTest_multipleSamples,SlingshotDataSet: no visible binding
+       for global variable ‘condition’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/multiple_samples.R:100-102)
+     progressionTest_multipleSamples,SlingshotDataSet: no visible binding
+       for global variable ‘condition’
+       (/scratch/henrik/revdep/matrixStats/checks/condiments/new/condiments.Rcheck/00_pkg_src/condiments/R/multiple_samples.R:189-191)
+     Undefined global functions or variables:
+       . Samples condition lineage p.value pair statistic
+     ```
 
-# ChemoSpec2D
+# consensus (1.32.0)
 
-<details>
+* Email: <mailto:t.peters@garvan.org.au>
 
-* Version: 0.5.0
-* GitHub: https://github.com/bryanhanson/ChemoSpec2D
-* Source code: https://github.com/cran/ChemoSpec2D
-* Date/Publication: 2021-10-11 07:40:38 UTC
-* Number of recursive dependencies: 100
+Run `revdepcheck::revdep_details(, "consensus")` for more info
 
-Run `revdepcheck::revdep_details(, "ChemoSpec2D")` for more info
+## In both
 
-</details>
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘consensus.Rnw’ using knitr
+     Error: processing vignette 'consensus.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'consensus.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `breakurl.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.55 \usepackage
+                     {amsmath}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘consensus.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘consensus.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# Coralysis (1.4.0)
+
+* GitHub: <https://github.com/elolab/Coralysis>
+* Email: <mailto:aggode@utu.fi>
+
+Run `revdepcheck::revdep_details(, "Coralysis")` for more info
+
+## In both
+
+*   checking examples ... WARNING
+     ```
+     Found the following significant warnings:
+     
+       Warning in getTopHVGs(b, n = nhvg) : 'getTopHVGs' is deprecated.
+       Warning in fitTrendVar(fm, fv, ...) : 'fitTrendVar' is deprecated.
+       Warning in getTopHVGs(b, n = nhvg) : 'getTopHVGs' is deprecated.
+       Warning in fitTrendVar(fm, fv, ...) : 'fitTrendVar' is deprecated.
+       Warning in getTopHVGs(b, n = nhvg) : 'getTopHVGs' is deprecated.
+       Warning in fitTrendVar(fm, fv, ...) : 'fitTrendVar' is deprecated.
+     Deprecated functions may be defunct as soon as of the next release of
+     R.
+     See ?Deprecated.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘utils’
+       All declared Imports should be used.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     PlotDimRed: no visible global function definition for ‘tail’
+     PlotExpression: no visible global function definition for ‘tail’
+     PlotDimRed,SingleCellExperiment: no visible global function definition
+       for ‘tail’
+     PlotExpression,SingleCellExperiment: no visible global function
+       definition for ‘tail’
+     Undefined global functions or variables:
+       tail
+     Consider adding
+       importFrom("utils", "tail")
+     to your NAMESPACE file.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘scales’
+     ```
+
+# cpam (0.2.1)
+
+* GitHub: <https://github.com/l-a-yates/cpam>
+* Email: <mailto:luke.yates@utas.edu.au>
+* GitHub mirror: <https://github.com/cran/cpam>
+
+Run `revdepcheck::revdep_details(, "cpam")` for more info
 
 ## In both
 
 *   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘ChemoSpec2D.Rmd’ using rmarkdown
-    ! Undefined control sequence.
-    l.66 \NewDocumentCommand
-                            \citeproctext{}{} 
-    
-    Error: processing vignette 'ChemoSpec2D.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/ChemoSpec2D/new/ChemoSpec2D.Rcheck/vign_test/ChemoSpec2D/vignettes/ChemoSpec2D.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See ChemoSpec2D.log for more info.
-    --- failed re-building ‘ChemoSpec2D.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘ChemoSpec2D.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
+     ```
+     ...
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     loadNamespace(x)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from cpam.Rmd:189-192 [clusters-1]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     codetools
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from cpam.Rmd:189-192 [clusters-1]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     NULL
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'cpam.Rmd' failed with diagnostics:
+     there is no package called 'codetools'
+     --- failed re-building ‘cpam.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘cpam.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-# ChIPpeakAnno
+# CRISPRball (1.10.0)
 
-<details>
+* GitHub: <https://github.com/j-andrews7/CRISPRball>
+* Email: <mailto:jared.andrews07@gmail.com>
 
-* Version: 3.40.0
-* GitHub: NA
-* Source code: https://github.com/cran/ChIPpeakAnno
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 230
+Run `revdepcheck::revdep_details(, "CRISPRball")` for more info
 
-Run `revdepcheck::revdep_details(, "ChIPpeakAnno")` for more info
+## In both
 
-</details>
+*   checking tests ...
+     ```
+     ...
+        14. └─curl:::raise_libcurl_error(48L, "An unknown option was passed in to libcurl")
+       ── Error ('test-utils_depmap.R:136:5'): .make_gene_tag handles non-existent genes ──
+       <curl_error_unknown_option/curl_error/error/condition>
+       Error in `handle_data(handle)`: An unknown option was passed in to libcurl
+       Backtrace:
+            ▆
+         1. ├─CRISPRball:::.make_gene_tag(gene) at test-utils_depmap.R:136:5
+         2. │ ├─mygene::query(gene, fields = "all", size = 1) at CRISPRball/R/utils_depmap.R:295:5
+         3. │ └─mygene::query(gene, fields = "all", size = 1)
+         4. │   ├─mygene::query(q, ..., return.as = return.as, mygene = mygene)
+         5. │   └─mygene::query(q, ..., return.as = return.as, mygene = mygene)
+         6. │     ├─mygene:::.request.get(mygene, paste("/query/", sep = ""), params)
+         7. │     └─mygene:::.request.get(mygene, paste("/query/", sep = ""), params)
+         8. │       └─httr::GET(url, query = params, config = add_headers(headers))
+         9. │         └─httr:::request_perform(req, hu$handle$handle)
+        10. │           ├─httr:::request_fetch(req$output, req$url, handle)
+        11. │           └─httr:::request_fetch.write_memory(req$output, req$url, handle)
+        12. │             └─curl::curl_fetch_memory(url, handle = handle)
+        13. │               └─curl::handle_data(handle)
+        14. └─curl:::raise_libcurl_error(48L, "An unknown option was passed in to libcurl")
+       
+       [ FAIL 2 | WARN 0 | SKIP 0 | PASS 127 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Testing for internet connectivity via https_proxy... success!
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘depmap_db.sqlite’
+     ```
+
+# crlmm (1.71.0)
+
+* Email: <mailto:benilton@unicamp.br>
+
+Run `revdepcheck::revdep_details(, "crlmm")` for more info
 
 ## In both
 
 *   checking examples ... ERROR
-    ```
-    Running examples in ‘ChIPpeakAnno-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: findEnhancers
-    > ### Title: Find possible enhancers depend on DNA interaction data
-    > ### Aliases: findEnhancers
-    > ### Keywords: misc
-    > 
-    > ### ** Examples
-    > 
-    ...
-    
-     Try to keep the seqname style consistent.
-    
-     Try to keep the seqname style consistent.
-    >   data("myPeakList")
-    >   findEnhancers(myPeakList[500:1000], annoData, DNAinteractiveData)
-    Error in findEnhancers(myPeakList[500:1000], annoData, DNAinteractiveData) : 
-      length(intersect(seqlevelsStyle(peaks), seqlevelsStyle(annoData))) >  .... is not TRUE
-    Calls: findEnhancers -> stopifnot
-    Execution halted
-    ```
+     ```
+     ...
+     Attaching package: ‘Biobase’
+     
+     The following object is masked from ‘package:ExperimentHub’:
+     
+         cache
+     
+     The following object is masked from ‘package:AnnotationHub’:
+     
+         cache
+     
+     /-------------------------------------------\
+     |         SAMPLE HAPMAP SNP 6.0             |
+     |-------------------------------------------|
+     | Data obtained from http://www.hapmap.org  |
+     | This package is meant to be used only for |
+     | demonstration of BioConductor packages.   |
+     | Access http://www.hapmap.org for details. |
+     |-------------------------------------------|
+     | The contents of this package are provided |
+     | in good faith and the maintainer does not |
+     | warrant their accuracy.                   |
+     \-------------------------------------------/
+     Error in read.celfile.header(filenames[1]) : Could not open file NA
+     Calls: crlmm -> snprma -> read.celfile.header
+     Execution halted
+     ```
 
 *   checking tests ...
-    ```
-      Running ‘runTests.R’
-     ERROR
-    Running the tests in ‘tests/runTests.R’ failed.
-    Last 50 lines of output:
-      INFO [2024-12-28 18:46:14] [1] "serif"
-      INFO [2024-12-28 18:46:14] 
-      INFO [2024-12-28 18:46:14] $x
-      INFO [2024-12-28 18:46:14] $x$TF1
-      INFO [2024-12-28 18:46:14] [1] 3 4 5
-      INFO [2024-12-28 18:46:14] 
-    ...
-        6.     └─BSgenome (local) .local(x, ...)
-        7.       └─BSgenome:::.extractFromBSgenomeMultipleSequences(...)
-        8.         ├─BiocGenerics::lapply(...)
-        9.         └─base::lapply(...)
-       10.           └─BSgenome (local) FUN(X[[i]], ...)
-       11.             └─BSgenome:::.getOneSeqFromBSgenomeMultipleSequences(...)
-      
-      [ FAIL 1 | WARN 3 | SKIP 6 | PASS 316 ]
-      Error: Test failures
-      Execution halted
-    ```
+     ```
+     ...
+       Error in read.celfile.header(filenames[1]) : Could not open file NA
+       In addition: Warning message:
+       replacing previous import 'BiocGenerics::version' by 'BiocManager::version' when loading 'AnnotationHub' 
+       Error in crlmm(cels[c(1, 1, 2)]) : sample identifiers are not unique
+       
+       
+       RUNIT TEST PROTOCOL -- Tue Dec  1 06:23:49 2026 
+       *********************************************** 
+       Number of test functions: 3 
+       Number of errors: 1 
+       Number of failures: 0 
+       
+        
+       1 Test Suite : 
+       crlmm RUnit Tests - 3 test functions, 1 error, 0 failures
+       ERROR in test_crlmm: Error in read.celfile.header(filenames[1]) : Could not open file NA
+       
+       Test files with failing tests
+       
+          test_crlmm.R 
+            test_crlmm 
+       
+       
+       Error in crlmm:::.test() : unit tests failed for package crlmm
+       Execution halted
+     ```
 
 *   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘ChIPpeakAnno.Rmd’ using rmarkdown
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-9-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-9-2.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-9-3.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-11-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-18-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-19-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-20-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/ChIPpeakAnno/new/ChIPpeakAnno.Rcheck/vign_test/ChIPpeakAnno/vignettes/ChIPpeakAnno_files/figure-html/unnamed-chunk-21-1.png" but not available.
-    ...
-    Error in .readFromCache(bfc, hash): Multiple cache results found.
-    Please clear your cache by running biomartCacheClear()
-    
-    --- failed re-building ‘ChIPpeakAnno.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘ChIPpeakAnno.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 27.9Mb
-      sub-directories of 1Mb or more:
-        R         1.0Mb
-        data     12.6Mb
-        doc       6.8Mb
-        extdata   7.2Mb
-    ```
-
-# cifti
-
-<details>
-
-* Version: 0.4.5
-* GitHub: NA
-* Source code: https://github.com/cran/cifti
-* Date/Publication: 2018-02-01 23:25:24 UTC
-* Number of recursive dependencies: 50
-
-Run `revdepcheck::revdep_details(, "cifti")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# cliqueMS
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/osenan/cliqueMS
-* Source code: https://github.com/cran/cliqueMS
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 166
-
-Run `revdepcheck::revdep_details(, "cliqueMS")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.5Mb
-      sub-directories of 1Mb or more:
-        libs   7.8Mb
-    ```
-
-# clusterExperiment
-
-<details>
-
-* Version: 2.26.0
-* GitHub: https://github.com/epurdom/clusterExperiment
-* Source code: https://github.com/cran/clusterExperiment
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 178
-
-Run `revdepcheck::revdep_details(, "clusterExperiment")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd \usage sections ... WARNING
-    ```
-    Undocumented arguments in Rd file 'renameClusters.Rd'
-      ‘object’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking contents of ‘data’ directory ... WARNING
-    ```
-    Output for data("rsecFluidigm", package = "clusterExperiment"):
-      Search path was changed
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 19.9Mb
-      sub-directories of 1Mb or more:
-        R      1.4Mb
-        data   3.6Mb
-        doc   12.0Mb
-        libs   2.4Mb
-    ```
-
-*   checking foreign function calls ... NOTE
-    ```
-    Foreign function calls to a different package:
-      .C(ape::node_depth, ...)
-      .C(ape::node_depth_edgelength, ...)
-      .C(ape::node_height, ...)
-      .C(ape::node_height_clado, ...)
-    See chapter ‘System and foreign language interfaces’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) ClusterExperiment-class.Rd:177-180: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterExperiment-class.Rd:181-182: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:70: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:71-77: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:78-84: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:85-94: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:95-97: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:98-99: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:104-105: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ClusterFunction-class.Rd:106: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) plottingFunctions.Rd:155-161: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) plottingFunctions.Rd:162-167: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) plottingFunctions.Rd:173-174: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) plottingFunctions.Rd:175-176: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) plottingFunctions.Rd:177-178: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) reduceFunctions.Rd:191-192: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) reduceFunctions.Rd:193-194: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) seqCluster.Rd:80-83: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) seqCluster.Rd:85-88: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) seqCluster.Rd:90-91: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Packages unavailable to check Rd xrefs: ‘scRNAseq’, ‘ConsensusClusterPlus’
-    ```
-
-# clustifyr
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/rnabioco/clustifyr
-* Source code: https://github.com/cran/clustifyr
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 156
-
-Run `revdepcheck::revdep_details(, "clustifyr")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.1Mb
-      sub-directories of 1Mb or more:
-        data   1.8Mb
-        doc    1.7Mb
-        help   1.0Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# cmapR
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/cmap/cmapR
-* Source code: https://github.com/cran/cmapR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 78
-
-Run `revdepcheck::revdep_details(, "cmapR")` for more info
-
-</details>
-
-## In both
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .dockerignore
-      docs/build/html/.buildinfo
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data      2.3Mb
-        extdata   2.1Mb
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    '::' or ':::' import not declared from: ‘BiocManager’
-    'library' or 'require' call not declared from: ‘BiocManager’
-    ```
-
-# cna
-
-<details>
-
-* Version: 3.6.2
-* GitHub: NA
-* Source code: https://github.com/cran/cna
-* Date/Publication: 2024-07-05 09:30:02 UTC
-* Number of recursive dependencies: 110
-
-Run `revdepcheck::revdep_details(, "cna")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘cna.Rnw’ using Sweave
-    Registered S3 method overwritten by 'cna':
-      method          from
-      some.data.frame car 
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'cna.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'cna.tex'
-    LaTeX errors:
-    ...
-    l.12 \usepackage
-                    {float}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building 'cna.Rnw'
-    
-    SUMMARY: processing the following file failed:
-      'cna.Rnw'
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.8Mb
-      sub-directories of 1Mb or more:
-        libs   8.4Mb
-    ```
-
-# CNVScope
-
-<details>
-
-* Version: 3.7.2
-* GitHub: https://github.com/jamesdalg/CNVScope
-* Source code: https://github.com/cran/CNVScope
-* Date/Publication: 2022-03-30 23:40:08 UTC
-* Number of recursive dependencies: 206
-
-Run `revdepcheck::revdep_details(, "CNVScope")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘HiCseg’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.2Mb
-      sub-directories of 1Mb or more:
-        doc       3.2Mb
-        extdata   1.7Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: 'Hmisc'
-      All declared Imports should be used.
-    ```
-
-# coin
-
-<details>
-
-* Version: 1.4-3
-* GitHub: NA
-* Source code: https://github.com/cran/coin
-* Date/Publication: 2023-09-27 16:10:02 UTC
-* Number of recursive dependencies: 20
-
-Run `revdepcheck::revdep_details(, "coin")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘Implementation.Rnw’ using Sweave
-    Loading required package: survival
-    Loading required package: grid
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    --- finished re-building ‘Implementation.Rnw’
-    
-    --- re-building ‘LegoCondInf.Rnw’ using Sweave
-    Loading required package: coin
-    ...
-      of the subset pivotality condition
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    --- finished re-building ‘coin.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘LegoCondInf.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# cola
-
-<details>
-
-* Version: 2.12.0
-* GitHub: https://github.com/jokergoo/cola
-* Source code: https://github.com/cran/cola
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 241
-
-Run `revdepcheck::revdep_details(, "cola")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.2Mb
-      sub-directories of 1Mb or more:
-        data      3.2Mb
-        extdata   1.0Mb
-        libs      2.5Mb
-    ```
-
-# compcodeR
-
-<details>
-
-* Version: 1.42.0
-* GitHub: https://github.com/csoneson/compcodeR
-* Source code: https://github.com/cran/compcodeR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 203
-
-Run `revdepcheck::revdep_details(, "compcodeR")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages which this enhances but not available for checking:
-      'rpanel', 'DSS'
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'generateLengthsPhylo.Rd':
-      ‘lengths.lambda’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# ComplexHeatmap
-
-<details>
-
-* Version: 2.22.0
-* GitHub: https://github.com/jokergoo/ComplexHeatmap
-* Source code: https://github.com/cran/ComplexHeatmap
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 117
-
-Run `revdepcheck::revdep_details(, "ComplexHeatmap")` for more info
-
-</details>
-
-## In both
-
-*   checking package vignettes ... NOTE
-    ```
-    Package vignettes with \VignetteEngine{} not specifying an engine package:
-      ‘complex_heatmap.rmd’
-      ‘most_probably_asked_questions.Rmd’
-    Engines should be specified as \VignetteEngine{PKG::ENG}.
-    ```
-
-# condiments
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/HectorRDB/condiments
-* Source code: https://github.com/cran/condiments
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 209
-
-Run `revdepcheck::revdep_details(, "condiments")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .condition_sling: no visible binding for global variable ‘.’
-    .condition_sling : <anonymous>: no visible binding for global variable
-      ‘.’
-    .distinct_inputs: no visible binding for global variable ‘Samples’
-    .distinct_inputs: no visible binding for global variable ‘.’
-    .fateSelectionTest: no visible binding for global variable ‘pair’
-    .fateSelectionTest: no visible binding for global variable ‘statistic’
-    .fateSelectionTest: no visible binding for global variable ‘p.value’
-    .multiple_samples: no visible binding for global variable ‘p.value’
-    .progressionTest: no visible binding for global variable ‘lineage’
-    ...
-    .progressionTest: no visible binding for global variable ‘statistic’
-    .progressionTest: no visible binding for global variable ‘p.value’
-    .topologyTest_multipleSamples: no visible binding for global variable
-      ‘p.value’
-    fateSelectionTest_multipleSamples,SlingshotDataSet: no visible binding
-      for global variable ‘condition’
-    progressionTest_multipleSamples,SlingshotDataSet: no visible binding
-      for global variable ‘condition’
-    Undefined global functions or variables:
-      . Samples condition lineage p.value pair statistic
-    ```
-
-# conquer
-
-<details>
-
-* Version: 1.3.3
-* GitHub: https://github.com/XiaoouPan/conquer
-* Source code: https://github.com/cran/conquer
-* Date/Publication: 2023-03-06 08:40:02 UTC
-* Number of recursive dependencies: 5
-
-Run `revdepcheck::revdep_details(, "conquer")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 24.8Mb
-      sub-directories of 1Mb or more:
-        libs  24.6Mb
-    ```
-
-# consensus
-
-<details>
-
-* Version: 1.24.0
-* GitHub: NA
-* Source code: https://github.com/cran/consensus
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 35
-
-Run `revdepcheck::revdep_details(, "consensus")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# cophescan
-
-<details>
-
-* Version: 1.4.1
-* GitHub: https://github.com/ichcha-m/cophescan
-* Source code: https://github.com/cran/cophescan
-* Date/Publication: 2024-06-11 15:20:20 UTC
-* Number of recursive dependencies: 113
-
-Run `revdepcheck::revdep_details(, "cophescan")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.1Mb
-      sub-directories of 1Mb or more:
-        data   3.5Mb
-        libs   3.1Mb
-    ```
-
-# corrcoverage
-
-<details>
-
-* Version: 1.2.1
-* GitHub: https://github.com/annahutch/corrcoverage
-* Source code: https://github.com/cran/corrcoverage
-* Date/Publication: 2019-12-06 23:20:12 UTC
-* Number of recursive dependencies: 73
-
-Run `revdepcheck::revdep_details(, "corrcoverage")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.6Mb
-      sub-directories of 1Mb or more:
-        extdata   3.8Mb
-        libs      1.4Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘data.table’
-      All declared Imports should be used.
-    ```
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# CRISPRball
-
-<details>
-
-* Version: 1.2.0
-* GitHub: https://github.com/j-andrews7/CRISPRball
-* Source code: https://github.com/cran/CRISPRball
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 248
-
-Run `revdepcheck::revdep_details(, "CRISPRball")` for more info
-
-</details>
-
-## In both
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# crlmm
-
-<details>
-
-* Version: 1.64.0
-* GitHub: NA
-* Source code: https://github.com/cran/crlmm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 68
-
-Run `revdepcheck::revdep_details(, "crlmm")` for more info
-
-</details>
-
-## In both
+     ```
+     ...
+     LaTeX2e <2026-06-01>
+     L3 programming layer <2026-09-09>
+     (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/article.cls
+     Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+     (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/share/texmf/tex/latex/Sweave.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/fontenc.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+     No file genotyping.aux.
+     (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/grfext/grfext.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg)))
+     Runaway argument?
+     ! File ended while scanning use of \FancyVerbGetLine.
+     <inserted text> 
+                     \par 
+     <*> genotyping.tex
+                       
+     ? 
+     ! Emergency stop.
+     <inserted text> 
+                     \par 
+     <*> genotyping.tex
+                       
+     !  ==> Fatal error occurred, no output PDF file produced!
+     Transcript written on genotyping.log.
+     make: *** [Makefile:10: vignettes] Error 1
+     Error in tools::buildVignettes(dir = "/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/vign_test/crlmm",  : 
+       running 'make' failed
+     Execution halted
+     ```
 
 *   checking Rd files ... WARNING
-    ```
-    checkRd: (5) CNSet-methods.Rd:39-41: \item in \describe must have non-empty label
-    checkRd: (5) CNSet-methods.Rd:65-67: \item in \describe must have non-empty label
-    checkRd: (5) CNSet-methods.Rd:69-71: \item in \describe must have non-empty label
-    checkRd: (-1) constructInf.Rd:35: Escaped LaTeX specials: \_ \_
-    checkRd: (-1) genotype.Illumina.Rd:48: Escaped LaTeX specials: \_ \_
-    checkRd: (-1) genotype.Illumina.Rd:127: Lost braces
-       127 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
-           |                                               ^
-    checkRd: (-1) preprocessInf.Rd:55: Escaped LaTeX specials: \_ \_
-    checkRd: (-1) readGenCallOutput.Rd:39: Lost braces
-        39 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
-           |                                               ^
-    checkRd: (-1) readIdatFiles.Rd:39: Escaped LaTeX specials: \_ \_
-    checkRd: (-1) readIdatFiles.Rd:55: Escaped LaTeX specials: \_ \_
-    checkRd: (-1) readIdatFiles.Rd:56: Escaped LaTeX specials: \_
-    checkRd: (-1) readIdatFiles.Rd:68: Lost braces
-        68 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
-           |                                               ^
-    checkRd: (-1) snprma.Rd:38: Escaped LaTeX specials: \_ \_
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.9Mb
-      sub-directories of 1Mb or more:
-        R      1.2Mb
-        data   2.7Mb
-    ```
+     ```
+     checkRd: (5) CNSet-methods.Rd:39-41: \item in \describe must have non-empty label
+     checkRd: (5) CNSet-methods.Rd:65-67: \item in \describe must have non-empty label
+     checkRd: (5) CNSet-methods.Rd:69-71: \item in \describe must have non-empty label
+     checkRd: (-1) constructInf.Rd:35: Escaped LaTeX specials: \_ \_
+     checkRd: (-1) genotype.Illumina.Rd:48: Escaped LaTeX specials: \_ \_
+     checkRd: (-1) genotype.Illumina.Rd:127: Lost braces
+        127 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
+            |                                               ^
+     checkRd: (-1) preprocessInf.Rd:55: Escaped LaTeX specials: \_ \_
+     checkRd: (-1) readGenCallOutput.Rd:39: Lost braces
+         39 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
+            |                                               ^
+     checkRd: (-1) readIdatFiles.Rd:39: Escaped LaTeX specials: \_ \_
+     checkRd: (-1) readIdatFiles.Rd:55: Escaped LaTeX specials: \_ \_
+     checkRd: (-1) readIdatFiles.Rd:56: Escaped LaTeX specials: \_
+     checkRd: (-1) readIdatFiles.Rd:68: Lost braces
+         68 |   Ritchie ME, Carvalho BS, Hetrick KN, Tavar\'{e} S, Irizarry RA.
+            |                                               ^
+     checkRd: (-1) snprma.Rd:38: Escaped LaTeX specials: \_ \_
+     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Versioned 'LinkingTo' value for ‘preprocessCore’ is only usable in R >= 3.0.2
-    ```
+     ```
+     Versioned 'LinkingTo' value for ‘preprocessCore’ is only usable in R >= 3.0.2
+     ```
 
 *   checking whether startup messages can be suppressed ... NOTE
-    ```
-    No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
+     ```
+     No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    'library' or 'require' call to ‘RUnit’ in package code.
-      Please use :: or requireNamespace() instead.
-      See section 'Suggested packages' in the 'Writing R Extensions' manual.
-    Namespace in Imports field not imported from: ‘splines’
-      All declared Imports should be used.
-    Unexported object imported by a ':::' call: ‘Biobase:::assayDataEnvLock’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     'library' or 'require' call to ‘RUnit’ in package code.
+       Please use :: or requireNamespace() instead.
+       See section 'Suggested packages' in the 'Writing R Extensions' manual.
+     Namespace in Imports field not imported from: ‘splines’
+       All declared Imports should be used.
+     Unexported object imported by a ':::' call: ‘Biobase:::assayDataEnvLock’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    .test: no visible global function definition for ‘defineTestSuite’
-    .test: no visible global function definition for ‘runTestSuite’
-    .test: no visible global function definition for ‘printTextProtocol’
-    calculateRBafCNSet : processByChromosome: no visible global function
-      definition for ‘position’
-    genotypeInf: no visible binding for global variable ‘anno’
-    krlmm: no visible binding for global variable ‘VGLMparameters’
-    Undefined global functions or variables:
-      VGLMparameters anno defineTestSuite position printTextProtocol
-      runTestSuite
-    ```
+     ```
+     .test: no visible global function definition for ‘defineTestSuite’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/test_crlmm_package.R:29-32)
+     .test: no visible global function definition for ‘runTestSuite’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/test_crlmm_package.R:33)
+     .test: no visible global function definition for ‘printTextProtocol’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/test_crlmm_package.R:35)
+     calculateRBafCNSet : processByChromosome: no visible global function
+       definition for ‘position’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/methods-CNSet.R:568)
+     genotypeInf: no visible binding for global variable ‘anno’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/crlmm-illumina.R:1266)
+     krlmm: no visible binding for global variable ‘VGLMparameters’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/krlmm.R:30)
+     krlmm: no visible binding for global variable ‘VGLMparameters’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/krlmm.R:33)
+     krlmm: no visible binding for global variable ‘VGLMparameters’
+       (/scratch/henrik/revdep/matrixStats/checks/crlmm/new/crlmm.Rcheck/00_pkg_src/crlmm/R/krlmm.R:34)
+     Undefined global functions or variables:
+       VGLMparameters anno defineTestSuite position printTextProtocol
+       runTestSuite
+     ```
 
-# cSEM
+# crupR (1.6.0)
 
-<details>
+* GitHub: <https://github.com/akbariomgba/crupR>
+* Email: <mailto:omgba@molgen.mpg.de>
 
-* Version: 0.5.0
-* GitHub: https://github.com/M-E-Rademaker/cSEM
-* Source code: https://github.com/cran/cSEM
-* Date/Publication: 2022-11-24 17:50:05 UTC
-* Number of recursive dependencies: 127
+Run `revdepcheck::revdep_details(, "crupR")` for more info
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     ...
+     > files <- c(system.file('extdata', 'Condition1.H3K4me1.bam', package='crupR'),
+     +           system.file('extdata', 'Condition1.H3K4me3.bam', package='crupR'),
+     +           system.file('extdata', 'Condition1.H3K27ac.bam', package='crupR'),
+     +           system.file('extdata', 'Condition2.H3K4me1.bam', package='crupR'),
+     +           system.file('extdata', 'Condition2.H3K4me3.bam', package='crupR'),
+     +           system.file('extdata', 'Condition2.H3K27ac.bam', package='crupR'))
+     > 
+     > inputs <- c(rep(system.file('extdata', 'Condition1.Input.bam', package='crupR'), 3), 
+     +            rep(system.file('extdata', 'Condition2.Input.bam', package='crupR'),3))
+     >                                                        
+     > metaData <- data.frame(HM = rep(c('H3K4me1','H3K4me3','H3K27ac'),2),
+     +                       condition = c(1,1,1,2,2,2), replicate = c(1,1,1,1,1,1),
+     +                       bamFile = files, inputFile = inputs)
+     >                                             
+     > normalize(metaData = metaData, condition = 1, replicate = 1,
+     +     genome = 'mm10', sequencing = 'paired')
+     
+     
+     Prepare the binned genome ...
+     
+     Error in find_NCBI_assembly_ftp_dir(assembly_accession, assembly_name = assembly_name) : 
+       unable to find FTP dir for assembly GCF_000001635.26 in
+       https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/
+     Calls: normalize ... .form_assembly_report_url -> find_NCBI_assembly_ftp_dir
+     Execution halted
+     ```
+
+*   checking tests ...
+     ```
+     ...
+         5.     └─GenomeInfoDb::`seqlevelsStyle<-`(`*tmp*`, value = value)
+         6.       └─BiocGenerics::mapply(...)
+         7.         ├─BiocGenerics (local) standardGeneric("mapply")
+         8.         │ ├─BiocGenerics::eval(mc, env)
+         9.         │ └─base::eval(mc, env)
+        10.         │   └─base::eval(mc, env)
+        11.         └─base::mapply(...)
+        12.           └─GenomeInfoDb (local) `<fn>`(dots[[1L]][[1L]], dots[[2L]][[1L]], "NCBI")
+        13.             └─GenomeInfoDb:::.map_UCSC_seqlevels_to_NCBI_or_RefSeq(...)
+        14.               └─GenomeInfoDb::getChromInfoFromUCSC(genome, map.NCBI = TRUE)
+        15.                 └─GenomeInfoDb:::.get_chrom_info_for_registered_UCSC_genome(...)
+        16.                   ├─BiocGenerics::do.call(...)
+        17.                   ├─base::do.call(...)
+        18.                   └─GenomeInfoDb (local) `<fn>`(`<df[,4]>`, assembly_accession = "GCF_000001635.26")
+        19.                     └─GenomeInfoDb::getChromInfoFromNCBI(assembly_accession, assembly.units = AssemblyUnits)
+        20.                       └─GenomeInfoDb:::.get_NCBI_chrom_info_from_accession(...)
+        21.                         └─GenomeInfoDb:::.get_full_NCBI_chrom_info_from_accession(...)
+        22.                           └─GenomeInfoDb::fetch_assembly_report(accession, assembly_name = assembly_name)
+        23.                             └─GenomeInfoDb:::.form_assembly_report_url(...)
+        24.                               └─GenomeInfoDb::find_NCBI_assembly_ftp_dir(...)
+       
+       [ FAIL 3 | WARN 0 | SKIP 0 | PASS 33 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+      12.           └─GenomeInfoDb (local) `<fn>`(dots[[1L]][[1L]], dots[[2L]][[1L]], "NCBI")
+      13.             └─GenomeInfoDb:::.map_UCSC_seqlevels_to_NCBI_or_RefSeq(...)
+      14.               └─GenomeInfoDb::getChromInfoFromUCSC(genome, map.NCBI = TRUE)
+      15.                 └─GenomeInfoDb:::.get_chrom_info_for_registered_UCSC_genome(...)
+      16.                   ├─BiocGenerics::do.call(...)
+      17.                   ├─base::do.call(...)
+      18.                   └─GenomeInfoDb (local) `<fn>`(`<df[,4]>`, assembly_accession = "GCF_000001635.26")
+      19.                     └─GenomeInfoDb::getChromInfoFromNCBI(assembly_accession, assembly.units = AssemblyUnits)
+      20.                       └─GenomeInfoDb:::.get_NCBI_chrom_info_from_accession(...)
+      21.                         └─GenomeInfoDb:::.get_full_NCBI_chrom_info_from_accession(...)
+      22.                           └─GenomeInfoDb::fetch_assembly_report(accession, assembly_name = assembly_name)
+      23.                             └─GenomeInfoDb:::.form_assembly_report_url(...)
+      24.                               └─GenomeInfoDb::find_NCBI_assembly_ftp_dir(...)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'crupR-vignette.Rmd' failed with diagnostics:
+     unable to find FTP dir for assembly GCF_000001635.26 in
+       https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/
+     --- failed re-building ‘crupR-vignette.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘crupR-vignette.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# cSEM (0.7.1)
+
+* GitHub: <https://github.com/FloSchuberth/cSEM>
+* Email: <mailto:f.schuberth@utwente.nl>
+* GitHub mirror: <https://github.com/cran/cSEM>
 
 Run `revdepcheck::revdep_details(, "cSEM")` for more info
 
-</details>
-
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘Rdpack’
-      All declared Imports should be used.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘Rdpack’
+       All declared Imports should be used.
+     ```
 
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) calculateEffects.Rd:24: Lost braces; missing escapes or markup?
-        24 | equals (I-B)^{-1}Gamma. The indirect effect equals the difference between
-           |              ^
-    ```
+# cytofQC (2.2.0)
 
-# cytofQC
-
-<details>
-
-* Version: 1.6.0
-* GitHub: https://github.com/jillbo1000/cytofQC
-* Source code: https://github.com/cran/cytofQC
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 230
+* GitHub: <https://github.com/jillbo1000/cytofQC>
+* Email: <mailto:jflundell@gmail.com>
 
 Run `revdepcheck::revdep_details(, "cytofQC")` for more info
 
-</details>
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) initialGuess.Rd:28-30: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) initialGuess.Rd:31: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) initialGuess.Rd:32: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) initialGuess.Rd:33-34: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# cytoMEM (1.18.0)
+
+* GitHub: <https://github.com/cytolab/cytoMEM>
+* Email: <mailto:jonathan.irish@vanderbilt.edu>
+
+Run `revdepcheck::revdep_details(, "cytoMEM")` for more info
+
+## In both
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘output files’
+     ```
+
+# DaparToolshed (1.0.0)
+
+* GitHub: <https://github.com/edyp-lab/DaparToolshed>
+* Email: <mailto:samuel.wieczorek@cea.fr>
+
+Run `revdepcheck::revdep_details(, "DaparToolshed")` for more info
 
 ## In both
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) initialGuess.Rd:20-22: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) initialGuess.Rd:23: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) initialGuess.Rd:24: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) initialGuess.Rd:25-26: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
+     ```
+     prepare_Rd: DaparToolshed-aggregateRedistribution.Rd:88-90: Dropping empty section ‘Iterative aggregation function’
+     ```
 
-# cytomapper
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘foo.xlsx’
+     ```
 
-<details>
+*   checking for detritus in the temp directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘tmpg9yickbe’ ‘tmpl9ue8tmb’
+     ```
 
-* Version: 1.18.0
-* GitHub: https://github.com/BodenmillerGroup/cytomapper
-* Source code: https://github.com/cran/cytomapper
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 161
+# DCATS (1.12.0)
 
-Run `revdepcheck::revdep_details(, "cytomapper")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.5Mb
-      sub-directories of 1Mb or more:
-        R     1.3Mb
-        doc   5.1Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘CATALYST’
-    ```
-
-# DCATS
-
-<details>
-
-* Version: 1.4.0
-* GitHub: NA
-* Source code: https://github.com/cran/DCATS
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 211
+* Email: <mailto:linxy29@connect.hku.hk>
 
 Run `revdepcheck::revdep_details(, "DCATS")` for more info
-
-</details>
 
 ## In both
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
+     ```
+     License stub is invalid DCF.
+     ```
 
 *   checking package subdirectories ... NOTE
-    ```
-    Found the following CITATION file in a non-standard place:
-      CITATION.cff
-    Most likely ‘inst/CITATION’ should be used instead.
-    ```
+     ```
+     Found the following CITATION file in a non-standard place:
+       CITATION.cff
+     Most likely ‘inst/CITATION’ should be used instead.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    svm_simMat: no visible binding for global variable ‘clusterRes’
-    Undefined global functions or variables:
-      clusterRes
-    ```
+     ```
+     svm_simMat: no visible binding for global variable ‘clusterRes’
+       (/scratch/henrik/revdep/matrixStats/checks/DCATS/new/DCATS.Rcheck/00_pkg_src/DCATS/R/svm_simMat.R:34)
+     Undefined global functions or variables:
+       clusterRes
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) multinom_EM.Rd:26: Lost braces
-        26 |   \code{simMM}, the input of simMM, code{X}, the input of X, \code{X_prop},
-           |                                         ^
-    ```
+     ```
+     checkRd: (-1) multinom_EM.Rd:26: Lost braces
+         26 |   \code{simMM}, the input of simMM, code{X}, the input of X, \code{X_prop},
+            |                                         ^
+     ```
 
-# ddtlcm
+# dearseq (1.26.0)
 
-<details>
-
-* Version: 0.2.1
-* GitHub: https://github.com/limengbinggz/ddtlcm
-* Source code: https://github.com/cran/ddtlcm
-* Date/Publication: 2024-04-04 02:32:57 UTC
-* Number of recursive dependencies: 154
-
-Run `revdepcheck::revdep_details(, "ddtlcm")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.1Mb
-      sub-directories of 1Mb or more:
-        data   3.9Mb
-    ```
-
-# dearseq
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/borishejblum/dearseq
-* Source code: https://github.com/cran/dearseq
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 158
+* GitHub: <https://github.com/borishejblum/dearseq>
+* Email: <mailto:boris.hejblum@u-bordeaux.fr>
 
 Run `revdepcheck::revdep_details(, "dearseq")` for more info
 
-</details>
-
 ## In both
 
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘dearseqUserguide.Rmd’ using rmarkdown
+     
+     Quitting from dearseqUserguide.Rmd:225-255 [baduel]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `library()`:
+     ! there is no package called 'BiocSet'
+     ---
+     Backtrace:
+         ▆
+      1. └─base::library(BiocSet)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'dearseqUserguide.Rmd' failed with diagnostics:
+     there is no package called 'BiocSet'
+     --- failed re-building ‘dearseqUserguide.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘dearseqUserguide.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) plot.dearseq.Rd:12: Lost braces; missing escapes or markup?
-        12 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
-           |                                                      ^
-    checkRd: (-1) plot_ord_pvals.Rd:13: Lost braces; missing escapes or markup?
-        13 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
-           |                                                      ^
-    checkRd: (-1) summary.dearseq.Rd:15: Lost braces; missing escapes or markup?
-        15 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
-           |                                                      ^
-    ```
+     ```
+     checkRd: (-1) plot.dearseq.Rd:12: Lost braces; missing escapes or markup?
+         12 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
+            |                                                      ^
+     checkRd: (-1) plot_ord_pvals.Rd:13: Lost braces; missing escapes or markup?
+         13 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
+            |                                                      ^
+     checkRd: (-1) summary.dearseq.Rd:15: Lost braces; missing escapes or markup?
+         15 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
+            |                                                      ^
+     ```
 
-# DelayedMatrixStats
+*   checking Rd cross-references ... NOTE
+     ```
+     Unknown package ‘BiocSet’ in Rd xrefs
+     ```
 
-<details>
+# DelayedMatrixStats (1.36.0)
 
-* Version: 1.28.0
-* GitHub: https://github.com/PeteHaitch/DelayedMatrixStats
-* Source code: https://github.com/cran/DelayedMatrixStats
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 65
+* GitHub: <https://github.com/PeteHaitch/DelayedMatrixStats>
+* Email: <mailto:peter.hickey@gmail.com>
 
 Run `revdepcheck::revdep_details(, "DelayedMatrixStats")` for more info
-
-</details>
 
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Missing object imported by a ':::' call: ‘DelayedArray:::.reduce_array_dimensions’
-    Unexported objects imported by ':::' calls:
-      ‘DelayedArray:::.get_ans_type’ ‘DelayedArray:::BLOCK_colVars’
-      ‘DelayedArray:::BLOCK_rowVars’ ‘DelayedArray:::RleArraySeed’
-      ‘DelayedArray:::get_Nindex_lengths’ ‘DelayedArray:::set_dim’
-      ‘DelayedArray:::set_dimnames’ ‘DelayedArray:::subset_by_Nindex’
-      ‘DelayedArray:::to_linear_index’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Missing object imported by a ':::' call: ‘DelayedArray:::.reduce_array_dimensions’
+     Unexported objects imported by ':::' calls:
+       ‘DelayedArray:::.get_ans_type’ ‘DelayedArray:::BLOCK_colVars’
+       ‘DelayedArray:::BLOCK_rowVars’ ‘DelayedArray:::RleArraySeed’
+       ‘DelayedArray:::get_Nindex_lengths’ ‘DelayedArray:::set_dim’
+       ‘DelayedArray:::set_dimnames’ ‘DelayedArray:::subset_by_Nindex’
+       ‘DelayedArray:::to_linear_index’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
-# DELocal
+# DeMixT (2.2.0)
 
-<details>
-
-* Version: 1.6.0
-* GitHub: https://github.com/dasroy/DELocal
-* Source code: https://github.com/cran/DELocal
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 118
-
-Run `revdepcheck::revdep_details(, "DELocal")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.4Mb
-      sub-directories of 1Mb or more:
-        extdata   8.5Mb
-    ```
-
-# DeMixT
-
-<details>
-
-* Version: 1.22.0
-* GitHub: NA
-* Source code: https://github.com/cran/DeMixT
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 138
+* Email: <mailto:RLi10@mdanderson.org>
 
 Run `revdepcheck::revdep_details(, "DeMixT")` for more info
 
-</details>
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       inst/doc/.gitkeep
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     DeMixT_GS : IF_inverse: no visible global function definition for ‘is’
+       (/scratch/henrik/revdep/matrixStats/checks/DeMixT/new/DeMixT.Rcheck/00_pkg_src/DeMixT/R/DeMixT_GS.R:130)
+     plot_dim: no visible global function definition for ‘is’
+       (/scratch/henrik/revdep/matrixStats/checks/DeMixT/new/DeMixT.Rcheck/00_pkg_src/DeMixT/R/DeMixT_Preprocessing.R:218-224)
+     Undefined global functions or variables:
+       is
+     Consider adding
+       importFrom("methods", "is")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
+
+# DepCens (0.2.3)
+
+* GitHub: <https://github.com/GabrielGrandemagne/DepCens>
+* Email: <mailto:silvana.schneider@ufrgs.br>
+* GitHub mirror: <https://github.com/cran/DepCens>
+
+Run `revdepcheck::revdep_details(, "DepCens")` for more info
 
 ## In both
 
-*   checking whether package ‘DeMixT’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘ggplot2::%+%’ by ‘psych::%+%’ when loading ‘DeMixT’
-      Warning: replacing previous import ‘SummarizedExperiment::distance’ by ‘psych::distance’ when loading ‘DeMixT’
-      Warning: replacing previous import ‘ggplot2::alpha’ by ‘psych::alpha’ when loading ‘DeMixT’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/DeMixT/new/DeMixT.Rcheck/00install.out’ for details.
-    ```
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     plot:
+       function(x, ...)
+     plot.weibull.t:
+       function(object)
+     
+     plot:
+       function(x, ...)
+     plot.mep.t:
+       function(object)
+     
+     plot:
+       function(x, ...)
+     plot.weibull.c:
+       function(object)
+     
+     plot:
+       function(x, ...)
+     plot.mep.c:
+       function(object)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
 
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'DeMixT_preprocessing.Rd':
-    DeMixT_preprocessing
-      Code: function(count.matrix, normal.id, tumor.id, selected.genes =
-                     9000, cutoff_normal_range = c(0.1, 1),
-                     cutoff_tumor_range = c(0, 2.5), cutoff_step = 0.2)
-      Docs: function(count.matrix, normal.id, tumor.id, cutoff_normal_range
-                     = c(0.1, 1), cutoff_tumor_range = c(0, 2.5),
-                     cutoff_step = 0.2)
-      Argument names in code not in docs:
-        selected.genes
-      Mismatches in argument names:
-        Position: 4 Code: selected.genes Docs: cutoff_normal_range
-        Position: 5 Code: cutoff_normal_range Docs: cutoff_tumor_range
-        Position: 6 Code: cutoff_tumor_range Docs: cutoff_step
-    ```
+# DepecheR (1.30.0)
 
-*   checking Rd \usage sections ... WARNING
-    ```
-    Undocumented arguments in Rd file 'detect_suspicious_sample_by_hierarchical_clustering_2comp.Rd'
-      ‘labels’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'parallel', 'Rcpp', 'SummarizedExperiment', 'knitr', 'KernSmooth',
-      'matrixcalc', 'rmarkdown', 'DSS', 'dendextend', 'psych', 'sva'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.8Mb
-      sub-directories of 1Mb or more:
-        data   1.9Mb
-        doc    2.6Mb
-        libs   4.0Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    DeMixT_GS: no visible global function definition for ‘qchisq’
-    detect_suspicious_sample_by_hierarchical_clustering_2comp :
-      <anonymous>: no visible global function definition for ‘wilcox.test’
-    detect_suspicious_sample_by_hierarchical_clustering_2comp: no visible
-      global function definition for ‘prcomp’
-    detect_suspicious_sample_by_hierarchical_clustering_2comp: no visible
-      global function definition for ‘dist’
-    detect_suspicious_sample_by_hierarchical_clustering_2comp: no visible
-      global function definition for ‘hclust’
-    detect_suspicious_sample_by_hierarchical_clustering_2comp: no visible
-    ...
-    simulate_3comp: no visible global function definition for ‘DataFrame’
-    Undefined global functions or variables:
-      DataFrame SimpleList abline as.dendrogram dist hclust legend median
-      par points prcomp qchisq rainbow segments wilcox.test
-    Consider adding
-      importFrom("grDevices", "rainbow")
-      importFrom("graphics", "abline", "legend", "par", "points", "segments")
-      importFrom("stats", "as.dendrogram", "dist", "hclust", "median",
-                 "prcomp", "qchisq", "wilcox.test")
-    to your NAMESPACE file.
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' call not declared from: ‘calibrate’
-    ```
-
-# DepecheR
-
-<details>
-
-* Version: 1.22.0
-* GitHub: NA
-* Source code: https://github.com/cran/DepecheR
-* Date/Publication: 2024-10-30
-* Number of recursive dependencies: 124
+* Email: <mailto:jakob.theorell@ki.se>
 
 Run `revdepcheck::revdep_details(, "DepecheR")` for more info
-
-</details>
 
 ## In both
 
 *   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
 
 *   checking compiled code ... NOTE
-    ```
-    File ‘DepecheR/libs/DepecheR.so’:
-      Found ‘rand’, possibly from ‘rand’ (C)
-        Object: ‘Clusterer.o’
-      Found ‘srand’, possibly from ‘srand’ (C)
-        Objects: ‘Clusterer.o’, ‘InterfaceUtils.o’
-    
-    Compiled code should not call entry points which might terminate R nor
-    write to stdout/stderr instead of to the console, nor use Fortran I/O
-    nor system RNGs nor [v]sprintf.
-    
-    See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     File ‘DepecheR/libs/DepecheR.so’:
+       Found ‘rand’, possibly from ‘rand’ (C)
+         Object: ‘Clusterer.o’
+       Found ‘srand’, possibly from ‘srand’ (C)
+         Objects: ‘Clusterer.o’, ‘InterfaceUtils.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
 
-# DEqMS
+# DEqMS (1.32.0)
 
-<details>
-
-* Version: 1.24.0
-* GitHub: https://github.com/yafeng/DEqMS
-* Source code: https://github.com/cran/DEqMS
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 101
+* GitHub: <https://github.com/yafeng/DEqMS>
+* Email: <mailto:yafeng.zhu@outlook.com>
 
 Run `revdepcheck::revdep_details(, "DEqMS")` for more info
 
-</details>
-
 ## In both
 
+*   checking examples ... ERROR
+     ```
+     ...
+         mapply, match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+         rank, rbind, rownames, sapply, saveRDS, scale, sequence, table,
+         tapply, transform, unique, unsplit, which.max, which.min
+     
+     Loading required package: AnnotationHub
+     Loading required package: BiocFileCache
+     Loading required package: dbplyr
+     
+     Attaching package: ‘dbplyr’
+     
+     The following objects are masked from ‘package:dplyr’:
+     
+         ident, sql, sql_escape_ident, sql_escape_string
+     
+     Warning: replacing previous import ‘BiocGenerics::version’ by ‘BiocManager::version’ when loading ‘AnnotationHub’
+     > eh = ExperimentHub(localHub=TRUE)
+     Using 'localHub=TRUE'
+       If offline, please also see BiocManager vignette section on offline use
+     > query(eh, "DEqMS")
+     ExperimentHub with 0 records
+     # snapshotDate(): 2026-11-16
+     > dat.psm = eh[["EH1663"]]
+     Error: File not previously downloaded.
+       Run with 'localHub=FALSE'
+     Execution halted
+     ```
+
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Malformed Title field: should not end in a period.
-    ```
+     ```
+     Malformed Title field: should not end in a period.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: ‘matrixStats’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
+     ```
+     Packages in Depends field not imported from:
+       ‘dplyr’ ‘matrixStats’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
 
-# DESeq2
+# DESeq2 (1.54.1)
 
-<details>
-
-* Version: 1.46.0
-* GitHub: https://github.com/thelovelab/DESeq2
-* Source code: https://github.com/cran/DESeq2
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 192
+* GitHub: <https://github.com/thelovelab/DESeq2>
+* Email: <mailto:michaelisaiahlove@gmail.com>
 
 Run `revdepcheck::revdep_details(, "DESeq2")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.6Mb
-      sub-directories of 1Mb or more:
-        doc    3.0Mb
-        libs   4.3Mb
-    ```
+*   checking R code for possible problems ... NOTE
+     ```
+     plotPCA.DESeqTransform: no visible binding for global variable ‘.data’
+       (/scratch/henrik/revdep/matrixStats/checks/DESeq2/new/DESeq2.Rcheck/00_pkg_src/DESeq2/R/plots.R:280-290)
+     plotPCA,DESeqTransform: no visible binding for global variable ‘.data’
+       (/scratch/henrik/revdep/matrixStats/checks/DESeq2/new/DESeq2.Rcheck/00_pkg_src/DESeq2/R/plots.R:280-290)
+     Undefined global functions or variables:
+       .data
+     ```
 
-# detrendr
+# DHS.rates (0.9.2)
 
-<details>
-
-* Version: 0.6.15
-* GitHub: https://github.com/rorynolan/detrendr
-* Source code: https://github.com/cran/detrendr
-* Date/Publication: 2023-03-04 21:20:02 UTC
-* Number of recursive dependencies: 115
-
-Run `revdepcheck::revdep_details(, "detrendr")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 11.2Mb
-      sub-directories of 1Mb or more:
-        libs  10.0Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# DHS.rates
-
-<details>
-
-* Version: 0.9.2
-* GitHub: NA
-* Source code: https://github.com/cran/DHS.rates
-* Date/Publication: 2024-01-11 15:00:02 UTC
-* Number of recursive dependencies: 63
+* Email: <mailto:mahmoudelkasabi@gmail.com>
+* GitHub mirror: <https://github.com/cran/DHS.rates>
 
 Run `revdepcheck::revdep_details(, "DHS.rates")` for more info
 
-</details>
-
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘rlang’
-      All declared Imports should be used.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘rlang’
+       All declared Imports should be used.
+     ```
 
-# diffUTR
+# diffUTR (1.22.0)
 
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/ETHZ-INS/diffUTR
-* Source code: https://github.com/cran/diffUTR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 151
+* GitHub: <https://github.com/ETHZ-INS/diffUTR>
+* Email: <mailto:pierre-luc.germain@hest.ethz.ch>
 
 Run `revdepcheck::revdep_details(, "diffUTR")` for more info
 
-</details>
-
 ## In both
 
 *   checking R code for possible problems ... NOTE
-    ```
-    deuBinPlot: no visible binding for global variable 'x_start'
-    deuBinPlot: no visible binding for global variable 'x_end'
-    deuBinPlot: no visible binding for global variable 'y_start'
-    deuBinPlot: no visible binding for global variable 'y_end'
-    plotTopGenes: no visible binding for global variable 'sizeScore'
-    plotTopGenes: no visible binding for global variable 'q.value'
-    plotTopGenes: no visible binding for global variable 'density.ratio'
-    plotTopGenes: no visible binding for global variable 'geneMeanDensity'
-    plotTopGenes: no visible binding for global variable 'w.abs.coef'
-    plotTopGenes: no visible binding for global variable 'tmp'
-    plotTopGenes: no visible binding for global variable 'name'
-    Undefined global functions or variables:
-      density.ratio geneMeanDensity name q.value sizeScore tmp w.abs.coef
-      x_end x_start y_end y_start
-    ```
+     ```
+     ...
+     plotTopGenes: no visible binding for global variable 'geneMeanDensity'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:321-324)
+     plotTopGenes: no visible binding for global variable 'w.abs.coef'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:331-334)
+     plotTopGenes: no visible binding for global variable 'q.value'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:331-334)
+     plotTopGenes: no visible binding for global variable 'density.ratio'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:331-334)
+     plotTopGenes: no visible binding for global variable 'geneMeanDensity'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:331-334)
+     plotTopGenes: no visible binding for global variable 'tmp'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:331-334)
+     plotTopGenes: no visible binding for global variable 'w.abs.coef'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:337-339)
+     plotTopGenes: no visible binding for global variable 'q.value'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:337-339)
+     plotTopGenes: no visible binding for global variable 'density.ratio'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:337-339)
+     plotTopGenes: no visible binding for global variable 'geneMeanDensity'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:337-339)
+     plotTopGenes: no visible binding for global variable 'name'
+       (/scratch/henrik/revdep/matrixStats/checks/diffUTR/new/diffUTR.Rcheck/00_pkg_src/diffUTR/R/plot.R:347)
+     Undefined global functions or variables:
+       density.ratio geneMeanDensity name q.value sizeScore tmp w.abs.coef
+       x_end x_start y_end y_start
+     ```
 
 *   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    '::' or ':::' import not declared from: ‘ggbio’
-    ```
+     ```
+     '::' or ':::' import not declared from: ‘ggbio’
+     ```
 
-# Dino
+# Dino (1.20.0)
 
-<details>
-
-* Version: 1.12.0
-* GitHub: https://github.com/JBrownBiostat/Dino
-* Source code: https://github.com/cran/Dino
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 252
+* GitHub: <https://github.com/JBrownBiostat/Dino>
+* Email: <mailto:brownj@ds.dfci.harvard.edu>
 
 Run `revdepcheck::revdep_details(, "Dino")` for more info
 
-</details>
-
 ## In both
 
 *   checking R code for possible problems ... NOTE
-    ```
-    checkCounts: no visible global function definition for ‘as’
-    Undefined global functions or variables:
-      as
-    Consider adding
-      importFrom("methods", "as")
-    to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
-    contains 'methods').
-    ```
+     ```
+     checkCounts: no visible global function definition for ‘as’
+       (/scratch/henrik/revdep/matrixStats/checks/Dino/new/Dino.Rcheck/00_pkg_src/Dino/R/Checks.R:36)
+     Undefined global functions or variables:
+       as
+     Consider adding
+       importFrom("methods", "as")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
 
-# disbayes
+# DiscoRhythm (1.30.0)
 
-<details>
-
-* Version: 1.1.0
-* GitHub: https://github.com/chjackson/disbayes
-* Source code: https://github.com/cran/disbayes
-* Date/Publication: 2023-09-09 20:10:02 UTC
-* Number of recursive dependencies: 168
-
-Run `revdepcheck::revdep_details(, "disbayes")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘disbayes.Rmd’ using rmarkdown
-    
-    Quitting from lines 254-259 [unnamed-chunk-6] (disbayes.Rmd)
-    Error: processing vignette 'disbayes.Rmd' failed with diagnostics:
-    there is no package called 'codetools'
-    --- failed re-building ‘disbayes.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘disbayes.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 118.1Mb
-      sub-directories of 1Mb or more:
-        libs  117.2Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# DiscoRhythm
-
-<details>
-
-* Version: 1.22.0
-* GitHub: https://github.com/matthewcarlucci/DiscoRhythm
-* Source code: https://github.com/cran/DiscoRhythm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 158
+* GitHub: <https://github.com/matthewcarlucci/DiscoRhythm>
+* Email: <mailto:Matthew.Carlucci@camh.ca>
 
 Run `revdepcheck::revdep_details(, "DiscoRhythm")` for more info
 
-</details>
-
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘data.table’
-      All declared Imports should be used.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘data.table’
+       All declared Imports should be used.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    discoApp: no visible binding for global variable ‘.discorhythm_ncores’
-    discoApp: no visible binding for global variable ‘.discorhythm_local’
-    discoBatch: no visible binding for global variable ‘discoODAres’
-    Undefined global functions or variables:
-      .discorhythm_local .discorhythm_ncores discoODAres
-    ```
+     ```
+     discoApp: no visible binding for global variable ‘.discorhythm_ncores’
+       (/scratch/henrik/revdep/matrixStats/checks/DiscoRhythm/new/DiscoRhythm.Rcheck/00_pkg_src/DiscoRhythm/R/disco.R:143)
+     discoApp: no visible binding for global variable ‘.discorhythm_local’
+       (/scratch/henrik/revdep/matrixStats/checks/DiscoRhythm/new/DiscoRhythm.Rcheck/00_pkg_src/DiscoRhythm/R/disco.R:145)
+     discoBatch: no visible binding for global variable ‘discoODAres’
+       (/scratch/henrik/revdep/matrixStats/checks/DiscoRhythm/new/DiscoRhythm.Rcheck/00_pkg_src/DiscoRhythm/R/disco.R:105)
+     Undefined global functions or variables:
+       .discorhythm_local .discorhythm_ncores discoODAres
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) discoParseMeta.Rd:28: Escaped LaTeX specials: \_
-    checkRd: (-1) discoParseMeta.Rd:29: Escaped LaTeX specials: \_
-    ```
+     ```
+     checkRd: (-1) discoParseMeta.Rd:28: Escaped LaTeX specials: \_
+     checkRd: (-1) discoParseMeta.Rd:29: Escaped LaTeX specials: \_
+     ```
 
-# dmrseq
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘DiscoRhythm_report.html’
+     ```
 
-<details>
+# dmrseq (1.34.0)
 
-* Version: 1.26.0
-* GitHub: NA
-* Source code: https://github.com/cran/dmrseq
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 156
+* Email: <mailto:keegan@stat.ubc.ca>
 
 Run `revdepcheck::revdep_details(, "dmrseq")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.5Mb
-      sub-directories of 1Mb or more:
-        data   4.8Mb
-        doc    1.3Mb
-    ```
-
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
+     ```
+     License stub is invalid DCF.
+     ```
 
-# Doscheda
+# Doscheda (1.36.0)
 
-<details>
-
-* Version: 1.28.0
-* GitHub: NA
-* Source code: https://github.com/cran/Doscheda
-* Date/Publication: 2024-11-01
-* Number of recursive dependencies: 157
+* Email: <mailto:br1contrino@yahoo.co.uk>
 
 Run `revdepcheck::revdep_details(, "Doscheda")` for more info
 
-</details>
-
 ## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.1Mb
-      sub-directories of 1Mb or more:
-        data             2.1Mb
-        doc              1.8Mb
-        shiny-examples   2.0Mb
-    ```
 
 *   checking Rd metadata ... NOTE
-    ```
-    Invalid package aliases in Rd file 'doscheda.Rd':
-      ‘doscheda-package’
-    ```
+     ```
+     Invalid package aliases in Rd file 'doscheda.Rd':
+       ‘doscheda-package’
+     ```
 
-# DSWE
+# EMDomics (2.44.0)
 
-<details>
-
-* Version: 1.8.2
-* GitHub: https://github.com/TAMU-AML/DSWE-Package
-* Source code: https://github.com/cran/DSWE
-* Date/Publication: 2024-02-17 15:40:02 UTC
-* Number of recursive dependencies: 83
-
-Run `revdepcheck::revdep_details(, "DSWE")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.6Mb
-      sub-directories of 1Mb or more:
-        data   2.8Mb
-        libs   7.5Mb
-    ```
-
-# dwp
-
-<details>
-
-* Version: 1.1
-* GitHub: NA
-* Source code: https://github.com/cran/dwp
-* Date/Publication: 2023-07-01 07:40:05 UTC
-* Number of recursive dependencies: 74
-
-Run `revdepcheck::revdep_details(, "dwp")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘GenEst’ ‘expint’ ‘numDeriv’
-      All declared Imports should be used.
-    ```
-
-# eaf
-
-<details>
-
-* Version: 2.5.1
-* GitHub: https://github.com/MLopez-Ibanez/eaf
-* Source code: https://github.com/cran/eaf
-* Date/Publication: 2024-08-19 22:20:02 UTC
-* Number of recursive dependencies: 41
-
-Run `revdepcheck::revdep_details(, "eaf")` for more info
-
-</details>
-
-## In both
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# easier
-
-<details>
-
-* Version: 1.12.0
-* GitHub: NA
-* Source code: https://github.com/cran/easier
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 194
-
-Run `revdepcheck::revdep_details(, "easier")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      ‘reannotate_genes’
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    compute_TF_activity: no visible binding for global variable ‘condition’
-    compute_TF_activity: no visible binding for global variable ‘score’
-    Undefined global functions or variables:
-      condition score
-    ```
-
-# EMDomics
-
-<details>
-
-* Version: 2.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/EMDomics
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 46
+* Email: <mailto:contact@sadhikamalladi.com> and Daniel Schmolze <emd@schmolze.com>
 
 Run `revdepcheck::revdep_details(, "EMDomics")` for more info
 
-</details>
-
 ## In both
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Authors@R field gives more than one person with maintainer role:
-      Sadhika Malladi <contact@sadhikamalladi.com> [aut, cre]
-      Daniel Schmolze <emd@schmolze.com> [aut, cre]
-    ```
+     ```
+     Authors@R field gives more than one person with maintainer role:
+       Sadhika Malladi <contact@sadhikamalladi.com> [aut, cre]
+       Daniel Schmolze <emd@schmolze.com> [aut, cre]
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    .cvm_pairwise_q: no visible global function definition for ‘combn’
-    .cvm_pairwise_q : <anonymous>: no visible global function definition
-      for ‘median’
-    .emd_gene_pairwise: no visible global function definition for ‘hist’
-    .emd_pairwise_q: no visible global function definition for ‘combn’
-    .emd_pairwise_q : <anonymous>: no visible global function definition
-      for ‘median’
-    .ks_pairwise_table: no visible global function definition for ‘ks.test’
-    calculate_cvm: no visible global function definition for ‘combn’
-    calculate_cvm : <anonymous>: no visible global function definition for
-    ...
-      ‘median’
-    calculate_ks_gene: no visible global function definition for ‘combn’
-    calculate_ks_gene: no visible global function definition for ‘ks.test’
-    Undefined global functions or variables:
-      combn hist ks.test median p.adjust
-    Consider adding
-      importFrom("graphics", "hist")
-      importFrom("stats", "ks.test", "median", "p.adjust")
-      importFrom("utils", "combn")
-    to your NAMESPACE file.
-    ```
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/EMD.R:132)
+     calculate_emd : <anonymous>: no visible global function definition for
+       ‘median’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/EMD.R:220)
+     calculate_emd_gene: no visible global function definition for ‘combn’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/EMD.R:303)
+     calculate_ks: no visible global function definition for ‘combn’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/KS.R:114)
+     calculate_ks : <anonymous>: no visible global function definition for
+       ‘p.adjust’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/KS.R:131)
+     calculate_ks : <anonymous>: no visible global function definition for
+       ‘median’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/KS.R:199)
+     calculate_ks_gene: no visible global function definition for ‘combn’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/KS.R:278)
+     calculate_ks_gene: no visible global function definition for ‘ks.test’
+       (/scratch/henrik/revdep/matrixStats/checks/EMDomics/new/EMDomics.Rcheck/00_pkg_src/EMDomics/R/KS.R:291)
+     Undefined global functions or variables:
+       combn hist ks.test median p.adjust
+     Consider adding
+       importFrom("graphics", "hist")
+       importFrom("stats", "ks.test", "median", "p.adjust")
+       importFrom("utils", "combn")
+     to your NAMESPACE file.
+     ```
 
 *   checking Rd metadata ... NOTE
-    ```
-    Invalid package aliases in Rd file 'emdomics-package.Rd':
-      ‘emdomics-package’
-    ```
+     ```
+     Invalid package aliases in Rd file 'emdomics-package.Rd':
+       ‘emdomics-package’
+     ```
 
-# ENmix
+# ENmix (1.50.0)
 
-<details>
-
-* Version: 1.42.0
-* GitHub: https://github.com/Bioconductor/ENmix
-* Source code: https://github.com/cran/ENmix
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 172
+* GitHub: <https://github.com/Bioconductor/ENmix>
+* Email: <mailto:xuz@niehs.nih.gov>
 
 Run `revdepcheck::revdep_details(, "ENmix")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 21.0Mb
-      sub-directories of 1Mb or more:
-        doc   2.3Mb
-    ```
+*   checking package dependencies ... ERROR
+     ```
+     Package required but not available: ‘RPMM’
+     
+     See section ‘The DESCRIPTION file’ in the ‘Writing R Extensions’
+     manual.
+     ```
 
-# EnrichedHeatmap
+# EnrichedHeatmap (1.44.0)
 
-<details>
-
-* Version: 1.36.0
-* GitHub: https://github.com/jokergoo/EnrichedHeatmap
-* Source code: https://github.com/cran/EnrichedHeatmap
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 96
+* GitHub: <https://github.com/jokergoo/EnrichedHeatmap>
+* Email: <mailto:guzuguang@suat-sz.edu.cn>
 
 Run `revdepcheck::revdep_details(, "EnrichedHeatmap")` for more info
 
-</details>
-
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 16.8Mb
-      sub-directories of 1Mb or more:
-        doc      13.8Mb
-        extdata   1.6Mb
-        libs      1.2Mb
-    ```
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
 
-# EpiDISH
+*   checking files in ‘vignettes’ ... NOTE
+     ```
+     Files named as vignettes but with no recognized vignette engine:
+        ‘vignettes/row_ordering.Rmd’
+     (Is a VignetteBuilder field missing?)
+     ```
 
-<details>
+# EpiDISH (2.30.0)
 
-* Version: 2.22.0
-* GitHub: https://github.com/sjczheng/EpiDISH
-* Source code: https://github.com/cran/EpiDISH
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 113
+* GitHub: <https://github.com/sjczheng/EpiDISH>
+* Email: <mailto:shijieczheng@gmail.com>
 
 Run `revdepcheck::revdep_details(, "EpiDISH")` for more info
 
-</details>
-
 ## In both
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘centCAB100i.m’
-    Undocumented data sets:
-      ‘centCAB100i.m’
-    All user-level objects in a package should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking data for ASCII and uncompressed saves ... WARNING
-    ```
-      Warning: large data file saved inefficiently:
-                       size ASCII compress
-      centCAB100i.rda 317Kb FALSE     none
-    ```
 
 *   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .travis.yml
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     Found the following hidden files and directories:
+       .travis.yml
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
-# epimutacions
+# epiregulon (2.4.0)
 
-<details>
+* GitHub: <https://github.com/xiaosaiyao/epiregulon>
+* Email: <mailto:xiaosai.yao@gmail.com>
 
-* Version: 1.10.0
-* GitHub: https://github.com/isglobal-brge/epimutacions
-* Source code: https://github.com/cran/epimutacions
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 241
-
-Run `revdepcheck::revdep_details(, "epimutacions")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "epiregulon")` for more info
 
 ## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘epimutacions.Rmd’ using rmarkdown
-    
-    Quitting from lines 610-611 [annot] (epimutacions.Rmd)
-    Error: processing vignette 'epimutacions.Rmd' failed with diagnostics:
-    Multiple cache results found.
-    Please clear your cache by running biomartCacheClear()
-    --- failed re-building ‘epimutacions.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘epimutacions.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
+     ```
+     License stub is invalid DCF.
+     ```
 
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) add_ensemble_regulatory.Rd:29: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) add_ensemble_regulatory.Rd:30-31: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) add_ensemble_regulatory.Rd:32: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) add_ensemble_regulatory.Rd:33-35: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
+# eseis (0.8.1)
 
-*   checking Rd cross-references ... NOTE
-    ```
-    Packages unavailable to check Rd xrefs: ‘CompQuadForm’, ‘car’
-    ```
-
-# epistasisGA
-
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/mnodzenski/epistasisGA
-* Source code: https://github.com/cran/epistasisGA
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 126
-
-Run `revdepcheck::revdep_details(, "epistasisGA")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 14.5Mb
-      sub-directories of 1Mb or more:
-        doc    4.1Mb
-        libs   9.9Mb
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) GADGETS.Rd:158: Lost braces
-       158 | the cluster. See code{run.gadgets} for additional details.}
-           |                      ^
-    ```
-
-# eseis
-
-<details>
-
-* Version: 0.8.0
-* GitHub: NA
-* Source code: https://github.com/cran/eseis
-* Date/Publication: 2024-11-24 13:40:02 UTC
-* Number of recursive dependencies: 61
+* Email: <mailto:michael.dietze@uni-goettingen.de>
+* GitHub mirror: <https://github.com/cran/eseis>
 
 Run `revdepcheck::revdep_details(, "eseis")` for more info
 
-</details>
-
 ## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.7Mb
-      sub-directories of 1Mb or more:
-        libs   3.7Mb
-    ```
 
 *   checking whether startup messages can be suppressed ... NOTE
-    ```
-    code for methods in class “Rcpp_SpatCategories” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatCategories” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatDataFrame” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatDataFrame” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatExtent” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatExtent” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatFactor” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatFactor” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatGraph” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatGraph” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    ...
-    code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
+     ```
+     ...
+     code for methods in class “Rcpp_SpatMessages” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatMessages” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatNetwork” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatNetwork” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatOptions” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatOptions” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRaster” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRaster” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterStack” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterStack” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatSRS” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatSRS” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
 
-# EstimationTools
+# evaluomeR (1.30.0)
 
-<details>
-
-* Version: 4.0.0
-* GitHub: https://github.com/Jaimemosg/EstimationTools
-* Source code: https://github.com/cran/EstimationTools
-* Date/Publication: 2022-12-10 07:20:02 UTC
-* Number of recursive dependencies: 123
-
-Run `revdepcheck::revdep_details(, "EstimationTools")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) integration.Rd:37-38: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) integration.Rd:39: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) integration.Rd:40: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) integration.Rd:41-42: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) loess.options.Rd:25-26: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) loess.options.Rd:27-28: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) maxlogLreg.Rd:138: Lost braces; missing escapes or markup?
-       138 | $j^{th}$ for all the observations.
-           |    ^
-    ```
-
-# evaluomeR
-
-<details>
-
-* Version: 1.22.0
-* GitHub: https://github.com/neobernad/evaluomeR
-* Source code: https://github.com/cran/evaluomeR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 117
+* GitHub: <https://github.com/neobernad/evaluomeR>
+* Email: <mailto:joseantonio.bernabe1@um.es>
 
 Run `revdepcheck::revdep_details(, "evaluomeR")` for more info
-
-</details>
 
 ## In both
 
 *   checking Rd metadata ... WARNING
-    ```
-    Rd files with duplicated alias 'getMetricRangeByCluster':
-      ‘getMetricRangeByCluster.Rd’ ‘getMetricsRelevancy.Rd’
-    ```
+     ```
+     Rd files with duplicated alias 'getMetricRangeByCluster':
+       ‘getMetricRangeByCluster.Rd’ ‘getMetricsRelevancy.Rd’
+     ```
 
 *   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘clusterbootWrapper’ ‘standardizeQualityData’
-      ‘standardizeStabilityData’
-    All user-level objects in a package should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+     ```
+     Undocumented code objects:
+       ‘clusterbootWrapper’ ‘standardizeQualityData’
+       ‘standardizeStabilityData’
+     All user-level objects in a package should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
 *   checking Rd \usage sections ... WARNING
-    ```
-    Undocumented arguments in Rd file 'quality.Rd'
-      ‘...’
-    
-    Undocumented arguments in Rd file 'qualityRange.Rd'
-      ‘...’
-    
-    Undocumented arguments in Rd file 'qualitySet.Rd'
-      ‘...’
-    
-    Undocumented arguments in Rd file 'stability.Rd'
-    ...
-      ‘...’
-    
-    Undocumented arguments in Rd file 'stabilitySet.Rd'
-      ‘...’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'SummarizedExperiment', 'MultiAssayExperiment', 'cluster', 'fpc',
-      'randomForest', 'flexmix', 'RSKC', 'sparcl'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
+     ```
+     Undocumented arguments in Rd file 'quality.Rd'
+       ‘...’
+     
+     Undocumented arguments in Rd file 'qualityRange.Rd'
+       ‘...’
+     
+     Undocumented arguments in Rd file 'qualitySet.Rd'
+       ‘...’
+     
+     Undocumented arguments in Rd file 'stability.Rd'
+       ‘...’
+     
+     Undocumented arguments in Rd file 'stabilityRange.Rd'
+       ‘...’
+     
+     Undocumented arguments in Rd file 'stabilitySet.Rd'
+       ‘...’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
 *   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘kableExtra’
-      All declared Imports should be used.
-    Packages in Depends field not imported from:
-      ‘RSKC’ ‘sparcl’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘kableExtra’
+       All declared Imports should be used.
+     Packages in Depends field not imported from:
+       ‘RSKC’ ‘sparcl’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
 
-# EventPointer
+# EventPointer (3.22.0)
 
-<details>
-
-* Version: 3.14.0
-* GitHub: https://github.com/jpromeror/EventPointer
-* Source code: https://github.com/cran/EventPointer
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 164
+* GitHub: <https://github.com/jpromeror/EventPointer>
+* Email: <mailto:jafhernandez@tecnun.es>
 
 Run `revdepcheck::revdep_details(, "EventPointer")` for more info
-
-</details>
 
 ## In both
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘SGSeq:::addFeatureID’ ‘SGSeq:::addGeneID’ ‘SGSeq:::edges’
-      ‘SGSeq:::exonGraph’ ‘SGSeq:::feature2name’ ‘SGSeq:::matchSGFeatures’
-      ‘SGSeq:::nodes’ ‘SGSeq:::propagateAnnotation’
-      ‘SGSeq:::splitCharacterList’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘SGSeq:::XS2strand’ ‘SGSeq:::addFeatureID’ ‘SGSeq:::addGeneID’
+       ‘SGSeq:::checkApplyResultsForErrors’ ‘SGSeq:::checkBamInfo’
+       ‘SGSeq:::checkSampleInfo’ ‘SGSeq:::completeMcols’
+       ‘SGSeq:::convertFpkmToCount’ ‘SGSeq:::edges’ ‘SGSeq:::exonGraph’
+       ‘SGSeq:::extractRangesFromFeatures’ ‘SGSeq:::feature2name’
+       ‘SGSeq:::filterGap’ ‘SGSeq:::generateWarningMessage’
+       ‘SGSeq:::matchSGFeatures’ ‘SGSeq:::nodes’ ‘SGSeq:::pfirst’
+       ‘SGSeq:::plast’ ‘SGSeq:::propagateAnnotation’ ‘SGSeq:::propagateXS’
+       ‘SGSeq:::rbindDfsWithoutRowNames’ ‘SGSeq:::splitCharacterList’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    EventDetection_transcriptome: no visible binding for global variable
-      ‘jj’
-    SF_Prediction: no visible binding for global variable ‘valueRanking’
-    SF_Prediction: no visible binding for global variable ‘PSI_table’
-    annotate2: no visible global function definition for
-      ‘addDummySpliceSites’
-    annotate2: no visible global function definition for ‘annotatePaths’
-    annotateFeatures2: no visible global function definition for
-      ‘matchTxFeatures’
-    callGRseq_parallel: no visible global function definition for
-    ...
-      ‘stopCluster’
-    fitgl: no visible binding for global variable ‘hist’
-    myphyper: no visible global function definition for ‘dhyper’
-    Undefined global functions or variables:
-      PSI_table addDummySpliceSites annotatePaths dhyper hist i ii jj
-      makeCluster matchTxFeatures stopCluster valueRanking
-    Consider adding
-      importFrom("graphics", "hist")
-      importFrom("stats", "dhyper")
-    to your NAMESPACE file.
-    ```
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/AuxFunctions.R:8045)
+     predictTxFeaturesTotal: no visible global function definition for
+       ‘generateCompleteMessage’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:1166)
+     predictTxFeaturesTotal: no visible global function definition for
+       ‘gr2co’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:1166)
+     processCounts: no visible global function definition for ‘endoapply’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:483)
+     processCounts: no visible global function definition for ‘endoapply’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:484)
+     processCounts: no visible global function definition for
+       ‘generateCompleteMessage’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:489)
+     processCounts: no visible global function definition for ‘gr2co’
+       (/scratch/henrik/revdep/matrixStats/checks/EventPointer/new/EventPointer.Rcheck/00_pkg_src/EventPointer/R/newAuxFunctions.R:489)
+     Undefined global functions or variables:
+       PSI_table addDummySpliceSites annotatePaths dhyper endoapply
+       generateCompleteMessage gr2co hist i ii jj makeWarningMessage
+       matchTxFeatures rmultinom sample_name valueRanking write.csv
+     Consider adding
+       importFrom("graphics", "hist")
+       importFrom("stats", "dhyper", "rmultinom")
+       importFrom("utils", "write.csv")
+     to your NAMESPACE file.
+     ```
 
-*   checking Rd \usage sections ... NOTE
-    ```
-    S3 methods shown with full name in Rd file 'InternalFunctions.Rd':
-      ‘sort.exons’
-    
-    The \usage entries for S3 methods should use the \method markup and not
-    their full name.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+# ExCluster (1.32.0)
 
-# ExCluster
-
-<details>
-
-* Version: 1.24.0
-* GitHub: NA
-* Source code: https://github.com/cran/ExCluster
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 50
+* Email: <mailto:rtann038@uottawa.ca>
 
 Run `revdepcheck::revdep_details(, "ExCluster")` for more info
-
-</details>
 
 ## In both
 
 *   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
-# ExpHunterSuite
+# ExpHunterSuite (1.22.0)
 
-<details>
-
-* Version: 1.14.0
-* GitHub: NA
-* Source code: https://github.com/cran/ExpHunterSuite
-* Date/Publication: 2024-11-01
-* Number of recursive dependencies: 304
+* Email: <mailto:jimrperkins@gmail.com>
 
 Run `revdepcheck::revdep_details(, "ExpHunterSuite")` for more info
 
-</details>
+## In both
+
+*   checking dependencies in R code ... WARNING
+     ```
+     Namespace in Imports field not imported from: ‘GenomicFeatures’
+       All declared Imports should be used.
+     Missing or unexported objects:
+       ‘DOSE::enrichDGN’ ‘DOSE::enrichDGNv’
+     Missing objects imported by ':::' calls:
+       ‘clusterProfiler:::enricher_internal’ ‘enrichplot:::fortify.internal’
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     enrich_density: no visible binding for global variable ‘attribute’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/functional_analysis_library.R:1210-1218)
+     enrich_density: no visible binding for global variable ‘Description’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/functional_analysis_library.R:1210-1218)
+     enrich_density: no visible binding for global variable ‘p.adjust’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/functional_analysis_library.R:1210-1218)
+     get_kegg_db_path: no visible binding for global variable ‘root_path’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/io_handling.R:153)
+     get_miRNA_ct: no visible binding for global variable ‘sig_pairs’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/miRNA_RNA_functions.R:627)
+     get_sig_genes: no visible binding for global variable ‘genes_tag’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/functional_analysis_library.R:101-102)
+     main_degenes_Hunter: no visible binding for global variable ‘Row.names’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/main_degenes_Hunter.R:239)
+     main_degenes_Hunter: no visible binding for global variable ‘Row.names’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/main_degenes_Hunter.R:277)
+     write_global_cormit: no visible global function definition for
+       ‘aggregate’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpHunterSuite/new/ExpHunterSuite.Rcheck/00_pkg_src/ExpHunterSuite/R/write_report.R:168)
+     Undefined global functions or variables:
+       Description Row.names aggregate attribute genes_tag p.adjust
+       root_path sig_pairs
+     Consider adding
+       importFrom("stats", "aggregate", "p.adjust")
+     to your NAMESPACE file.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘add_mirna_mature.R’ ‘clusters_to_enrichment.R’ ‘coRmiT.R’
+       ‘crossvalidation_coRmiT.R’ ‘degenes_Hunter.R’ ‘degsynth.R’
+       ‘download_KEGG_file.R’ ‘download_multiMiR.R’ ‘functional_Hunter.R’
+       ‘functional_opt.txt’ ‘parse_pseudocounts.R’ ‘performance_measures.R’
+       ‘predict_deg.R’ ‘render_corr_report.R’ ‘render_rmd.R’
+       ‘rtable2measures.R’
+     ```
+
+# exploreSE (0.99.18)
+
+* GitHub: <https://github.com/jaspitzer/exploreSE>
+* Email: <mailto:jasspitzer135@gmail.com>
+
+Run `revdepcheck::revdep_details(, "exploreSE")` for more info
 
 ## In both
 
-*   checking examples ... ERROR
-    ```
-    Running examples in ‘ExpHunterSuite-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: write_functional_report
-    > ### Title: Write Main DEgenes Hunter functional report This function allows
-    > ###   you to report the Functional analysis.
-    > ### Aliases: write_functional_report
-    > 
-    > ### ** Examples
-    > 
-    ...
-    
-    
-    processing file: ./func_top_genes.Rmd
-    Error in enrich_density(enrich_obj, attributes = attr_vector, showCategory = n_category) : 
-      object 'fortify.internal' not found
-    Calls: write_functional_report ... withRestartList -> withOneRestart -> docall -> do.call -> fun
-    
-    Quitting from lines 49-77 [ORA_analysis] (functional_report.Rmd)
-    Calling clean_tmpfiles_mod()
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.5Mb
-      sub-directories of 1Mb or more:
-        example   2.0Mb
-        extData   3.9Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘BiocGenerics’ ‘EnhancedVolcano’ ‘biomaRt’ ‘ggupset’
-      All declared Imports should be used.
-    Missing object imported by a ':::' call: ‘enrichplot:::fortify.internal’
-    Unexported object imported by a ':::' call: ‘clusterProfiler:::enricher_internal’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
 *   checking R code for possible problems ... NOTE
-    ```
-    Found the following possibly unsafe calls:
-    File ‘ExpHunterSuite/R/write_report.R’:
-      assignInNamespace("clean_tmpfiles", clean_tmpfiles_mod, ns = "rmarkdown")
-      assignInNamespace("clean_tmpfiles", clean_tmpfiles_mod, ns = "rmarkdown")
-    
-    enrich_density: no visible binding for global variable ‘attribute’
-    enrich_density: no visible binding for global variable ‘Description’
-    enrich_density: no visible binding for global variable ‘p.adjust’
-    get_kegg_db_path: no visible binding for global variable ‘root_path’
-    get_miRNA_ct: no visible binding for global variable ‘sig_pairs’
-    ...
-    get_sig_genes: no visible binding for global variable ‘genes_tag’
-    main_degenes_Hunter: no visible binding for global variable ‘Row.names’
-    write_global_cormit: no visible global function definition for
-      ‘aggregate’
-    Undefined global functions or variables:
-      Description Row.names aggregate attribute genes_tag p.adjust
-      root_path sig_pairs
-    Consider adding
-      importFrom("stats", "aggregate", "p.adjust")
-    to your NAMESPACE file.
-    ```
+     ```
+     .plot_volcano: no visible binding for global variable ‘emphasised’
+       (/scratch/henrik/revdep/matrixStats/checks/exploreSE/new/exploreSE.Rcheck/00_pkg_src/exploreSE/R/explorer_utils.R:342-403)
+     Undefined global functions or variables:
+       emphasised
+     ```
 
-# ExpressionNormalizationWorkflow
+# ExpressionNormalizationWorkflow (1.40.0)
 
-<details>
-
-* Version: 1.32.0
-* GitHub: https://github.com/NA/NA
-* Source code: https://github.com/cran/ExpressionNormalizationWorkflow
-* Date/Publication: 2024-11-01
-* Number of recursive dependencies: 111
+* GitHub: <https://github.com/NA/NA>
+* Email: <mailto:karthikeyanm60@yahoo.com>
 
 Run `revdepcheck::revdep_details(, "ExpressionNormalizationWorkflow")` for more info
-
-</details>
 
 ## In both
 
 *   checking whether package ‘ExpressionNormalizationWorkflow’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: ExpressionNormalizationWorkflow-package.Rd:29: All text must be in a section
-      Warning: ExpressionNormalizationWorkflow-package.Rd:30: All text must be in a section
-      Warning: replacing previous import ‘Biobase::rowMedians’ by ‘matrixStats::rowMedians’ when loading ‘ExpressionNormalizationWorkflow’
-      Warning: replacing previous import ‘Biobase::anyMissing’ by ‘matrixStats::anyMissing’ when loading ‘ExpressionNormalizationWorkflow’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00install.out’ for details.
-    ```
+     ```
+     Found the following significant warnings:
+       Warning: ExpressionNormalizationWorkflow-package.Rd:29: All text must be in a section
+       Warning: ExpressionNormalizationWorkflow-package.Rd:30: All text must be in a section
+       Warning: replacing previous import ‘Biobase::rowMedians’ by ‘matrixStats::rowMedians’ when loading ‘ExpressionNormalizationWorkflow’
+       Warning: replacing previous import ‘Biobase::anyMissing’ by ‘matrixStats::anyMissing’ when loading ‘ExpressionNormalizationWorkflow’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00install.out’ for details.
+     ```
 
 *   checking Rd files ... WARNING
-    ```
-    prepare_Rd: ExpressionNormalizationWorkflow-package.Rd:29: All text must be in a section
-    prepare_Rd: ExpressionNormalizationWorkflow-package.Rd:30: All text must be in a section
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.7Mb
-      sub-directories of 1Mb or more:
-        doc       2.9Mb
-        extdata   4.7Mb
-    ```
+     ```
+     prepare_Rd: ExpressionNormalizationWorkflow-package.Rd:29: All text must be in a section
+     prepare_Rd: ExpressionNormalizationWorkflow-package.Rd:30: All text must be in a section
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    expSetobj: no visible global function definition for ‘new’
-    pvcAnaly: no visible global function definition for ‘barplot’
-    pvcAnaly: no visible global function definition for ‘axis’
-    pvcAnaly: no visible global function definition for ‘text’
-    pvcaBatchAssess: no visible global function definition for ‘cor’
-    pvcaBatchAssess: no visible binding for global variable ‘na.omit’
-    pvcaBatchAssess: no visible global function definition for ‘sigma’
-    snmAnaly: no visible global function definition for ‘model.matrix’
-    snmAnaly: no visible global function definition for ‘write.table’
-    surVarAnaly: no visible global function definition for ‘model.matrix’
-    Undefined global functions or variables:
-      axis barplot cor model.matrix na.omit new sigma text write.table
-    Consider adding
-      importFrom("graphics", "axis", "barplot", "text")
-      importFrom("methods", "new")
-      importFrom("stats", "cor", "model.matrix", "na.omit", "sigma")
-      importFrom("utils", "write.table")
-    to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
-    contains 'methods').
-    ```
+     ```
+     ...
+     pvcaBatchAssess: no visible global function definition for ‘cor’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/prvaco.R:51)
+     pvcaBatchAssess: no visible binding for global variable ‘na.omit’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/prvaco.R:105-107)
+     pvcaBatchAssess: no visible global function definition for ‘sigma’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/prvaco.R:109-110)
+     snmAnaly: no visible global function definition for ‘model.matrix’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/sanam.R:60)
+     snmAnaly: no visible global function definition for ‘model.matrix’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/sanam.R:61)
+     snmAnaly: no visible global function definition for ‘write.table’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/sanam.R:64-65)
+     surVarAnaly: no visible global function definition for ‘model.matrix’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/suvara.R:31)
+     surVarAnaly: no visible global function definition for ‘model.matrix’
+       (/scratch/henrik/revdep/matrixStats/checks/ExpressionNormalizationWorkflow/new/ExpressionNormalizationWorkflow.Rcheck/00_pkg_src/ExpressionNormalizationWorkflow/R/suvara.R:32)
+     Undefined global functions or variables:
+       axis barplot cor model.matrix na.omit new sigma text write.table
+     Consider adding
+       importFrom("graphics", "axis", "barplot", "text")
+       importFrom("methods", "new")
+       importFrom("stats", "cor", "model.matrix", "na.omit", "sigma")
+       importFrom("utils", "write.table")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
 
 *   checking Rd cross-references ... NOTE
-    ```
-    Unknown package ‘<pkg>’ in Rd xrefs
-    ```
+     ```
+     Unknown package ‘<pkg>’ in Rd xrefs
+     ```
 
 *   checking Rd contents ... NOTE
-    ```
-    Auto-generated content requiring editing in Rd file 'ExpressionNormalizationWorkflow-package.Rd':
-      \references: ‘~~ Literature or other references for background information ~~’
-      \seealso: ‘~~ Optional links to other man pages, e.g. ~~ ~~ \code{\link...’
-    ```
+     ```
+     Auto-generated content requiring editing in Rd file 'ExpressionNormalizationWorkflow-package.Rd':
+       \references: ‘~~ Literature or other references for background information ~~’
+       \seealso: ‘~~ Optional links to other man pages, e.g. ~~ ~~ \code{\link...’
+     ```
 
 *   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    '::' or ':::' import not declared from: ‘BiocManager’
-    ```
+     ```
+     '::' or ':::' import not declared from: ‘BiocManager’
+     ```
 
-# expss
+# extraChIPs (1.18.0)
 
-<details>
-
-* Version: 0.11.6
-* GitHub: https://github.com/gdemin/expss
-* Source code: https://github.com/cran/expss
-* Date/Publication: 2023-07-15 21:40:02 UTC
-* Number of recursive dependencies: 91
-
-Run `revdepcheck::revdep_details(, "expss")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) as.dichotomy.Rd:94-95: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) as.dichotomy.Rd:96: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) as.dichotomy.Rd:97-98: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) compute.Rd:51-52: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) compute.Rd:53-56: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) compute.Rd:57-61: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) count_if.Rd:121-123: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) count_if.Rd:124-127: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) criteria.Rd:162-163: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) criteria.Rd:164-165: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) write_labelled_csv.Rd:157-160: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:161-164: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:165-166: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:167-169: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:170-172: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:173-175: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:181-182: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:183: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:184-185: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) write_labelled_csv.Rd:186-191: Lost braces in \itemize; meant \describe ?
-    ```
-
-# extraChIPs
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/smped/extraChIPs
-* Source code: https://github.com/cran/extraChIPs
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 265
+* GitHub: <https://github.com/smped/extraChIPs>
+* Email: <mailto:stephen.pederson.au@gmail.com>
 
 Run `revdepcheck::revdep_details(, "extraChIPs")` for more info
 
-</details>
-
 ## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'BiocParallel', 'GenomicRanges', 'ggplot2', 'ggside',
-      'SummarizedExperiment', 'tibble'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
 
 *   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
 
-# fastcpd
+# FDb.FANTOM4.promoters.hg19 (1.0.0)
 
-<details>
-
-* Version: 0.14.6
-* GitHub: https://github.com/doccstat/fastcpd
-* Source code: https://github.com/cran/fastcpd
-* Date/Publication: 2024-11-05 09:00:02 UTC
-* Number of recursive dependencies: 110
-
-Run `revdepcheck::revdep_details(, "fastcpd")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 22.9Mb
-      sub-directories of 1Mb or more:
-        doc    2.5Mb
-        help   1.8Mb
-        libs  17.4Mb
-    ```
-
-# FastPCS
-
-<details>
-
-* Version: 0.1.4
-* GitHub: NA
-* Source code: https://github.com/cran/FastPCS
-* Date/Publication: 2024-03-06 14:40:07 UTC
-* Number of recursive dependencies: 4
-
-Run `revdepcheck::revdep_details(, "FastPCS")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 30.1Mb
-      sub-directories of 1Mb or more:
-        libs  30.0Mb
-    ```
-
-# FastRCS
-
-<details>
-
-* Version: 0.0.9
-* GitHub: NA
-* Source code: https://github.com/cran/FastRCS
-* Date/Publication: 2024-03-06 15:30:06 UTC
-* Number of recursive dependencies: 4
-
-Run `revdepcheck::revdep_details(, "FastRCS")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 19.1Mb
-      sub-directories of 1Mb or more:
-        libs  19.0Mb
-    ```
-
-# FDb.FANTOM4.promoters.hg19
-
-<details>
-
-* Version: 1.0.0
-* GitHub: NA
-* Source code: https://github.com/cran/FDb.FANTOM4.promoters.hg19
-* Number of recursive dependencies: 70
+* Email: <mailto:tim.triche@gmail.com>
 
 Run `revdepcheck::revdep_details(, "FDb.FANTOM4.promoters.hg19")` for more info
-
-</details>
 
 ## In both
 
 *   checking package subdirectories ... WARNING
-    ```
-    Found the following non-empty subdirectories of ‘inst’ also used by R:
-      inst/build
-    It is recommended not to interfere with package subdirectories used by
-    R.
-    ```
+     ```
+     Found the following non-empty subdirectories of ‘inst’ also used by R:
+       inst/build
+     It is recommended not to interfere with package subdirectories used by
+     R.
+     ```
+
+*   checking Rd cross-references ... WARNING
+     ```
+     Missing link(s) in Rd file 'package.Rd':
+       ‘[GenomicFeatures]{makeFeatureDbFromUCSC}’
+     
+     See section 'Cross-references' in the 'Writing R Extensions' manual.
+     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Malformed Description field: should contain one or more complete sentences.
-    Package listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘GenomicFeatures’
-    A package should be listed in only one of these fields.
-    ```
+     ```
+     Malformed Description field: should contain one or more complete sentences.
+     Package listed in more than one of Depends, Imports, Suggests, Enhances:
+       ‘GenomicFeatures’
+     A package should be listed in only one of these fields.
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    'library' or 'require' calls in package code:
-      ‘BSgenome.Hsapiens.UCSC.hg19’ ‘matrixStats’
-      Please use :: or requireNamespace() instead.
-      See section 'Suggested packages' in the 'Writing R Extensions' manual.
-    Package in Depends field not imported from: ‘Biostrings’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ':::' call which should be '::': ‘matrixStats:::rowProds’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     'library' or 'require' calls in package code:
+       ‘BSgenome.Hsapiens.UCSC.hg19’ ‘matrixStats’
+       Please use :: or requireNamespace() instead.
+       See section 'Suggested packages' in the 'Writing R Extensions' manual.
+     Package in Depends field not imported from: ‘Biostrings’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ':::' call which should be '::': ‘matrixStats:::rowProds’
+       See the note in ?`:::` about the use of this operator.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    oecg: no visible global function definition for ‘is’
-    oecg: no visible global function definition for ‘seqlengths’
-    oecg: no visible binding for global variable ‘Hsapiens’
-    oecg: no visible global function definition for ‘seqlevels’
-    oecg: no visible global function definition for ‘seqnames’
-    oecg: no visible global function definition for ‘resize’
-    oecg: no visible global function definition for ‘start’
-    oecg: no visible global function definition for ‘start<-’
-    oecg: no visible global function definition for ‘end’
-    oecg: no visible global function definition for ‘end<-’
-    ...
-    oecg: no visible global function definition for ‘letterFrequency’
-    oecg: no visible global function definition for ‘dinucleotideFrequency’
-    Undefined global functions or variables:
-      Hsapiens dinucleotideFrequency end end<- getSeq is letterFrequency
-      resize seqlengths seqlevels seqnames start start<- width
-    Consider adding
-      importFrom("methods", "is")
-      importFrom("stats", "end", "start")
-    to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
-    contains 'methods').
-    ```
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:31)
+     oecg: no visible global function definition for ‘end’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:32)
+     oecg: no visible global function definition for ‘end<-’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:32)
+     oecg: no visible global function definition for ‘getSeq’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:34)
+     oecg: no visible global function definition for ‘width’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:36)
+     oecg: no visible global function definition for ‘resize’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:37)
+     oecg: no visible global function definition for ‘getSeq’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:38)
+     oecg: no visible global function definition for ‘letterFrequency’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:40)
+     oecg: no visible global function definition for ‘dinucleotideFrequency’
+       (/scratch/henrik/revdep/matrixStats/checks/FDb.FANTOM4.promoters.hg19/new/FDb.FANTOM4.promoters.hg19.Rcheck/00_pkg_src/FDb.FANTOM4.promoters.hg19/R/oecg.R:41)
+     Undefined global functions or variables:
+       Hsapiens dinucleotideFrequency end end<- getSeq is letterFrequency
+       resize seqlengths seqlevels seqnames start start<- width
+     Consider adding
+       importFrom("methods", "is")
+       importFrom("stats", "end", "start")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
 
-# FEAST
+# FEAST (1.22.0)
 
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/suke18/FEAST
-* Source code: https://github.com/cran/FEAST
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 228
+* GitHub: <https://github.com/suke18/FEAST>
+* Email: <mailto:kenong.su@emory.edu>
 
 Run `revdepcheck::revdep_details(, "FEAST")` for more info
 
-</details>
-
 ## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.5Mb
-      sub-directories of 1Mb or more:
-        data   3.9Mb
-        doc    1.4Mb
-    ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    FEAST: multiple local function definitions for ‘bp_fun’ with different
-      formal arguments
-    SC3_Clust: no visible global function definition for ‘metadata’
-    Visual_Rslt: no visible global function definition for ‘ggbarplot’
-    Visual_Rslt: no visible global function definition for ‘theme’
-    Visual_Rslt: no visible global function definition for ‘element_text’
-    Visual_Rslt: no visible global function definition for ‘ggline’
-    Visual_Rslt: no visible global function definition for ‘get_palette’
-    Visual_Rslt: no visible global function definition for
-      ‘scale_y_continuous’
-    Visual_Rslt: no visible global function definition for ‘guides’
-    Visual_Rslt: no visible global function definition for ‘guide_legend’
-    Visual_Rslt: no visible global function definition for ‘ggarrange’
-    aricode_NMI : entropy: no visible global function definition for
-      ‘sortPairs’
-    Undefined global functions or variables:
-      element_text get_palette ggarrange ggbarplot ggline guide_legend
-      guides metadata scale_y_continuous sortPairs theme
-    ```
+     ```
+     ...
+     Visual_Rslt: no visible global function definition for ‘element_text’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:29-40)
+     Visual_Rslt: no visible global function definition for ‘ggline’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘get_palette’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for
+       ‘scale_y_continuous’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘theme’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘element_text’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘guides’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘guide_legend’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:46-57)
+     Visual_Rslt: no visible global function definition for ‘ggarrange’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Visual_result.R:59)
+     aricode_NMI : entropy: no visible global function definition for
+       ‘sortPairs’
+       (/scratch/henrik/revdep/matrixStats/checks/FEAST/new/FEAST.Rcheck/00_pkg_src/FEAST/R/Cluster_Evaluation.R:134)
+     Undefined global functions or variables:
+       element_text get_palette ggarrange ggbarplot ggline guide_legend
+       guides metadata scale_y_continuous sortPairs theme
+     ```
 
-# fipp
+# fishpond (2.20.0)
 
-<details>
-
-* Version: 1.0.0
-* GitHub: NA
-* Source code: https://github.com/cran/fipp
-* Date/Publication: 2021-02-11 10:30:02 UTC
-* Number of recursive dependencies: 29
-
-Run `revdepcheck::revdep_details(, "fipp")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# fishpond
-
-<details>
-
-* Version: 2.12.0
-* GitHub: NA
-* Source code: https://github.com/cran/fishpond
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 202
+* Email: <mailto:michaelisaiahlove@gmail.com>
 
 Run `revdepcheck::revdep_details(, "fishpond")` for more info
 
-</details>
-
 ## In both
 
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘allelic.Rmd’ using rmarkdown
-    
-    Quitting from lines 306-308 [unnamed-chunk-12] (allelic.Rmd)
-    Error: processing vignette 'allelic.Rmd' failed with diagnostics:
-    cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/'
-    --- failed re-building ‘allelic.Rmd’
-    
-    --- re-building ‘swish.Rmd’ using rmarkdown
-    --- finished re-building ‘swish.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘allelic.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.1Mb
-      sub-directories of 1Mb or more:
-        doc   5.7Mb
-    ```
-
 *   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      'samr:::localfdr' 'samr:::predictlocalfdr' 'samr:::qvalue.func'
-      'samr:::samr.compute.delta.table.seq'
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Unexported objects imported by ':::' calls:
+       'samr:::localfdr' 'samr:::predictlocalfdr' 'samr:::qvalue.func'
+       'samr:::samr.compute.delta.table.seq'
+       See the note in ?`:::` about the use of this operator.
+     ```
 
-# flowCore
+# flowCore (2.26.0)
 
-<details>
-
-* Version: 2.18.0
-* GitHub: NA
-* Source code: https://github.com/cran/flowCore
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 118
+* Email: <mailto:mike@ozette.com>
 
 Run `revdepcheck::revdep_details(, "flowCore")` for more info
 
-</details>
-
 ## In both
 
 *   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘multiRangeGate’
-    Undocumented S4 classes:
-      ‘multiRangeGate’
-    Undocumented S4 methods:
-      generic '%in%' and siglist 'flowFrame,multiRangeGate'
-      generic 'show' and siglist 'multiRangeGate'
-    All user-level objects in a package (including S4 classes and methods)
-    should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+     ```
+     Undocumented code objects:
+       ‘multiRangeGate’
+     Undocumented S4 classes:
+       ‘multiRangeGate’
+     Undocumented S4 methods:
+       generic '%in%' and siglist 'flowFrame,multiRangeGate'
+       generic 'show' and siglist 'multiRangeGate'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
 *   checking compilation flags in Makevars ... WARNING
-    ```
-    Non-portable flags in variable 'PKG_CPPFLAGS':
-      -w -Wfatal-errors
-    ```
+     ```
+     Non-portable flags in variable 'PKG_CPPFLAGS':
+       -w -Wfatal-errors
+     ```
+
+*   checking for portable use of $(BLAS_LIBS) and $(LAPACK_LIBS) ... WARNING
+     ```
+       apparently using $(BLAS_LIBS) without following $(FLIBS) in ‘src/Makevars’
+     ```
 
 *   checking compiled code ... WARNING
-    ```
-    File ‘flowCore/libs/flowCore.so’:
-      Found ‘_ZSt4cerr’, possibly from ‘std::cerr’ (C++)
-        Object: ‘fcsTextParse.o’
-      Found ‘sprintf’, possibly from ‘sprintf’ (C)
-        Object: ‘Logicle.o’
-    
-    Compiled code should not call entry points which might terminate R nor
-    write to stdout/stderr instead of to the console, nor use Fortran I/O
-    nor system RNGs nor [v]sprintf.
-    
-    See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
-    ```
+     ```
+     File ‘flowCore/libs/flowCore.so’:
+       Found ‘_ZSt4cerr’, possibly from ‘std::cerr’ (C++)
+         Object: ‘fcsTextParse.o’
+       Found ‘sprintf’, possibly from ‘sprintf’ (C)
+         Object: ‘Logicle.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
 
 *   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘HowTo-flowCore.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'HowTo-flowCore.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'HowTo-flowCore.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `comment.sty' not found.
-    
-    ...
-    l.65 \usepackage
-                    {graphicx}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘HowTo-flowCore.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘HowTo-flowCore.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 19.0Mb
-      sub-directories of 1Mb or more:
-        R         2.0Mb
-        data      5.4Mb
-        extdata   1.1Mb
-        libs      9.2Mb
-    ```
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘HowTo-flowCore.Rnw’ using knitr
+     Error: processing vignette 'HowTo-flowCore.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'HowTo-flowCore.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `comment.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.65 \usepackage
+                     {graphicx}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘HowTo-flowCore.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘HowTo-flowCore.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
 *   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘Rcpp’
-      All declared Imports should be used.
-    ```
+     ```
+     Namespace in Imports field not imported from: ‘Rcpp’
+       All declared Imports should be used.
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) identifier-methods.Rd:36: Escaped LaTeX specials: \^
-    checkRd: (-1) quadraticTransform.Rd:26: Escaped LaTeX specials: \^
-    checkRd: (-1) read.FCS.Rd:26: Escaped LaTeX specials: \$
-    ```
+     ```
+     checkRd: (-1) identifier-methods.Rd:36: Escaped LaTeX specials: \^
+     checkRd: (-1) quadraticTransform.Rd:26: Escaped LaTeX specials: \^
+     checkRd: (-1) read.FCS.Rd:26: Escaped LaTeX specials: \$
+     ```
 
-# flowGraph
+# flowGraph (1.22.0)
 
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/aya49/flowGraph
-* Source code: https://github.com/cran/flowGraph
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 92
+* GitHub: <https://github.com/aya49/flowGraph>
+* Email: <mailto:aya43@sfu.ca>
 
 Run `revdepcheck::revdep_details(, "flowGraph")` for more info
 
-</details>
-
 ## In both
 
 *   checking R code for possible problems ... NOTE
-    ```
-    get_child: no visible binding for global variable ‘no_cores’
-    get_paren: no visible binding for global variable ‘no_cores’
-    ms_psig: no visible binding for global variable ‘meta’
-    Undefined global functions or variables:
-      meta no_cores
-    ```
+     ```
+     get_child: no visible binding for global variable ‘no_cores’
+       (/scratch/henrik/revdep/matrixStats/checks/flowGraph/new/flowGraph.Rcheck/00_pkg_src/flowGraph/R/00_flowGraphSubset_constructor.R:181-187)
+     get_paren: no visible binding for global variable ‘no_cores’
+       (/scratch/henrik/revdep/matrixStats/checks/flowGraph/new/flowGraph.Rcheck/00_pkg_src/flowGraph/R/00_flowGraphSubset_constructor.R:222-229)
+     ms_psig: no visible binding for global variable ‘meta’
+       (/scratch/henrik/revdep/matrixStats/checks/flowGraph/new/flowGraph.Rcheck/00_pkg_src/flowGraph/R/00_flowGraphSubset_constructor.R:296)
+     Undefined global functions or variables:
+       meta no_cores
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) fg_get_graph.Rd:13: Lost braces
-        13 | A list containing two data frames (\code{v} and ]code{e})
-           |                                                      ^
-    checkRd: (-1) ggdf.Rd:22: Lost braces
-        22 | code{ggdf} adds to the data frames \code{v} and \code{e} in slot
-           |     ^
-    ```
+     ```
+     checkRd: (-1) fg_get_graph.Rd:13: Lost braces
+         13 | A list containing two data frames (\code{v} and ]code{e})
+            |                                                      ^
+     checkRd: (-1) ggdf.Rd:22: Lost braces
+         22 | code{ggdf} adds to the data frames \code{v} and \code{e} in slot
+            |     ^
+     ```
 
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘doParallel’
-    ```
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘temp’ ‘tmp’
+     ```
 
-# flowWorkspace
+# flowWorkspace (4.26.0)
 
-<details>
-
-* Version: 4.18.0
-* GitHub: NA
-* Source code: https://github.com/cran/flowWorkspace
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 107
+* Email: <mailto:greg@ozette.com>, Mike Jiang <mike@ozette.com>
 
 Run `revdepcheck::revdep_details(, "flowWorkspace")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘flowWorkspace’ can be installed ... ERROR
-    ```
-    Installation failed.
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/flowWorkspace/new/flowWorkspace.Rcheck/00install.out’ for details.
-    ```
-
-## Installation
-
-### Devel
-
-```
-* installing *source* package ‘flowWorkspace’ ...
-** package ‘flowWorkspace’ successfully unpacked and MD5 sums checked
-** using staged installation
-** libs
-using C++ compiler: ‘g++ (GCC) 13.2.1 20231205 (Red Hat 13.2.1-6)’
-using C++17
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_API.cpp -o R_API.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_GatingHierarchy.cpp -o R_GatingHierarchy.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_GatingSet.cpp -o R_GatingSet.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c cpp11.cpp -o cpp11.o
-...
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c getSingleCellExpression.cpp -o getSingleCellExpression.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c h5_error_r_handler.cpp -o h5_error_r_handler.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c setCounts.cpp -o setCounts.o
-g++ -std=gnu++17 -shared -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o flowWorkspace.so R_API.o R_GatingHierarchy.o R_GatingSet.o cpp11.o cytoframeAPI.o cytosetAPI.o getDescendants.o getPopStats.o getSingleCellExpression.o h5_error_r_handler.o setCounts.o /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/lib/libcytolib.a /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/lib/libhdf5_cpp.a /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/lib/libhdf5.a -lcrypto -lcurl -lsz -laec -lz -ldl -lm -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lRlapack -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lRblas -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lR
-/opt/rh/gcc-toolset-13/root/usr/libexec/gcc/x86_64-redhat-linux/13/ld: cannot find -lsz: No such file or directory
-/opt/rh/gcc-toolset-13/root/usr/libexec/gcc/x86_64-redhat-linux/13/ld: cannot find -laec: No such file or directory
-collect2: error: ld returned 1 exit status
-make: *** [/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/share/make/shlib.mk:10: flowWorkspace.so] Error 1
-ERROR: compilation failed for package ‘flowWorkspace’
-* removing ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/flowWorkspace/new/flowWorkspace.Rcheck/flowWorkspace’
-
-
-```
-### CRAN
-
-```
-* installing *source* package ‘flowWorkspace’ ...
-** package ‘flowWorkspace’ successfully unpacked and MD5 sums checked
-** using staged installation
-** libs
-using C++ compiler: ‘g++ (GCC) 13.2.1 20231205 (Red Hat 13.2.1-6)’
-using C++17
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_API.cpp -o R_API.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_GatingHierarchy.cpp -o R_GatingHierarchy.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c R_GatingSet.cpp -o R_GatingSet.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c cpp11.cpp -o cpp11.o
-...
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c getSingleCellExpression.cpp -o getSingleCellExpression.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c h5_error_r_handler.cpp -o h5_error_r_handler.o
-g++ -std=gnu++17 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG -DROUT -I../inst/include -DBOOST_NO_AUTO_PTR -Wno-pedantic  -w -Wfatal-errors -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cpp11/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/BH/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/RProtoBufLib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/include' -I/usr/local/include    -fpic  -g -O2  -c setCounts.cpp -o setCounts.o
-g++ -std=gnu++17 -shared -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o flowWorkspace.so R_API.o R_GatingHierarchy.o R_GatingSet.o cpp11.o cytoframeAPI.o cytosetAPI.o getDescendants.o getPopStats.o getSingleCellExpression.o h5_error_r_handler.o setCounts.o /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/cytolib/lib/libcytolib.a /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/lib/libhdf5_cpp.a /c4/home/henrik/repositories/matrixStats/revdep/library/flowWorkspace/Rhdf5lib/lib/libhdf5.a -lcrypto -lcurl -lsz -laec -lz -ldl -lm -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lRlapack -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lRblas -L/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/lib -lR
-/opt/rh/gcc-toolset-13/root/usr/libexec/gcc/x86_64-redhat-linux/13/ld: cannot find -lsz: No such file or directory
-/opt/rh/gcc-toolset-13/root/usr/libexec/gcc/x86_64-redhat-linux/13/ld: cannot find -laec: No such file or directory
-collect2: error: ld returned 1 exit status
-make: *** [/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/share/make/shlib.mk:10: flowWorkspace.so] Error 1
-ERROR: compilation failed for package ‘flowWorkspace’
-* removing ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/flowWorkspace/old/flowWorkspace.Rcheck/flowWorkspace’
-
-
-```
-# footBayes
-
-<details>
-
-* Version: 0.2.0
-* GitHub: https://github.com/leoegidi/footbayes
-* Source code: https://github.com/cran/footBayes
-* Date/Publication: 2023-08-31 14:50:02 UTC
-* Number of recursive dependencies: 146
-
-Run `revdepcheck::revdep_details(, "footBayes")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘tidyverse’
-      All declared Imports should be used.
-    ```
-
-# FRASER
-
-<details>
-
-* Version: 2.2.0
-* GitHub: https://github.com/gagneurlab/FRASER
-* Source code: https://github.com/cran/FRASER
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 216
-
-Run `revdepcheck::revdep_details(, "FRASER")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘FRASER.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'FRASER.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'FRASER.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `nowidow.sty' not found.
-    
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘FRASER.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘FRASER.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.6Mb
-      sub-directories of 1Mb or more:
-        R      1.4Mb
-        doc    2.1Mb
-        libs   6.1Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      'S4Vectors:::selectSome' 'ggbio:::.buildFacetsFromArgs'
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    annotateRangesWithTxDb: no visible binding for global variable
-      ‘include’
-    calculatePadjValuesOnSubset : <anonymous>: no visible binding for
-      global variable ‘gene_rowIdx’
-    plotVolcano.FRASER: no visible binding for global variable
-      ‘aberrantLabel’
-    plotVolcano,FraserDataSet: no visible binding for global variable
-      ‘aberrantLabel’
-    results,FraserDataSet: no visible binding for global variable ‘padjust’
-    results,FraserDataSet: no visible binding for global variable
-      ‘pValueGene’
-    results,FraserDataSet: no visible binding for global variable
-      ‘padjustGene’
-    Undefined global functions or variables:
-      aberrantLabel gene_rowIdx include pValueGene padjust padjustGene
-    ```
-
-# funcharts
-
-<details>
-
-* Version: 1.6.0
-* GitHub: https://github.com/unina-sfere/funcharts
-* Source code: https://github.com/cran/funcharts
-* Date/Publication: 2024-12-11 15:50:02 UTC
-* Number of recursive dependencies: 129
-
-Run `revdepcheck::revdep_details(, "funcharts")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.4Mb
-      sub-directories of 1Mb or more:
-        libs   4.0Mb
-    ```
-
-# funtooNorm
-
-<details>
-
-* Version: 1.30.0
-* GitHub: NA
-* Source code: https://github.com/cran/funtooNorm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 153
-
-Run `revdepcheck::revdep_details(, "funtooNorm")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd \usage sections ... WARNING
-    ```
-    Documented arguments not in \usage in Rd file 'show-SampleSet-method.Rd':
-      ‘...’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking files in ‘vignettes’ ... WARNING
-    ```
-    Files in the 'vignettes' directory but no files in 'inst/doc':
-      ‘MyEndnoteLibrary.bib’ ‘funtooNorm.Rmd’ ‘funtooNorm.pdf’
-      ‘validationcurvesPCRlow.jpg’
-    Files named as vignettes but with no recognized vignette engine:
-       ‘vignettes/funtooNorm.Rmd’
-    (Is a VignetteBuilder field missing?)
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) fromRGChannelSet.Rd:5: Lost braces; missing escapes or markup?
-         5 | \title{Creates an object of class SampleSet from a RGChannelSet {minfi}}
-           |                                                                 ^
-    ```
-
-*   checking package vignettes ... NOTE
-    ```
-    Package has ‘vignettes’ subdirectory but apparently no vignettes.
-    Perhaps the ‘VignetteBuilder’ information is missing from the
-    DESCRIPTION file?
-    ```
-
-# gap
-
-<details>
-
-* Version: 1.6
-* GitHub: https://github.com/jinghuazhao/R
-* Source code: https://github.com/cran/gap
-* Date/Publication: 2024-08-27 04:40:06 UTC
-* Number of recursive dependencies: 199
-
-Run `revdepcheck::revdep_details(, "gap")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘shiny’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.1Mb
-      sub-directories of 1Mb or more:
-        doc   7.4Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘car’
-    ```
-
-# gDNAx
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/functionalgenomics/gDNAx
-* Source code: https://github.com/cran/gDNAx
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 113
-
-Run `revdepcheck::revdep_details(, "gDNAx")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘GenomicAlignments:::.make_GAlignmentPairs_from_GAlignments’
-      ‘GenomicAlignments:::.normargParam’ ‘S4Vectors:::makePowersOfTwo’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-# GenEst
-
-<details>
-
-* Version: 1.4.9
-* GitHub: NA
-* Source code: https://github.com/cran/GenEst
-* Date/Publication: 2023-05-25 16:10:03 UTC
-* Number of recursive dependencies: 67
-
-Run `revdepcheck::revdep_details(, "GenEst")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) cpm.Rd:70: Lost braces; missing escapes or markup?
-        70 | covariates included in \code{formula_l} or {formula_s} (required).}
-           |                                            ^
-    ```
-
-# geneticae
-
-<details>
-
-* Version: 0.4.0
-* GitHub: https://github.com/jangelini/geneticae
-* Source code: https://github.com/cran/geneticae
-* Date/Publication: 2022-07-20 15:40:06 UTC
-* Number of recursive dependencies: 159
-
-Run `revdepcheck::revdep_details(, "geneticae")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘GGEBiplots’ ‘calibrate’ ‘graphics’ ‘matrixStats’ ‘prettydoc’
-      ‘reshape2’
-      All declared Imports should be used.
-    ```
-
-# GeneTonic
-
-<details>
-
-* Version: 3.0.0
-* GitHub: https://github.com/federicomarini/GeneTonic
-* Source code: https://github.com/cran/GeneTonic
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 226
-
-Run `revdepcheck::revdep_details(, "GeneTonic")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 18.3Mb
-      sub-directories of 1Mb or more:
-        data      1.2Mb
-        doc      14.7Mb
-        extdata   1.4Mb
-    ```
-
-# genomation
-
-<details>
-
-* Version: 1.38.0
-* GitHub: https://github.com/BIMSBbioinfo/genomation
-* Source code: https://github.com/cran/genomation
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 116
-
-Run `revdepcheck::revdep_details(, "genomation")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘genomation’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘Biostrings::pattern’ by ‘grid::pattern’ when loading ‘genomation’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/genomation/new/genomation.Rcheck/00install.out’ for details.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.2Mb
-      sub-directories of 1Mb or more:
-        doc       3.7Mb
-        extdata   1.2Mb
-        libs      2.0Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: ‘BiocGenerics:::testPackage’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    ScoreMatrixBin,RleList-GRangesList: no visible binding for global
-      variable ‘id’
-    ScoreMatrixBin,RleList-GRangesList: no visible global function
-      definition for ‘:=’
-    Undefined global functions or variables:
-      := id
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) plotMeta.Rd:57: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotMeta.Rd:58: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotMeta.Rd:59-60: Lost braces in \itemize; meant \describe ?
-    ```
-
-# GenomAutomorphism
-
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/genomaths/GenomAutomorphism
-* Source code: https://github.com/cran/GenomAutomorphism
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 88
-
-Run `revdepcheck::revdep_details(, "GenomAutomorphism")` for more info
-
-</details>
-
-## In both
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented S4 methods:
-      generic '[' and siglist 'AutomorphismList,ANY'
-      generic '[' and siglist 'ListCodonMatrix,ANY'
-      generic '[' and siglist 'MatrixSeq,ANY'
-      generic '[[' and siglist 'AutomorphismList'
-      generic '[[' and siglist 'ListCodonMatrix'
-      generic 'names<-' and siglist 'AutomorphismList'
-      generic 'names<-' and siglist 'MatrixSeq'
-    All user-level objects in a package (including S4 classes and methods)
-    should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# geocmeans
-
-<details>
-
-* Version: 0.3.4
-* GitHub: https://github.com/JeremyGelb/geocmeans
-* Source code: https://github.com/cran/geocmeans
-* Date/Publication: 2023-09-12 03:10:02 UTC
-* Number of recursive dependencies: 199
-
-Run `revdepcheck::revdep_details(, "geocmeans")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 14.4Mb
-      sub-directories of 1Mb or more:
-        extdata   3.0Mb
-        libs      9.0Mb
-    ```
-
-# geva
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/sbcblab/geva
-* Source code: https://github.com/cran/geva
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 125
-
-Run `revdepcheck::revdep_details(, "geva")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘geva.Rmd’ using rmarkdown
-    Warning in Sys.setlocale("LC_TIME", "English_United States") :
-      OS reports request to set locale to "English_United States" cannot be honored
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva_files/figure-latex/plot-geva-summary-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva_files/figure-latex/plot-geva-quantiles-1-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva_files/figure-latex/plot-geva-quantiles-2-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva_files/figure-latex/plot-geva-cluster-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva_files/figure-latex/plot-geva-cluster-grouped-1.png" but not available.
-    ...
-    
-    Error: processing vignette 'geva.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/geva/new/geva.Rcheck/vign_test/geva/vignettes/geva.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See geva.log for more info.
-    --- failed re-building ‘geva.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘geva.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# ggdmc
-
-<details>
-
-* Version: 0.2.6.0
-* GitHub: https://github.com/yxlin/ggdmc
-* Source code: https://github.com/cran/ggdmc
-* Date/Publication: 2019-04-29 05:10:03 UTC
-* Number of recursive dependencies: 50
-
-Run `revdepcheck::revdep_details(, "ggdmc")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.1Mb
-      sub-directories of 1Mb or more:
-        libs   9.7Mb
-    ```
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# GGPA
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/dongjunchung/GGPA
-* Source code: https://github.com/cran/GGPA
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 76
-
-Run `revdepcheck::revdep_details(, "GGPA")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.9Mb
-      sub-directories of 1Mb or more:
-        doc    1.7Mb
-        libs   4.9Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Packages in Depends field not imported from:
-      ‘network’ ‘scales’ ‘sna’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) GGPA-class.Rd:37: Lost braces; missing escapes or markup?
-        37 |     Nodes i and j are connected if the posterior probability of E_{ij} > \code{pCutoff} and the posterior probability of beta_{ij} > \code{betaCI}. }
-           |                                                                   ^
-    checkRd: (-1) GGPA-class.Rd:37: Lost braces; missing escapes or markup?
-        37 |     Nodes i and j are connected if the posterior probability of E_{ij} > \code{pCutoff} and the posterior probability of beta_{ij} > \code{betaCI}. }
-           |                                                                                                                               ^
-    ```
-
-*   checking compiled code ... NOTE
-    ```
-    File ‘GGPA/libs/GGPA.so’:
-      Found ‘_ZSt4cout’, possibly from ‘std::cout’ (C++)
-        Object: ‘3_Param.o’
-    
-    Compiled code should not call entry points which might terminate R nor
-    write to stdout/stderr instead of to the console, nor use Fortran I/O
-    nor system RNGs nor [v]sprintf.
-    
-    See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
-    ```
-
-# GJRM
-
-<details>
-
-* Version: 0.2-6.7
-* GitHub: NA
-* Source code: https://github.com/cran/GJRM
-* Date/Publication: 2024-10-25 09:10:13 UTC
-* Number of recursive dependencies: 62
-
-Run `revdepcheck::revdep_details(, "GJRM")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘sp’
-    ```
-
-# glmGamPoi
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/const-ae/glmGamPoi
-* Source code: https://github.com/cran/glmGamPoi
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 153
-
-Run `revdepcheck::revdep_details(, "glmGamPoi")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 14.4Mb
-      sub-directories of 1Mb or more:
-        doc    2.5Mb
-        libs  11.4Mb
-    ```
-
-# GPGame
-
-<details>
-
-* Version: 1.2.0
-* GitHub: https://github.com/vpicheny/GPGame
-* Source code: https://github.com/cran/GPGame
-* Date/Publication: 2022-01-23 16:22:45 UTC
-* Number of recursive dependencies: 72
-
-Run `revdepcheck::revdep_details(, "GPGame")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) solve_game.Rd:86: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) solve_game.Rd:87: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) solve_game.Rd:88: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) solve_game.Rd:89: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) solve_game.Rd:90: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# GPUmatrix
-
-<details>
-
-* Version: 1.0.2
-* GitHub: NA
-* Source code: https://github.com/cran/GPUmatrix
-* Date/Publication: 2024-03-01 09:02:36 UTC
-* Number of recursive dependencies: 58
-
-Run `revdepcheck::revdep_details(, "GPUmatrix")` for more info
-
-</details>
 
 ## In both
 
 *   checking Rd cross-references ... WARNING
-    ```
-    Package unavailable to check Rd xrefs: ‘speedglm’
-    Missing link or links in Rd file 'LR_GradientConjugate_gpumatrix.Rd':
-      ‘Matrix-class’
-    
-    Missing link or links in Rd file 'gpu.matrix-class.Rd':
-      ‘Matrix-class’
-    
-    Missing link or links in Rd file 'gpu.matrix.Rd':
-      ‘Matrix-class’
-    
-    Missing link or links in Rd file 'matrix-product.Rd':
-      ‘%&%’
-    
-    See section 'Cross-references' in the 'Writing R Extensions' manual.
-    ```
+     ```
+     Package unavailable to check Rd xrefs: ‘flowStats’
+     Missing link(s) in Rd file 'gs_plot_pop_count_cv.Rd':
+       ‘barchart’
+     
+     See section 'Cross-references' in the 'Writing R Extensions' manual.
+     ```
 
-# GRaNIE
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented code objects:
+       ‘GatingSet_factors’ ‘cytoset_factors’ ‘gs_clone’ ‘gs_copy_tree_only’
+     Undocumented S4 classes:
+       ‘GatingSet_factors’ ‘cytoset_factors’
+     Undocumented S4 methods:
+       generic 'dimnames' and siglist 'cytoframe'
+       generic 'gs_cyto_data' and siglist 'GatingSet_factors'
+       generic 'gs_cyto_data<-' and siglist 'GatingSet,ANY'
+       generic 'gs_cyto_data<-' and siglist 'GatingSet_factors,cytoset'
+       generic 'pData' and siglist 'GatingSet_factors'
+       generic 'pData' and siglist 'cytoset_factors'
+       generic 'pData<-' and siglist 'GatingSet_factors,data.frame'
+       generic 'pData<-' and siglist 'cytoset_factors,data.frame'
+       generic 'phenoData' and siglist 'GatingSet_factors'
+       generic 'phenoData' and siglist 'cytoset_factors'
+       generic 'phenoData<-' and siglist 'GatingSet_factors,ANY'
+       generic 'rownames' and siglist 'cytoframe'
+       generic 'rownames<-' and siglist 'cytoframe'
+       generic 'show' and siglist 'cytoframe'
+       generic 'transform' and siglist 'cytoframe'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
-<details>
+*   checking Rd \usage sections ... WARNING
+     ```
+     ...
+       ‘...’
+     
+     Undocumented arguments in Rd file 'convert.Rd'
+       ‘backend’
+     
+     Undocumented arguments in Rd file 'cs_get_uri.Rd'
+       ‘x’
+     
+     Undocumented arguments in Rd file 'gh_apply_to_new_fcs.Rd'
+       ‘files’
+     
+     Undocumented arguments in Rd file 'load_cytoframe_from_fcs.Rd'
+       ‘backend’ ‘uri’
+     
+     Undocumented arguments in Rd file 'load_cytoset_from_fcs.Rd'
+       ‘backend’ ‘backend_dir’
+     
+     Undocumented arguments in Rd file 'save_gs.Rd'
+       ‘cdf’ ‘backend_readonly’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
-* Version: 1.10.0
-* GitHub: NA
-* Source code: https://github.com/cran/GRaNIE
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 306
+*   checking compilation flags in Makevars ... WARNING
+     ```
+     Non-portable flags in variable 'PKG_CPPFLAGS':
+       -Wno-pedantic -w -Wfatal-errors
+     ```
 
-Run `revdepcheck::revdep_details(, "GRaNIE")` for more info
+*   checking for portable use of $(BLAS_LIBS) and $(LAPACK_LIBS) ... WARNING
+     ```
+       apparently using $(BLAS_LIBS) without following $(FLIBS) in ‘src/Makevars’
+     ```
 
-</details>
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     Malformed Title field: should not end in a period.
+     Non-standard license specification:
+       AGPL-3.0-only
+     Standardizable: FALSE
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘RBGL’ ‘RProtoBufLib’ ‘ggplot2’ ‘grDevices’ ‘graphics’ ‘utils’
+       All declared Imports should be used.
+     Unexported objects imported by ':::' calls:
+       ‘DelayedArray:::simplify_NULL_dimnames’ ‘flowCore:::.estimateLogicle’
+       ‘flowCore:::.spillover_pattern’ ‘flowCore:::checkClass’
+       ‘flowCore:::guid’ ‘flowCore:::logicle_transform’
+       ‘flowCore:::parse_pd_for_read_fs’ ‘flowCore:::txt2spillmatrix’
+       ‘flowCore:::updateTransformKeywords’
+       ‘flowCore:::validFilterResultList’ ‘graph:::.makeEdgeKeys’
+       ‘ncdfFlow:::.isValidSamples’ ‘stats:::.splinefun’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     copy_view:
+       function(x, ...)
+     copy_view.cytoframe:
+       function(x)
+     
+     copy_view:
+       function(x, ...)
+     copy_view.cytoset:
+       function(x)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) subset.Rd:18: Lost braces
+         18 | a code{GatingSet} or \code{GatingSetList} object
+            |       ^
+     ```
+
+*   checking compiled code ... NOTE
+     ```
+     File ‘flowWorkspace/libs/flowWorkspace.so’:
+       Found ‘_ZSt4cerr’, possibly from ‘std::cerr’ (C++)
+         Objects: ‘R_GatingSet.o’, ‘cytoframeAPI.o’, ‘cytosetAPI.o’
+       Found ‘_ZSt4cout’, possibly from ‘std::cout’ (C++)
+         Object: ‘R_GatingSet.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
+
+# footBayes (2.1.0)
+
+* GitHub: <https://github.com/leoegidi/footbayes>
+* Email: <mailto:legidi@units.it>
+* GitHub mirror: <https://github.com/cran/footBayes>
+
+Run `revdepcheck::revdep_details(, "footBayes")` for more info
 
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 15.2Mb
-      sub-directories of 1Mb or more:
-        doc  13.9Mb
-    ```
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
 
-*   checking R code for possible problems ... NOTE
-    ```
-    .performIHW: no visible binding for global variable 'adj_pvalue'
-    Undefined global functions or variables:
-      adj_pvalue
-    ```
+# FRASER (2.10.0)
 
-# graper
+* GitHub: <https://github.com/gagneurlab/FRASER>
+* Email: <mailto:mertes@in.tum.de>
 
-<details>
-
-* Version: 1.22.0
-* GitHub: NA
-* Source code: https://github.com/cran/graper
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 70
-
-Run `revdepcheck::revdep_details(, "graper")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘graper’ can be installed ... ERROR
-    ```
-    Installation failed.
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/graper/new/graper.Rcheck/00install.out’ for details.
-    ```
-
-## Installation
-
-### Devel
-
-```
-* installing *source* package ‘graper’ ...
-** package ‘graper’ successfully unpacked and MD5 sums checked
-** using staged installation
-** libs
-using C++ compiler: ‘g++ (GCC) 13.2.1 20231205 (Red Hat 13.2.1-6)’
-using C++11
-g++ -std=gnu++11 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG  -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/Rcpp/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/RcppArmadillo/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
-g++ -std=gnu++11 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG  -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/Rcpp/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/RcppArmadillo/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include' -I/usr/local/include    -fpic  -g -O2   -c fit_graper.cpp -o fit_graper.o
-In file included from /c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/digamma.hpp:16,
-                 from graper_linear_dense_ff.h:2,
-...
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/beta.hpp:1638:4: note: candidate: ‘template<class RT1, class RT2, class RT3, class Policy> boost::math::tools::promote_args_t<RT1, RT2, A> boost::math::beta(RT1, RT2, RT3, const Policy&)’
- 1638 |    beta(RT1 a, RT2 b, RT3 x, const Policy&)
-      |    ^~~~
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/beta.hpp:1638:4: note:   template argument deduction/substitution failed:
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/binomial.hpp:49:61: note:   candidate expects 4 arguments, 3 provided
-   49 |          result = static_cast<T>((n - k) * boost::math::beta(static_cast<T>(k+1), static_cast<T>(n-k), pol));
-      |                                            ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-make: *** [/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/etc/Makeconf:204: fit_graper.o] Error 1
-ERROR: compilation failed for package ‘graper’
-* removing ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/graper/new/graper.Rcheck/graper’
-
-
-```
-### CRAN
-
-```
-* installing *source* package ‘graper’ ...
-** package ‘graper’ successfully unpacked and MD5 sums checked
-** using staged installation
-** libs
-using C++ compiler: ‘g++ (GCC) 13.2.1 20231205 (Red Hat 13.2.1-6)’
-using C++11
-g++ -std=gnu++11 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG  -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/Rcpp/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/RcppArmadillo/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
-g++ -std=gnu++11 -I"/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/include" -DNDEBUG  -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/Rcpp/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/RcppArmadillo/include' -I'/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include' -I/usr/local/include    -fpic  -g -O2   -c fit_graper.cpp -o fit_graper.o
-In file included from /c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/digamma.hpp:16,
-                 from graper_linear_dense_ff.h:2,
-...
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/beta.hpp:1638:4: note: candidate: ‘template<class RT1, class RT2, class RT3, class Policy> boost::math::tools::promote_args_t<RT1, RT2, A> boost::math::beta(RT1, RT2, RT3, const Policy&)’
- 1638 |    beta(RT1 a, RT2 b, RT3 x, const Policy&)
-      |    ^~~~
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/beta.hpp:1638:4: note:   template argument deduction/substitution failed:
-/c4/home/henrik/repositories/matrixStats/revdep/library/graper/BH/include/boost/math/special_functions/binomial.hpp:49:61: note:   candidate expects 4 arguments, 3 provided
-   49 |          result = static_cast<T>((n - k) * boost::math::beta(static_cast<T>(k+1), static_cast<T>(n-k), pol));
-      |                                            ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-make: *** [/software/c4/cbi/software/_rocky8/R-4.4.2-gcc13/lib64/R/etc/Makeconf:204: fit_graper.o] Error 1
-ERROR: compilation failed for package ‘graper’
-* removing ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/graper/old/graper.Rcheck/graper’
-
-
-```
-# GUIDEseq
-
-<details>
-
-* Version: 1.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/GUIDEseq
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 200
-
-Run `revdepcheck::revdep_details(, "GUIDEseq")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "FRASER")` for more info
 
 ## In both
 
 *   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘GUIDEseq.Rnw’ using Sweave
-    Loading required package: GenomicRanges
-    Loading required package: stats4
-    Loading required package: BiocGenerics
-    
-    Attaching package: ‘BiocGenerics’
-    
-    The following objects are masked from ‘package:stats’:
-    
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building 'GUIDEseq.Rnw'
-    
-    SUMMARY: processing the following file failed:
-      'GUIDEseq.Rnw'
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘FRASER.Rnw’ using knitr
+     Error: processing vignette 'FRASER.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'FRASER.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `tocbibind.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.47 ^^M
+             
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘FRASER.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘FRASER.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 12.7Mb
-      sub-directories of 1Mb or more:
-        extdata  12.0Mb
-    ```
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License components which are templates and need '+ file LICENSE':
+       MIT
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       'S4Vectors:::selectSome' 'ggbio:::.buildFacetsFromArgs'
+       See the note in ?`:::` about the use of this operator.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    .maskSubSeq: no visible global function definition for '.getMatchedInd'
-    .nucleotideSubstitutionMatrix: no visible binding for global variable
-      'IUPAC_CODE_MAP'
-    .nucleotideSubstitutionMatrix: no visible binding for global variable
-      'DNA_BASES'
-    GUIDEseqAnalysis: no visible binding for global variable 'offTarget'
-    GUIDEseqAnalysis: no visible binding for global variable 'peak_score'
-    GUIDEseqAnalysis: no visible binding for global variable
-      'predicted_cleavage_score'
-    GUIDEseqAnalysis: no visible binding for global variable 'gRNA.name'
-    ...
-      feature gRNA.deletion gRNA.insertion gRNA.name gRNAPlusPAM
-      geom_smooth guideAlignment2OffTarget guide_legend guides h
-      mismatch.distance2PAM n.DNA.bulge n.PAM.mismatch n.RNA.bulge
-      n.deletion n.distinct.UMIs n.guide.mismatch n.insertion offTarget
-      offTargetStrand offTarget_End offTarget_Start offTarget_sequence
-      pa.f1 pa.r2 peak_score pos.deletion pos.insertion
-      predicted_cleavage_score qwidth.first qwidth.last readName
-      seqnames.first seqnames.last start.first start.last strand.first
-      strand.last thePeak total.mismatch.bulge unit width.first width.last
-      y
-    ```
+     ```
+     ...
+       ‘aberrantLabel’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/plotMethods.R:349)
+     plotVolcano,FraserDataSet: no visible binding for global variable
+       ‘aberrantLabel’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/plotMethods.R:350)
+     plotVolcano,FraserDataSet: no visible binding for global variable
+       ‘aberrantLabel’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/plotMethods.R:352-371)
+     results,FraserDataSet: no visible binding for global variable ‘padjust’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/AllGenerics.R:1062)
+     results,FraserDataSet: no visible binding for global variable
+       ‘pValueGene’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/AllGenerics.R:1064)
+     results,FraserDataSet: no visible binding for global variable
+       ‘padjustGene’
+       (/scratch/henrik/revdep/matrixStats/checks/FRASER/new/FRASER.Rcheck/00_pkg_src/FRASER/R/AllGenerics.R:1065)
+     Undefined global functions or variables:
+       NCBI_Genome_Name UCSC_Genome_Name aberrantLabel gene_rowIdx include
+       oht pValueGene padjust padjustGene seqnames<- setNames
+       singular_values slotNames
+     Consider adding
+       importFrom("methods", "slotNames")
+       importFrom("stats", "setNames")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
 
-*   checking Rd files ... NOTE
-    ```
-    prepare_Rd: annotateOffTargets.Rd:35-37: Dropping empty section \details
-    prepare_Rd: annotateOffTargets.Rd:63-65: Dropping empty section \references
-    prepare_Rd: createBarcodeFasta.Rd:56-58: Dropping empty section \references
-    prepare_Rd: getUsedBarcodes.Rd:53-55: Dropping empty section \references
-    checkRd: (-1) mergePlusMinusPeaks.Rd:72: Escaped LaTeX specials: \_
-    ```
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘FRASER_output’
+     ```
 
-# Gviz
+# funtooNorm (1.38.0)
 
-<details>
+* Email: <mailto:kathleen.klein@mail.mcgill.ca>
 
-* Version: 1.50.0
-* GitHub: https://github.com/ivanek/Gviz
-* Source code: https://github.com/cran/Gviz
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 162
-
-Run `revdepcheck::revdep_details(, "Gviz")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "funtooNorm")` for more info
 
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.5Mb
-      sub-directories of 1Mb or more:
-        R         1.7Mb
-        doc       5.4Mb
-        extdata   2.5Mb
-    ```
+*   checking Rd \usage sections ... WARNING
+     ```
+     Documented arguments not in \usage in Rd file 'show-SampleSet-method.Rd':
+       ‘...’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
-# GWENA
+*   checking files in ‘vignettes’ ... WARNING
+     ```
+     Files in the 'vignettes' directory but no files in 'inst/doc':
+       ‘MyEndnoteLibrary.bib’ ‘funtooNorm.Rmd’ ‘funtooNorm.pdf’
+       ‘validationcurvesPCRlow.jpg’
+     Files named as vignettes but with no recognized vignette engine:
+        ‘vignettes/funtooNorm.Rmd’
+     (Is a VignetteBuilder field missing?)
+     ```
 
-<details>
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) fromRGChannelSet.Rd:5: Lost braces; missing escapes or markup?
+          5 | \title{Creates an object of class SampleSet from a RGChannelSet {minfi}}
+            |                                                                 ^
+     ```
 
-* Version: 1.16.0
-* GitHub: https://github.com/Kumquatum/GWENA
-* Source code: https://github.com/cran/GWENA
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 148
+*   checking package vignettes ... NOTE
+     ```
+     Package has ‘vignettes’ subdirectory but apparently no vignettes.
+     Perhaps the ‘VignetteBuilder’ information is missing from the
+     DESCRIPTION file?
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘plotValidationGraph.pdf’
+     ```
+
+# gDNAx (1.12.0)
+
+* GitHub: <https://github.com/functionalgenomics/gDNAx>
+* Email: <mailto:robert.castelo@upf.edu>
+
+Run `revdepcheck::revdep_details(, "gDNAx")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘GenomicAlignments:::.make_GAlignmentPairs_from_GAlignments’
+       ‘GenomicAlignments:::.normargParam’ ‘S4Vectors:::makePowersOfTwo’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+# GenEst (1.4.9)
+
+* Email: <mailto:ddalthorp@protonmail.com>
+* GitHub mirror: <https://github.com/cran/GenEst>
+
+Run `revdepcheck::revdep_details(, "GenEst")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) cpm.Rd:70: Lost braces; missing escapes or markup?
+         70 | covariates included in \code{formula_l} or {formula_s} (required).}
+            |                                            ^
+     ```
+
+# genomation (1.46.0)
+
+* GitHub: <https://github.com/BIMSBbioinfo/genomation>
+* Email: <mailto:aakalin@gmail.com>
+
+Run `revdepcheck::revdep_details(, "genomation")` for more info
+
+## In both
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented S4 methods:
+       generic '[' and siglist 'ScoreMatrix,ANY,ANY'
+       generic '[' and siglist 'ScoreMatrixList,ANY,ANY'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported object imported by a ':::' call: ‘BiocGenerics:::testPackage’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ScoreMatrixBin,RleList-GRangesList: no visible binding for global
+       variable ‘id’
+       (/scratch/henrik/revdep/matrixStats/checks/genomation/new/genomation.Rcheck/00_pkg_src/genomation/R/scoreMatrixBin.R:336)
+     ScoreMatrixBin,RleList-GRangesList: no visible global function
+       definition for ‘:=’
+       (/scratch/henrik/revdep/matrixStats/checks/genomation/new/genomation.Rcheck/00_pkg_src/genomation/R/scoreMatrixBin.R:343)
+     ScoreMatrixBin,RleList-GRangesList: no visible binding for global
+       variable ‘id’
+       (/scratch/henrik/revdep/matrixStats/checks/genomation/new/genomation.Rcheck/00_pkg_src/genomation/R/scoreMatrixBin.R:343)
+     ScoreMatrixBin,RleList-GRangesList: no visible binding for global
+       variable ‘id’
+       (/scratch/henrik/revdep/matrixStats/checks/genomation/new/genomation.Rcheck/00_pkg_src/genomation/R/scoreMatrixBin.R:347)
+     Undefined global functions or variables:
+       := id
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) plotMeta.Rd:57: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) plotMeta.Rd:58: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) plotMeta.Rd:59-60: Lost braces in \itemize; meant \describe ?
+     ```
+
+# geva (1.22.0)
+
+* GitHub: <https://github.com/sbcblab/geva>
+* Email: <mailto:nunesijg@gmail.com>
+
+Run `revdepcheck::revdep_details(, "geva")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     get.summary.method:
+       function(x)
+     get.summary.method.character:
+       function(method)
+     
+     get.distance.method:
+       function(x)
+     get.distance.method.character:
+       function(method)
+     
+     get.variation.method:
+       function(x)
+     get.variation.method.character:
+       function(method)
+     
+     Apparent methods for exported generics not registered:
+       get.distance.method.character get.summary.method.character
+       get.variation.method.character
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking for detritus in the temp directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘par-6862’
+     ```
+
+# GGPA (1.26.0)
+
+* GitHub: <https://github.com/dongjunchung/GGPA>
+* Email: <mailto:dongjun.chung@gmail.com>
+
+Run `revdepcheck::revdep_details(, "GGPA")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+     --- re-building ‘GGPA-example.Rnw’ using Sweave
+     Loading required package: GGally
+     Loading required package: ggplot2
+     Loading required package: network
+     
+     ‘network’ 1.20.0 (2026-02-06), part of the Statnet Project
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Packages in Depends field not imported from:
+       ‘network’ ‘scales’ ‘sna’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) GGPA-class.Rd:37: Lost braces; missing escapes or markup?
+         37 |     Nodes i and j are connected if the posterior probability of E_{ij} > \code{pCutoff} and the posterior probability of beta_{ij} > \code{betaCI}. }
+            |                                                                   ^
+     checkRd: (-1) GGPA-class.Rd:37: Lost braces; missing escapes or markup?
+         37 |     Nodes i and j are connected if the posterior probability of E_{ij} > \code{pCutoff} and the posterior probability of beta_{ij} > \code{betaCI}. }
+            |                                                                                                                               ^
+     ```
+
+*   checking compiled code ... NOTE
+     ```
+     File ‘GGPA/libs/GGPA.so’:
+       Found ‘_ZSt4cout’, possibly from ‘std::cout’ (C++)
+         Object: ‘3_Param.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
+
+# glmGamPoi (1.26.0)
+
+* GitHub: <https://github.com/const-ae/glmGamPoi>
+* Email: <mailto:artjom31415@googlemail.com>
+
+Run `revdepcheck::revdep_details(, "glmGamPoi")` for more info
+
+## In both
+
+*   checking Rd cross-references ... WARNING
+     ```
+     Missing link(s) in Rd file 'glm_gp.Rd':
+       ‘dgCMatrix’
+     
+     See section 'Cross-references' in the 'Writing R Extensions' manual.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘SparseArray’
+       All declared Imports should be used.
+     ```
+
+# GRaNIE (1.18.0)
+
+* Email: <mailto:chrarnold@web.de>
+
+Run `revdepcheck::revdep_details(, "GRaNIE")` for more info
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     Running examples in ‘GRaNIE-Ex.R’ failed
+     The error most likely occurred in:
+     
+     > ### Name: addConnections_TF_peak
+     > ### Title: Add TF-peak connections to a 'GRN' object
+     > ### Aliases: addConnections_TF_peak
+     > 
+     > ### ** Examples
+     > 
+     > # See the Workflow vignette on the GRaNIE website for examples
+     > GRN = loadExampleObject()
+     Error in readRDS(filePath) : unknown input format
+     Calls: loadExampleObject -> readRDS
+     Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+       5. │       └─vroom (local) FUN(X[[i]], ...)
+       6. │         └─vroom:::download_file(p, ext, call = call)
+       7. │           ├─rlang::try_fetch(...)
+       8. │           │ ├─base::tryCatch(...)
+       9. │           │ │ └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+      10. │           │ │   └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+      11. │           │ │     └─base (local) doTryCatch(return(expr), name, parentenv, handler)
+      12. │           │ └─base::withCallingHandlers(...)
+      13. │           └─curl::curl_download(url, local_path, quiet = !show_progress)
+      14. └─curl:::raise_libcurl_error(...)
+      15.   └─base::stop(e)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'GRaNIE_workflow.Rmd' failed with diagnostics:
+     Failed to download
+     <https://www.embl.de/download/zaugg/GRaNIE/countsRNA.filtered.tsv.gz>.
+     ✖ HTTP response code said error [s3-old.embl.de]: The requested URL returned
+       error: 503
+     --- failed re-building ‘GRaNIE_workflow.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘GRaNIE_workflow.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .performIHW: no visible binding for global variable 'adj_pvalue'
+       (/scratch/henrik/revdep/matrixStats/checks/GRaNIE/new/GRaNIE.Rcheck/00_pkg_src/GRaNIE/R/core.R:4591-4593)
+     Undefined global functions or variables:
+       adj_pvalue
+     ```
+
+# graper (1.30.0)
+
+* Email: <mailto:britta.velten@gmail.com>
+
+Run `revdepcheck::revdep_details(, "graper")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) predict.graper.Rd:19-21: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) predict.graper.Rd:22: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) predict.graper.Rd:23-24: Lost braces in \itemize; meant \describe ?
+     ```
+
+# GUIDEseq (1.44.0)
+
+* Email: <mailto:julie.zhu@umassmed.edu>
+
+Run `revdepcheck::revdep_details(, "GUIDEseq")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       'CRISPRseek:::getOfftargetScore2' 'CRISPRseek:::getSeqFromBed'
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:312-314)
+     plotTracks: no visible binding for global variable
+       'cum.cleavage.position'
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:312-314)
+     plotTracks: no visible binding for global variable
+       'cum.cleavage.position'
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:331-348)
+     plotTracks: no visible binding for global variable 'chromosome'
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:331-348)
+     plotTracks: no visible binding for global variable 'offTarget_Start'
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:417-428)
+     plotTracks: no visible binding for global variable 'offTarget_End'
+       (/scratch/henrik/revdep/matrixStats/checks/GUIDEseq/new/GUIDEseq.Rcheck/00_pkg_src/GUIDEseq/R/plotTracks.R:417-428)
+     Undefined global functions or variables:
+       . .getMatchedInd DNA.bulge DNA_BASES IR IR.max IUPAC_CODE_MAP
+       Offtargets Ontarget RIR Samples UMI chr.max chr.offset chromosome
+       cum.cleavage.position end.first end.last feature gRNA.deletion
+       gRNA.insertion gRNA.name gRNAPlusPAM geom_smooth
+       guideAlignment2OffTarget guide_legend guides h mismatch.distance2PAM
+       n.DNA.bulge n.PAM.mismatch n.RNA.bulge n.deletion n.distinct.UMIs
+       n.guide.mismatch n.insertion offTarget offTargetStrand offTarget_End
+       offTarget_Start offTarget_sequence pa.f1 pa.r2 peak_score
+       pos.deletion pos.insertion predicted_cleavage_score seqnames.first
+       seqnames.last start.first start.last strand.first strand.last thePeak
+       total.mismatch.bulge unit y
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     prepare_Rd: annotateOffTargets.Rd:35-37: Dropping empty section \details
+     prepare_Rd: annotateOffTargets.Rd:63-65: Dropping empty section \references
+     prepare_Rd: createBarcodeFasta.Rd:56-58: Dropping empty section \references
+     prepare_Rd: getUsedBarcodes.Rd:53-55: Dropping empty section \references
+     checkRd: (-1) mergePlusMinusPeaks.Rd:72: Escaped LaTeX specials: \_
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘PEtagTestResults’ ‘TS2offtargets3Constructs.xlsx’ ‘barcodes.fa’
+       ‘offTargetsInPeakRegions.xls’ ‘scoresFor2InputSequences.xlsx’
+       ‘usedBarcode’
+     ```
+
+# Gviz (1.58.0)
+
+* GitHub: <https://github.com/ivanek/Gviz>
+* Email: <mailto:robert.ivanek@unibas.ch>
+
+Run `revdepcheck::revdep_details(, "Gviz")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+       1. └─Gviz::plotTracks(biomTrack)
+       2.   ├─BiocGenerics::lapply(...) at Gviz/R/plotTracks.R:236:5
+       3.   └─base::lapply(...)
+       4.     ├─base (local) FUN(X[[i]], ...)
+       5.     └─Gviz (local) FUN(X[[i]], ...)
+       6.       └─Gviz (local) .local(x, ...)
+       7.         └─Gviz:::.cacheMartData(x, .chrName(chromosome)) at Gviz/R/BiomartGeneRegionTrack-class.R:487:9
+       8.           └─Gviz:::.fetchBMData(bmtrack, chromosome, staged) at Gviz/R/UcscTrack.R:227:9
+       9.             └─biomaRt::getBM(...) at Gviz/R/BiomartGeneRegionTrack-class.R:238:5
+      10.               └─biomaRt:::.submitQueryXML(...)
+      11.                 └─httr2::req_perform(req)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'Gviz.Rmd' failed with diagnostics:
+     Failed to perform HTTP request.
+     Caused by error in `curl::curl_fetch_memory()`:
+     ! SSL connect error [asia.ensembl.org]:
+     TLS connect error: error:14094410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure
+     --- failed re-building ‘Gviz.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘Gviz.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# gwasurvivr (1.32.0)
+
+* GitHub: <https://github.com/suchestoncampbelllab/gwasurvivr>
+* Email: <mailto:aarizv@gmail.com>
+
+Run `revdepcheck::revdep_details(, "gwasurvivr")` for more info
+
+## In both
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘impute_example.coxph’ ‘impute_example.snps_removed’
+       ‘michigan_example.coxph’ ‘michigan_example.snps_removed’
+       ‘sanger_example.coxph’ ‘sanger_example.snps_removed’
+     ```
+
+# GWENA (1.24.0)
+
+* GitHub: <https://github.com/Kumquatum/GWENA>
+* Email: <mailto:lemoine.gwenaelle@gmail.com>
 
 Run `revdepcheck::revdep_details(, "GWENA")` for more info
-
-</details>
 
 ## In both
 
 *   checking whether package ‘GWENA’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: bad markup (extra space?) at compare_conditions.Rd:91:72
-      Warning: bad markup (extra space?) at compare_conditions.Rd:96:77
-      Warning: bad markup (extra space?) at compare_conditions.Rd:98:74
-      Warning: bad markup (extra space?) at compare_conditions.Rd:100:69
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/GWENA/new/GWENA.Rcheck/00install.out’ for details.
-    ```
+     ```
+     Found the following significant warnings:
+       Warning: bad markup (extra space?) at compare_conditions.Rd:91:72
+       Warning: bad markup (extra space?) at compare_conditions.Rd:96:77
+       Warning: bad markup (extra space?) at compare_conditions.Rd:98:74
+       Warning: bad markup (extra space?) at compare_conditions.Rd:100:69
+     See ‘/scratch/henrik/revdep/matrixStats/checks/GWENA/new/GWENA.Rcheck/00install.out’ for details.
+     ```
 
 *   checking Rd files ... WARNING
-    ```
-    prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:91:72
-    prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:96:77
-    prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:98:74
-    prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:100:69
-    ```
+     ```
+     prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:91:72
+     prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:96:77
+     prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:98:74
+     prepare_Rd: bad markup (extra space?) at compare_conditions.Rd:100:69
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.3Mb
-      sub-directories of 1Mb or more:
-        data   2.3Mb
-        doc    5.7Mb
-    ```
+# Harman (1.42.0)
 
-# HACSim
-
-<details>
-
-* Version: 1.0.6-1
-* GitHub: NA
-* Source code: https://github.com/cran/HACSim
-* Date/Publication: 2022-06-13 06:50:16 UTC
-* Number of recursive dependencies: 37
-
-Run `revdepcheck::revdep_details(, "HACSim")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.5Mb
-      sub-directories of 1Mb or more:
-        libs    2.1Mb
-        shiny   4.3Mb
-    ```
-
-# Harman
-
-<details>
-
-* Version: 1.34.0
-* GitHub: NA
-* Source code: https://github.com/cran/Harman
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 212
+* Email: <mailto:jason.ross@csiro.au>
 
 Run `revdepcheck::revdep_details(, "Harman")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.7Mb
-      sub-directories of 1Mb or more:
-        doc    3.3Mb
-        libs   2.2Mb
-    ```
-
-# hbamr
-
-<details>
-
-* Version: 2.3.2
-* GitHub: https://github.com/jbolstad/hbamr
-* Source code: https://github.com/cran/hbamr
-* Date/Publication: 2024-09-23 12:20:07 UTC
-* Number of recursive dependencies: 90
-
-Run `revdepcheck::revdep_details(, "hbamr")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 340.4Mb
-      sub-directories of 1Mb or more:
-        libs  338.7Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# HDSpatialScan
-
-<details>
-
-* Version: 1.0.4
-* GitHub: NA
-* Source code: https://github.com/cran/HDSpatialScan
-* Date/Publication: 2023-05-25 07:30:05 UTC
-* Number of recursive dependencies: 112
-
-Run `revdepcheck::revdep_details(, "HDSpatialScan")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.6Mb
-      sub-directories of 1Mb or more:
-        libs   5.9Mb
-    ```
-
-# hermes
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/insightsengineering/hermes
-* Source code: https://github.com/cran/hermes
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 161
-
-Run `revdepcheck::revdep_details(, "hermes")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.8Mb
-      sub-directories of 1Mb or more:
-        data   2.0Mb
-        doc    2.9Mb
-    ```
-
-# hipathia
-
-<details>
-
-* Version: 3.6.0
-* GitHub: NA
-* Source code: https://github.com/cran/hipathia
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 165
-
-Run `revdepcheck::revdep_details(, "hipathia")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘hipathia-vignette.Rmd’ using rmarkdown
-    ! LaTeX Error: File `titling.sty' not found.
-    
-    ! Emergency stop.
-    <read *> 
-    
-    Error: processing vignette 'hipathia-vignette.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/hipathia/new/hipathia.Rcheck/vign_test/hipathia/vignettes/hipathia-vignette.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See hipathia-vignette.log for more info.
-    --- failed re-building ‘hipathia-vignette.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘hipathia-vignette.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.8Mb
-      sub-directories of 1Mb or more:
-        data      4.1Mb
-        doc       1.8Mb
-        extdata   4.4Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    DAreport: no visible binding for global variable ‘ID’
-    DAreport: no visible binding for global variable ‘FDRp.value’
-    DAtop : <anonymous>: no visible binding for global variable
-      ‘FDRp.value’
-    DAtop : <anonymous>: no visible binding for global variable ‘statistic’
-    DAtop : <anonymous>: no visible binding for global variable ‘p.value’
-    DAtop : <anonymous>: no visible binding for global variable ‘name’
-    DAtop : <anonymous>: no visible binding for global variable ‘logPV’
-    DAtop : <anonymous>: no visible binding for global variable ‘feature’
-    DAtop: no visible binding for global variable ‘name’
-    ...
-    summary_plot: no visible binding for global variable ‘UP.nodes’
-    summary_plot: no visible binding for global variable ‘DOWN.nodes’
-    summary_plot: no visible binding for global variable ‘nodes’
-    summary_plot: no visible binding for global variable ‘ratio.sigs’
-    summary_plot: no visible binding for global variable ‘ratio.UPs’
-    summary_plot: no visible binding for global variable ‘ratio.DOWNs’
-    Undefined global functions or variables:
-      DOWN DOWN.nodes DOWNs FDRp.value ID Not UP UP.nodes UPs direction
-      feature from functional logPV name nodes p.value ratio.DOWNs
-      ratio.UPs ratio.sigs statistic status to total type value variable
-    ```
-
-# Hmsc
-
-<details>
-
-* Version: 3.0-13
-* GitHub: https://github.com/hmsc-r/HMSC
-* Source code: https://github.com/cran/Hmsc
-* Date/Publication: 2022-08-11 14:10:14 UTC
-* Number of recursive dependencies: 75
-
-Run `revdepcheck::revdep_details(, "Hmsc")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) sampleMcmc.Rd:93: Lost braces; missing escapes or markup?
-        93 |   disable some of them, by adding a \code{$UPDATER_NAME=FALSE} pair to the {updater} argument. Another usage of
-           |                                                                            ^
-    ```
-
-# Holomics
-
-<details>
-
-* Version: 1.1.1
-* GitHub: https://github.com/MolinLab/Holomics
-* Source code: https://github.com/cran/Holomics
-* Date/Publication: 2024-06-07 19:10:02 UTC
-* Number of recursive dependencies: 140
-
-Run `revdepcheck::revdep_details(, "Holomics")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.3Mb
-      sub-directories of 1Mb or more:
-        app   1.7Mb
-        doc   3.3Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘RSpectra’ ‘ggrepel’ ‘markdown’ ‘matrixStats’ ‘reshape2’ ‘tidyr’
-      ‘uuid’
-      All declared Imports should be used.
-    ```
-
-# hubEnsembles
-
-<details>
-
-* Version: 0.1.9
-* GitHub: https://github.com/hubverse-org/hubEnsembles
-* Source code: https://github.com/cran/hubEnsembles
-* Date/Publication: 2024-10-02 20:20:09 UTC
-* Number of recursive dependencies: 87
-
-Run `revdepcheck::revdep_details(, "hubEnsembles")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages suggested but not available for checking: 'hubExamples', 'hubVis'
-    ```
-
-# ICBioMark
-
-<details>
-
-* Version: 0.1.4
-* GitHub: NA
-* Source code: https://github.com/cran/ICBioMark
-* Date/Publication: 2021-11-15 12:00:02 UTC
-* Number of recursive dependencies: 63
-
-Run `revdepcheck::revdep_details(, "ICBioMark")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) get_p.Rd:29: Lost braces; missing escapes or markup?
-        29 | \item A numeric p_norm, giving the factor between p_{gs} and phi_{0gs} (see paper for details).
-           |                                                     ^
-    checkRd: (-1) get_p.Rd:29: Lost braces; missing escapes or markup?
-        29 | \item A numeric p_norm, giving the factor between p_{gs} and phi_{0gs} (see paper for details).
-           |                                                                  ^
-    ```
-
-# immApex
-
-<details>
-
-* Version: 1.0.4
-* GitHub: https://github.com/ncborcherding/immApex
-* Source code: https://github.com/cran/immApex
-* Date/Publication: 2024-11-06
-* Number of recursive dependencies: 162
-
-Run `revdepcheck::revdep_details(, "immApex")` for more info
-
-</details>
-
-## In both
-
-*   checking examples ... ERROR
-    ```
-    Running examples in ‘immApex-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: getIMGT
-    > ### Title: Get IMGT Sequences for Specific Loci
-    > ### Aliases: getIMGT
-    > 
-    > ### ** Examples
-    > 
-    > TRBV_aa <- getIMGT(species = "human",
-    ...
-    +                    sequence.type = "aa", 
-    +                    max.retries = 3) 
-    Data from IMGT is under a CC BY-NC-ND 4.0 license. Attribution is required.
-    Getting sequences from IMGT...
-    Attempt 1 failed. Retrying...
-    Attempt 2 failed. Retrying...
-    Attempt 3 failed. Retrying...
-    Error in getIMGT(species = "human", chain = "TRB", frame = "inframe",  : 
-      Failed to retrieve data after 3 attempts.
-    Execution halted
-    ```
-
-*   checking tests ...
-    ```
-      Running ‘spelling.R’
-      Running ‘testthat.R’
-     ERROR
-    Running the tests in ‘tests/testthat.R’ failed.
-    Complete output:
-      > # This file is part of the standard setup for testthat.
-      > # It is recommended that you do not modify it.
-      > #
-      > # Where should you do additional test configuration?
-      > # Learn more about the roles of various files in:
-    ...
-      ── Error ('test-getIMGT.R:6:3'): getIMGT works ─────────────────────────────────
-      Error in `getIMGT(species = "human", chain = "TRB", frame = "inframe", 
-          region = "v", sequence.type = "aa")`: Failed to retrieve data after 3 attempts.
-      Backtrace:
-          ▆
-       1. └─immApex::getIMGT(...) at test-getIMGT.R:6:3
-      
-      [ FAIL 1 | WARN 0 | SKIP 2 | PASS 45 ]
-      Error: Test failures
-      Execution halted
-    ```
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘immApex.Rmd’ using rmarkdown
-    
-    Quitting from lines 173-180 [unnamed-chunk-8] (immApex.Rmd)
-    Error: processing vignette 'immApex.Rmd' failed with diagnostics:
-    Failed to retrieve data after 3 attempts.
-    --- failed re-building ‘immApex.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘immApex.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# incidental
-
-<details>
-
-* Version: 0.1
-* GitHub: NA
-* Source code: https://github.com/cran/incidental
-* Date/Publication: 2020-09-16 09:50:03 UTC
-* Number of recursive dependencies: 66
-
-Run `revdepcheck::revdep_details(, "incidental")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) make_likelihood_matrix.Rd:16: Lost braces; missing escapes or markup?
-        16 | This function creates a matrix such that P[t, s] = P(C = t | I = s) = theta_{t-s} for s <= t and 0 otherwise.
-           |                                                                             ^
-    ```
-
-# iNETgrate
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/Bioconductor/BiocManager
-* Source code: https://github.com/cran/iNETgrate
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 286
-
-Run `revdepcheck::revdep_details(, "iNETgrate")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘iNETgrate_inference.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'iNETgrate_inference.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'iNETgrate_inference.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `commath.sty' not found.
-    
-    ...
-    l.48 ^^M
-            
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘iNETgrate_inference.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘iNETgrate_inference.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# InfiniumPurify
-
-<details>
-
-* Version: 1.3.1
-* GitHub: NA
-* Source code: https://github.com/cran/InfiniumPurify
-* Date/Publication: 2017-01-14 12:12:25
-* Number of recursive dependencies: 1
-
-Run `revdepcheck::revdep_details(, "InfiniumPurify")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘minfi’
-    ```
-
-# iPath
-
-<details>
-
-* Version: 1.12.0
-* GitHub: https://github.com/suke18/iPath
-* Source code: https://github.com/cran/iPath
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 121
-
-Run `revdepcheck::revdep_details(, "iPath")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.4Mb
-      sub-directories of 1Mb or more:
-        data   2.5Mb
-        doc    3.5Mb
-        libs   1.3Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    water_fall: no visible binding for global variable ‘value’
-    water_fall: no visible binding for global variable ‘type’
-    Undefined global functions or variables:
-      type value
-    ```
-
-# irace
-
-<details>
-
-* Version: 4.1
-* GitHub: https://github.com/MLopez-Ibanez/irace
-* Source code: https://github.com/cran/irace
-* Date/Publication: 2024-12-17 08:30:02 UTC
-* Number of recursive dependencies: 38
-
-Run `revdepcheck::revdep_details(, "irace")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘irace-package.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'irace-package.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'irace-package.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `relsize.sty' not found.
-    
-    ...
-    l.78 \usepackage
-                    {fancyvrb}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘irace-package.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘irace-package.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘Rmpi’
-    ```
-
-# JMbayes2
-
-<details>
-
-* Version: 0.5-0
-* GitHub: https://github.com/drizopoulos/JMbayes2
-* Source code: https://github.com/cran/JMbayes2
-* Date/Publication: 2024-05-30 07:30:03 UTC
-* Number of recursive dependencies: 76
-
-Run `revdepcheck::revdep_details(, "JMbayes2")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 12.6Mb
-      sub-directories of 1Mb or more:
-        libs  11.8Mb
-    ```
-
-# kgschart
-
-<details>
-
-* Version: 1.3.5
-* GitHub: https://github.com/kota7/kgschart
-* Source code: https://github.com/cran/kgschart
-* Date/Publication: 2017-07-02 22:16:15 UTC
-* Number of recursive dependencies: 73
-
-Run `revdepcheck::revdep_details(, "kgschart")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# kissDE
-
-<details>
-
-* Version: 1.26.0
-* GitHub: https://github.com/lbbe-software/kissDE
-* Source code: https://github.com/cran/kissDE
-* Date/Publication: 2024-11-06
-* Number of recursive dependencies: 204
-
-Run `revdepcheck::revdep_details(, "kissDE")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘kissDE.rnw’ using Sweave
-    Pre-processing the data...
-    Trying to fit models on data...
-    This can be a time-consuming step, so do not hesitate to have 
-        a look at the very well-written vignette !
-    Computing pvalues...
-    Computing size of the effect and last cutoffs...
-    Pre-processing the data...
-    Trying to fit models on data...
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘kissDE.rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘kissDE.rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# kpmt
-
-<details>
-
-* Version: 0.1.0
-* GitHub: NA
-* Source code: https://github.com/cran/kpmt
-* Date/Publication: 2017-08-01 04:51:06 UTC
-* Number of recursive dependencies: 1
-
-Run `revdepcheck::revdep_details(, "kpmt")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) kpmt.Rd:14: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) kpmt.Rd:15: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) kpmt.Rd:20: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) kpmt.Rd:21: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) kpmt.Rd:46: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:47: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:48: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:49: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:50: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:51: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) kpmt.Rd:52: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# ldsep
-
-<details>
-
-* Version: 2.1.5
-* GitHub: https://github.com/dcgerard/ldsep
-* Source code: https://github.com/cran/ldsep
-* Date/Publication: 2022-10-18 22:52:43 UTC
-* Number of recursive dependencies: 160
-
-Run `revdepcheck::revdep_details(, "ldsep")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.5Mb
-      sub-directories of 1Mb or more:
-        libs   8.7Mb
-    ```
-
-# lemur
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/const-ae/lemur
-* Source code: https://github.com/cran/lemur
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 165
-
-Run `revdepcheck::revdep_details(, "lemur")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... WARNING
-    ```
-    Missing or unexported object: ‘BiocNeighbors::findAnnoy’
-    Unexported object imported by a ':::' call: ‘S4Vectors:::disableValidity’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.0Mb
-      sub-directories of 1Mb or more:
-        data   2.6Mb
-        doc    1.1Mb
-        libs   2.8Mb
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'fold_left.Rd':
-      ‘x’ ‘FUN’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# LFDREmpiricalBayes
-
-<details>
-
-* Version: 1.0
-* GitHub: NA
-* Source code: https://github.com/cran/LFDREmpiricalBayes
-* Date/Publication: 2017-09-27 09:08:46 UTC
-* Number of recursive dependencies: 26
-
-Run `revdepcheck::revdep_details(, "LFDREmpiricalBayes")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘LFDREmpiricalBayes.Rnw’ using Sweave
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'LFDREmpiricalBayes.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'LFDREmpiricalBayes.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `changepage.sty' not found.
-    
-    ...
-    l.10 \usepackage
-                    {url}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘LFDREmpiricalBayes.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘LFDREmpiricalBayes.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# Linnorm
-
-<details>
-
-* Version: 2.30.0
-* GitHub: NA
-* Source code: https://github.com/cran/Linnorm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 103
-
-Run `revdepcheck::revdep_details(, "Linnorm")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘Linnorm_User_Manual.Rmd’ using rmarkdown
-    ! LaTeX Error: File `titling.sty' not found.
-    
-    ! Emergency stop.
-    <read *> 
-    
-    Error: processing vignette 'Linnorm_User_Manual.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/Linnorm/new/Linnorm.Rcheck/vign_test/Linnorm/vignettes/Linnorm_User_Manual.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See Linnorm_User_Manual.log for more info.
-    --- failed re-building ‘Linnorm_User_Manual.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘Linnorm_User_Manual.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data   2.3Mb
-        doc    1.9Mb
-        libs   1.5Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) Linnorm.Cor.Rd:71: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:72: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:73: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:74: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:75: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:76: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:81: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:82: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:83: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.Cor.Rd:84: Lost braces in \itemize; \value handles \item{}{} directly
-    ...
-    checkRd: (-1) Linnorm.limma.Rd:40: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.limma.Rd:41: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.limma.Rd:42: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.limma.Rd:43: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.limma.Rd:48: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.limma.Rd:49: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.tSNE.Rd:50: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.tSNE.Rd:51: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.tSNE.Rd:52: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) Linnorm.tSNE.Rd:53: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# locaR
-
-<details>
-
-* Version: 0.1.2
-* GitHub: https://github.com/rhedley/locaR
-* Source code: https://github.com/cran/locaR
-* Date/Publication: 2023-02-16 15:40:04 UTC
-* Number of recursive dependencies: 55
-
-Run `revdepcheck::revdep_details(, "locaR")` for more info
-
-</details>
-
-## Newly broken
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.6Mb
-      sub-directories of 1Mb or more:
-        doc   4.1Mb
-    ```
-
-# LSAmitR
-
-<details>
-
-* Version: 1.0-3
-* GitHub: NA
-* Source code: https://github.com/cran/LSAmitR
-* Date/Publication: 2022-06-01 07:50:02 UTC
-* Number of recursive dependencies: 182
-
-Run `revdepcheck::revdep_details(, "LSAmitR")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘kerdiest’
-    ```
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 55 marked UTF-8 strings
-    ```
-
-# lspartition
-
-<details>
-
-* Version: 0.4
-* GitHub: NA
-* Source code: https://github.com/cran/lspartition
-* Date/Publication: 2019-08-08 22:40:06 UTC
-* Number of recursive dependencies: 34
-
-Run `revdepcheck::revdep_details(, "lspartition")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# Luminescence
-
-<details>
-
-* Version: 0.9.26
-* GitHub: https://github.com/R-Lum/Luminescence
-* Source code: https://github.com/cran/Luminescence
-* Date/Publication: 2024-11-18 12:00:14 UTC
-* Number of recursive dependencies: 151
-
-Run `revdepcheck::revdep_details(, "Luminescence")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.5Mb
-      sub-directories of 1Mb or more:
-        R      2.5Mb
-        libs   3.8Mb
-    ```
-
-# M3Drop
-
-<details>
-
-* Version: 1.32.0
-* GitHub: https://github.com/tallulandrews/M3Drop
-* Source code: https://github.com/cran/M3Drop
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 219
-
-Run `revdepcheck::revdep_details(, "M3Drop")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.0Mb
-      sub-directories of 1Mb or more:
-        doc  12.7Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘scater’
-      All declared Imports should be used.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    M3DropConvertData: no visible global function definition for ‘assays’
-    NBumiConvertData: no visible global function definition for ‘assays’
-    bg__filter_cells: no visible binding for global variable ‘x’
-    bg__get_extreme_residuals: no visible binding for global variable ‘x’
-    Undefined global functions or variables:
-      assays x
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    prepare_Rd: NBumi_FSOther.Rd:8-10: Dropping empty section \usage
-    prepare_Rd: NBumi_TradDE.Rd:7-8: Dropping empty section \usage
-    ```
-
-# maEndToEnd
-
-<details>
-
-* Version: 2.26.0
-* GitHub: NA
-* Source code: https://github.com/cran/maEndToEnd
-* Date/Publication: 2024-11-01
-* Number of recursive dependencies: 254
-
-Run `revdepcheck::revdep_details(, "maEndToEnd")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘MA-Workflow.Rmd’ using rmarkdown
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/164_I_.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/164_II.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/183_I.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/183_II.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/2114_I.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/2114_II.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/2209_A.CEL'
-    trying URL 'ftp://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/967/E-MTAB-2967/Files/2209_B.CEL'
-    ...
-    	 /c4/home/henrik/.cache/R/maEndToEnd/848_B.CEL
-    	 /c4/home/henrik/.cache/R/maEndToEnd/888_I.CEL
-    	 /c4/home/henrik/.cache/R/maEndToEnd/888_II.CEL
-    --- failed re-building ‘MA-Workflow.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘MA-Workflow.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking DESCRIPTION meta-information ... WARNING
-    ```
-    Invalid license file pointers: LICENSE
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'Biobase', 'oligoClasses', 'ArrayExpress', 'pd.hugene.1.0.st.v1',
-      'hugene10sttranscriptcluster.db', 'oligo', 'arrayQualityMetrics',
-      'limma', 'topGO', 'ReactomePA', 'clusterProfiler', 'gplots',
-      'ggplot2', 'geneplotter', 'pheatmap', 'RColorBrewer', 'dplyr',
-      'tidyr', 'stringr', 'matrixStats', 'genefilter', 'openxlsx',
-      'Rgraphviz', 'enrichplot'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.8Mb
-      sub-directories of 1Mb or more:
-        doc   6.7Mb
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENCE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    '::' or ':::' import not declared from: ‘AnnotationDbi’
-    ```
-
-# magpie
-
-<details>
-
-* Version: 1.6.0
-* GitHub: https://github.com/dxd429/magpie
-* Source code: https://github.com/cran/magpie
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 125
-
-Run `revdepcheck::revdep_details(, "magpie")` for more info
-
-</details>
-
-## In both
-
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'powerEval.Rd':
-    powerEval
-      Code: function(Input.file, IP.file, BamDir, annoDir, variable,
-                     bam_factor, nsim = 10, N.reps = c(2, 3, 5),
-                     depth_factor = c(1, 2, 5), thres = c(0.01, 0.05, 0.1,
-                     0.2), dmrProp = NULL, Test_method = "TRESS")
-      Docs: function(Input.file, IP.file, BamDir, annoDir, variable,
-                     bam_factor, nsim = 10, N.reps = c(2, 3, 5),
-                     depth_factor = c(1, 2, 5), thres = c(0.01, 0.05, 0.1,
-                     0.2), Test_method = "TRESS")
-      Argument names in code not in docs:
-        dmrProp
-      Mismatches in argument names:
-        Position: 11 Code: dmrProp Docs: Test_method
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) QuickPower.Rd:28: Lost braces
-        28 | {GSE46705: }{Human HeLa cell line: Two replicates of wild type (WT) and two replicates of knockdown (KD) of complex METTL3.}\cr
-           |             ^
-    checkRd: (-1) QuickPower.Rd:29: Lost braces; missing escapes or markup?
-        29 | {GSE55575: }{Mouse embryonic fibroblasts: Two replicates of wild type (WT) and four replicates of knockdown (KD) of WTAP.}\cr
-           | ^
-    checkRd: (-1) QuickPower.Rd:29: Lost braces
-        29 | {GSE55575: }{Mouse embryonic fibroblasts: Two replicates of wild type (WT) and four replicates of knockdown (KD) of WTAP.}\cr
-           |             ^
-    checkRd: (-1) QuickPower.Rd:30: Lost braces; missing escapes or markup?
-    ...
-           | ^
-    checkRd: (-1) QuickPower.Rd:30: Lost braces
-        30 | {GSE115105: }{Two sample types from WT and YTHDF1 KO mice. Each type has two replicates.}\cr
-           |              ^
-    checkRd: (-1) QuickPower.Rd:31: Lost braces; missing escapes or markup?
-        31 | {GSE94613: }{Human leukemia cell line: Four replicates of wild type (WT) and eight replicates of knockdown (KD) of complex METTL3.}
-           | ^
-    checkRd: (-1) QuickPower.Rd:31: Lost braces
-        31 | {GSE94613: }{Human leukemia cell line: Four replicates of wild type (WT) and eight replicates of knockdown (KD) of complex METTL3.}
-           |             ^
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    '::' or ':::' import not declared from: ‘htmltools’
-    ```
-
-# MatrixGenerics
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/Bioconductor/MatrixGenerics
-* Source code: https://github.com/cran/MatrixGenerics
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 51
-
-Run `revdepcheck::revdep_details(, "MatrixGenerics")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘methods:::fromNextMethod’ ‘methods:::getGenericFromCall’
-      See the note in ?`:::` about the use of this operator.
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      ‘.load_next_suggested_package_to_search’
-    ```
-
-# mcmcsae
-
-<details>
-
-* Version: 0.7.8
-* GitHub: NA
-* Source code: https://github.com/cran/mcmcsae
-* Date/Publication: 2024-12-11 21:00:02 UTC
-* Number of recursive dependencies: 113
-
-Run `revdepcheck::revdep_details(, "mcmcsae")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 27.1Mb
-      sub-directories of 1Mb or more:
-        R      1.1Mb
-        libs  25.5Mb
-    ```
-
-# MEAL
-
-<details>
-
-* Version: 1.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/MEAL
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 237
-
-Run `revdepcheck::revdep_details(, "MEAL")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘MEAL.Rmd’ using rmarkdown
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Manhattan 1-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Manhattan 1-2.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Manhattan 2-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Volcano 1-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/QQ-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Plot_Features-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/MEAL_files/figure-html/Plot_Features-2.png" but not available.
-    
-    ...
-    Quitting from lines 157-158 [Regional plot 2 exp] (caseExample.Rmd)
-    Error: processing vignette 'caseExample.Rmd' failed with diagnostics:
-    attempt to set an attribute on NULL
-    --- failed re-building ‘caseExample.Rmd’
-    
-    SUMMARY: processing the following files failed:
-      ‘MEAL.Rmd’ ‘caseExample.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking dependencies in R code ... WARNING
-    ```
-    '::' or ':::' import not declared from: 'sva'
-    ```
-
-*   checking Rd \usage sections ... WARNING
-    ```
-    Undocumented arguments in Rd file 'getProbeResults.Rd'
-      ‘robust’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    plotRegion: no visible global function definition for
-      ‘subsetByOverlaps’
-    plotRegion: no visible global function definition for ‘mcols<-’
-    runRDA: no visible global function definition for ‘rowData’
-    runSVA: no visible global function definition for ‘resid’
-    runSVA: no visible global function definition for ‘quantile’
-    Undefined global functions or variables:
-      mcols<- quantile resid rowData subsetByOverlaps
-    Consider adding
-      importFrom("stats", "quantile", "resid")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘DMRcate’
-    ```
-
-# memes
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/snystrom/memes
-* Source code: https://github.com/cran/memes
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 161
-
-Run `revdepcheck::revdep_details(, "memes")` for more info
-
-</details>
-
-## In both
-
-*   checking S3 generic/method consistency ... WARNING
-    ```
-    motif_input:
-      function(x, ...)
-    motif_input.universalmotif_df:
-      function(input, path)
-    
-    motif_input:
-      function(x, ...)
-    motif_input.universalmotif:
-      function(input, path)
-    
-    ...
-      function(x)
-    sequence_input.BStringSet:
-      function(input)
-    
-    sequence_input:
-      function(x)
-    sequence_input.AAStringSet:
-      function(input)
-    See section ‘Generic functions and methods’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) runTomTom.Rd:51: Lost braces; missing escapes or markup?
-        51 | \item{...}{additional flags passed to tomtom using {cmdfun} formating (see table below for details)}
-           |                                                    ^
-    ```
-
-# metabCombiner
-
-<details>
-
-* Version: 1.16.0
-* GitHub: NA
-* Source code: https://github.com/cran/metabCombiner
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 114
-
-Run `revdepcheck::revdep_details(, "metabCombiner")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) combineData.Rd:22: Lost braces
-        22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
-           |                          ^
-    checkRd: (-1) combineData.Rd:22: Lost braces
-        22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
-           |                                ^
-    checkRd: (-1) combineData.Rd:22: Lost braces
-        22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
-           |                                                          ^
-    checkRd: (-1) combineData.Rd:22: Lost braces
-        22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
-           |                                                                ^
-    ```
-
-# MetabolicSurv
-
-<details>
-
-* Version: 1.1.2
-* GitHub: https://github.com/OlajumokeEvangelina/MetabolicSurv
-* Source code: https://github.com/cran/MetabolicSurv
-* Date/Publication: 2021-06-11 08:30:02 UTC
-* Number of recursive dependencies: 131
-
-Run `revdepcheck::revdep_details(, "MetabolicSurv")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) CVLasoelacox.Rd:68-69: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:70-71: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:72: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:73: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:74-76: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:77-79: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:80-81: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:82-85: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) CVLasoelacox.Rd:86-87: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# metagenomeSeq
-
-<details>
-
-* Version: 1.46.0
-* GitHub: https://github.com/nosson/metagenomeSeq
-* Source code: https://github.com/cran/metagenomeSeq
-* Date/Publication: 2024-04-30
-* Number of recursive dependencies: 144
-
-Run `revdepcheck::revdep_details(, "metagenomeSeq")` for more info
-
-</details>
-
-## In both
-
-*   checking tests ...
-    ```
-      Running ‘testthat.R’
-     ERROR
-    Running the tests in ‘tests/testthat.R’ failed.
-    Last 50 lines of output:
-          duplicated, eval, evalq, get, grep, grepl, intersect, is.unsorted,
-          lapply, mapply, match, mget, order, paste, pmax, pmax.int, pmin,
-          pmin.int, rank, rbind, rownames, sapply, saveRDS, setdiff, table,
-          tapply, union, unique, unsplit, which.max, which.min
-      
-      Welcome to Bioconductor
-    ...
-      Component "eb": Component "s2.post": Mean relative difference: 0.002818974
-      Component "eb": Component "t": Mean relative difference: 0.001476944
-      Component "eb": Component "df.total": Mean relative difference: 0.002226407
-      Component "eb": Component "p.value": Mean relative difference: 0.001045802
-      Component "eb": Component "lods": Mean relative difference: 0.002124969
-      Component "eb": Component "F": Mean relative difference: 0.002818882
-      
-      [ FAIL 2 | WARN 6 | SKIP 0 | PASS 13 ]
-      Error: Test failures
-      Execution halted
-    ```
-
-# metamicrobiomeR
-
-<details>
-
-* Version: 1.2
-* GitHub: https://github.com/nhanhocu/metamicrobiomeR
-* Source code: https://github.com/cran/metamicrobiomeR
-* Date/Publication: 2020-11-09 11:20:05 UTC
-* Number of recursive dependencies: 165
-
-Run `revdepcheck::revdep_details(, "metamicrobiomeR")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘lmerTest’
-      All declared Imports should be used.
-    ```
-
-# MetaNeighbor
-
-<details>
-
-* Version: 1.26.0
-* GitHub: NA
-* Source code: https://github.com/cran/MetaNeighbor
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 104
-
-Run `revdepcheck::revdep_details(, "MetaNeighbor")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) extractMetaClusters.Rd:25: Lost braces; missing escapes or markup?
-        25 | if 1<->2 and 1<->3 are reciprocal top hits, {1, 2, 3} is a meta-cluster,
-           |                                             ^
-    ```
-
-# methrix
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/CompEpigen/methrix
-* Source code: https://github.com/cran/methrix
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 158
-
-Run `revdepcheck::revdep_details(, "methrix")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    extract_CPGs: no visible global function definition for
-      ‘standardChromosomes’
-    get_region_summary: no visible binding for global variable ‘..keep’
-    Undefined global functions or variables:
-      ..keep standardChromosomes
-    ```
-
-# MethylAid
-
-<details>
-
-* Version: 1.40.0
-* GitHub: NA
-* Source code: https://github.com/cran/MethylAid
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 177
-
-Run `revdepcheck::revdep_details(, "MethylAid")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘MethylAid.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'MethylAid.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'MethylAid.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `nowidow.sty' not found.
-    
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘MethylAid.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘MethylAid.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# methylationArrayAnalysis
-
-<details>
-
-* Version: 1.29.0
-* GitHub: NA
-* Source code: https://github.com/cran/methylationArrayAnalysis
-* Date/Publication: 2024-04-30
-* Number of recursive dependencies: 219
-
-Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘methylationArrayAnalysis.Rmd’ using rmarkdown
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure2-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure3-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure4-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure5-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure6-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure7-1.png" but not available.
-    The magick package is required to crop "/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure8-1.png" but not available.
-    ...
-    Quitting from lines 461-465 [figure10] (methylationArrayAnalysis.Rmd)
-    Error: processing vignette 'methylationArrayAnalysis.Rmd' failed with diagnostics:
-    attempt to set an attribute on NULL
-    --- failed re-building ‘methylationArrayAnalysis.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘methylationArrayAnalysis.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking whether package ‘methylationArrayAnalysis’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import 'rmarkdown::pdf_document' by 'BiocStyle::pdf_document' when loading 'methylationArrayAnalysis'
-      Warning: replacing previous import 'rmarkdown::html_document' by 'BiocStyle::html_document' when loading 'methylationArrayAnalysis'
-      Warning: replacing previous import 'rmarkdown::md_document' by 'BiocStyle::md_document' when loading 'methylationArrayAnalysis'
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/00install.out’ for details.
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'knitr', 'rmarkdown', 'BiocStyle', 'limma', 'minfi',
-      'IlluminaHumanMethylation450kanno.ilmn12.hg19',
-      'IlluminaHumanMethylation450kmanifest', 'RColorBrewer', 'missMethyl',
-      'matrixStats', 'minfiData', 'Gviz', 'DMRcate', 'stringr',
-      'FlowSorted.Blood.450k'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 322.9Mb
-      sub-directories of 1Mb or more:
-        doc        2.6Mb
-        extdata  320.2Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Malformed Title field: should not end in a period.
-    ```
-
-# methylumi
-
-<details>
-
-* Version: 2.52.0
-* GitHub: https://github.com/seandavi/methylumi
-* Source code: https://github.com/cran/methylumi
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 174
-
-Run `revdepcheck::revdep_details(, "methylumi")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'Biobase', 'scales', 'reshape2', 'ggplot2', 'matrixStats',
-      'FDb.InfiniumMethylation.hg19', 'minfi'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .travis.yml
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 11.9Mb
-      sub-directories of 1Mb or more:
-        R         1.3Mb
-        data      2.7Mb
-        doc       1.9Mb
-        extdata   5.8Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Packages listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘Biobase’ ‘minfi’ ‘lattice’ ‘matrixStats’
-    A package should be listed in only one of these fields.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    'library' or 'require' calls to packages already attached by Depends:
-      ‘FDb.InfiniumMethylation.hg19’ ‘ggplot2’ ‘matrixStats’ ‘minfi’
-      ‘reshape2’ ‘scales’
-      Please remove these calls from your code.
-    'library' or 'require' calls in package code:
-      ‘Biostrings’ ‘MASS’ ‘lumi’ ‘parallel’ ‘rtracklayer’
-      Please use :: or requireNamespace() instead.
-      See section 'Suggested packages' in the 'Writing R Extensions' manual.
-    Namespace in Imports field not imported from: ‘graphics’
-      All declared Imports should be used.
-    ...
-    Packages in Depends field not imported from:
-      ‘FDb.InfiniumMethylation.hg19’ ‘ggplot2’ ‘matrixStats’ ‘methods’
-      ‘reshape2’ ‘scales’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ':::' call which should be '::': ‘lumi:::produceMethylationGEOSubmissionFile’
-      See the note in ?`:::` about the use of this operator.
-    Unexported objects imported by ':::' calls:
-      ‘Biobase:::unsafeSetSlot’ ‘genefilter:::.findCentralMap’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    getBarcodes: warning in list.files(path = path, patt = "idat"): partial
-      argument match of 'patt' to 'pattern'
-    coerce,RangedSummarizedExperiment-GenomicMethylSet: warning in
-      assays(from, withDim = F): partial argument match of 'withDim' to
-      'withDimnames'
-    .getFinalReportBlock: no visible global function definition for
-      ‘read.table’
-    .mclapply: no visible global function definition for ‘mclapply’
-    .parallel : <anonymous>: no visible global function definition for
-      ‘ecdf’
-    ...
-      subsetCommonProbes text theme_bw title value variable weighted.mean
-    Consider adding
-      importFrom("grDevices", "colorRampPalette")
-      importFrom("graphics", "abline", "axis", "box", "lines", "par",
-                 "points", "rect", "text", "title")
-      importFrom("stats", "as.dist", "dnorm", "ecdf", "hclust", "offset",
-                 "p.adjust", "pnorm", "weighted.mean")
-      importFrom("utils", "capture.output", "data", "packageDescription",
-                 "packageVersion", "read.csv", "read.delim", "read.table")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    prepare_Rd: estimateM.Rd:34-36: Dropping empty section \seealso
-    prepare_Rd: estimateM.Rd:37-39: Dropping empty section \examples
-    checkRd: (-1) extractBarcodeAndPosition.Rd:14: Escaped LaTeX specials: \_ \_
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' call not declared from: ‘TxDb.Hsapiens.UCSC.hg19.knownGene’
-    ```
-
-# migest
-
-<details>
-
-* Version: 2.0.4
-* GitHub: https://github.com/guyabel/migest
-* Source code: https://github.com/cran/migest
-* Date/Publication: 2023-11-18 08:40:02 UTC
-* Number of recursive dependencies: 47
-
-Run `revdepcheck::revdep_details(, "migest")` for more info
-
-</details>
-
-## In both
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 9 marked UTF-8 strings
-    ```
-
-# miloR
-
-<details>
-
-* Version: 2.2.0
-* GitHub: https://github.com/MarioniLab/miloR
-* Source code: https://github.com/cran/miloR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 212
-
-Run `revdepcheck::revdep_details(, "miloR")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 35.0Mb
-      sub-directories of 1Mb or more:
-        data   1.8Mb
-        doc    7.9Mb
-        libs  24.5Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: ‘S4Vectors:::disableValidity’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    plotDAbeeswarm: no visible binding for global variable ‘SpatialFDR’
-    plotDAbeeswarm: no visible binding for global variable ‘logFC’
-    plotDAbeeswarm: no visible binding for global variable ‘is_signif’
-    plotDAbeeswarm: no visible binding for global variable ‘Nhood’
-    plotDAbeeswarm: no visible binding for global variable ‘logFC_color’
-    plotNhoodCounts: no visible binding for global variable ‘cond’
-    plotNhoodCounts: no visible binding for global variable ‘values’
-    plotNhoodCounts: no visible binding for global variable ‘y’
-    plotNhoodExpressionDA: no visible binding for global variable ‘Nhood’
-    plotNhoodExpressionDA: no visible binding for global variable ‘logFC’
-    ...
-    plotNhoodMA: no visible binding for global variable ‘Sig’
-    plotNhoodSizeHist: no visible binding for global variable ‘nh_size’
-    testNhoods: no visible global function definition for ‘type’
-    Undefined global functions or variables:
-      . Nhood NhoodGroup Sig SpatialFDR avg_expr cond feature is_signif
-      label layout logCPM logFC logFC_color logFC_rank nh_size size type
-      values weight y
-    Consider adding
-      importFrom("graphics", "layout")
-    to your NAMESPACE file.
-    ```
-
-# MinimumDistance
-
-<details>
-
-* Version: 1.50.0
-* GitHub: NA
-* Source code: https://github.com/cran/MinimumDistance
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 90
-
-Run `revdepcheck::revdep_details(, "MinimumDistance")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘MinimumDistance’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘ff::pattern’ by ‘grid::pattern’ when loading ‘MinimumDistance’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/MinimumDistance/new/MinimumDistance.Rcheck/00install.out’ for details.
-    ```
-
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Functions or methods with usage in Rd file 'coercion-methods.Rd' but not in code:
-      ‘as’
-    ```
-
-*   checking Rd \usage sections ... WARNING
-    ```
-    Objects in \usage without \alias in Rd file 'coercion-methods.Rd':
-      ‘as’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking contents of ‘data’ directory ... WARNING
-    ```
-    Output for data("trioSetListExample", package = "MinimumDistance"):
-      Warning message:
-      replacing previous import ‘ff::pattern’ by ‘grid::pattern’ when loading ‘MinimumDistance’ 
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘doSNOW’
-    ```
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘MatrixGenerics’
-      All declared Imports should be used.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    callDenovoSegments: no visible global function definition for
-      ‘read.bsfiles’
-    combineRanges: no visible global function definition for ‘RangedData’
-    getRefGene: no visible global function definition for ‘RangedData’
-    overlapsCentromere: no visible global function definition for
-      ‘RangedData’
-    pruneMD: no visible global function definition for ‘RangedDataCBS’
-    pruneTrioSet: no visible global function definition for
-      ‘RangedDataList’
-    read.bsfiles2: no visible binding for global variable ‘read.bsfiles’
-    GenomeAnnotatedDataFrameFrom,character: no visible global function
-      definition for ‘read.bsfiles’
-    calculateMindist,list: no visible binding for global variable ‘elt’
-    Undefined global functions or variables:
-      RangedData RangedDataCBS RangedDataList elt read.bsfiles
-    ```
-
-# miRecSurv
-
-<details>
-
-* Version: 1.0.2
-* GitHub: NA
-* Source code: https://github.com/cran/miRecSurv
-* Date/Publication: 2021-08-17 16:20:05 UTC
-* Number of recursive dependencies: 8
-
-Run `revdepcheck::revdep_details(, "miRecSurv")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) sim.data.Rd:11: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:12: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:13: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:14: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:15: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:16: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:17: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:18: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:19: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:20: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:21: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:22: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:23: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:24: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:25: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:26: Lost braces in \enumerate; meant \describe ?
-    checkRd: (-1) sim.data.Rd:27: Lost braces in \enumerate; meant \describe ?
-    ```
-
-# mixOmics
-
-<details>
-
-* Version: 6.30.0
-* GitHub: https://github.com/mixOmicsTeam/mixOmics
-* Source code: https://github.com/cran/mixOmics
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 100
-
-Run `revdepcheck::revdep_details(, "mixOmics")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 22.7Mb
-      sub-directories of 1Mb or more:
-        R      1.4Mb
-        data   3.3Mb
-        doc   16.5Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘gsignal’
-      All declared Imports should be used.
-    ```
-
-# mnem
-
-<details>
-
-* Version: 1.22.0
-* GitHub: https://github.com/cbg-ethz/mnem
-* Source code: https://github.com/cran/mnem
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 182
-
-Run `revdepcheck::revdep_details(, "mnem")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.5Mb
-      sub-directories of 1Mb or more:
-        data   2.3Mb
-        doc    4.2Mb
-        libs   3.6Mb
-    ```
-
-# moanin
-
-<details>
-
-* Version: 1.14.0
-* GitHub: NA
-* Source code: https://github.com/cran/moanin
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 124
-
-Run `revdepcheck::revdep_details(, "moanin")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘documentation.Rmd’ using knitr
-    
-    Quitting from lines 45-49 [unnamed-chunk-2] (documentation.Rmd)
-    Error: processing vignette 'documentation.Rmd' failed with diagnostics:
-    there is no package called 'codetools'
-    --- failed re-building ‘documentation.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘documentation.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) DE_timepoints.Rd:129-130: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) DE_timepoints.Rd:131-132: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) DE_timepoints.Rd:133-136: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:37-38: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:39-40: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:41: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:42: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:43-44: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:45-46: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) estimate_log_fold_change.Rd:47: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) splines_kmeans.Rd:49-50: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) splines_kmeans.Rd:51-52: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) splines_kmeans.Rd:53: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) splines_kmeans_score_and_label.Rd:69-71: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) splines_kmeans_score_and_label.Rd:72-73: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) splines_kmeans_score_and_label.Rd:74-75: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘edge’
-    Unknown package ‘KEGGprofile’ in Rd xrefs
-    ```
-
-# MOCHA
-
-<details>
-
-* Version: 1.1.0
-* GitHub: NA
-* Source code: https://github.com/cran/MOCHA
-* Date/Publication: 2024-01-25 12:20:12 UTC
-* Number of recursive dependencies: 246
-
-Run `revdepcheck::revdep_details(, "MOCHA")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘ArchR’
-    ```
-
-# monocle
-
-<details>
-
-* Version: 2.34.0
-* GitHub: NA
-* Source code: https://github.com/cran/monocle
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 258
-
-Run `revdepcheck::revdep_details(, "monocle")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘monocle-vignette.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'monocle-vignette.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'monocle-vignette.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `sectsty.sty' not found.
-    
-    ...
-    l.37 \sectionfont
-                     {\sffamily\bfseries\color{RoyalBlue}\sectionrule{0pt}{0pt}{...
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘monocle-vignette.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘monocle-vignette.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘Rcpp’ ‘biocViews’
-      All declared Imports should be used.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    assign_cell_lineage: no visible global function definition for ‘nei’
-    buildBranchCellDataSet: no visible global function definition for ‘nei’
-    count_leaf_descendents: no visible global function definition for ‘nei’
-    cth_classifier_cds: no visible global function definition for ‘nei’
-    cth_classifier_cell: no visible global function definition for ‘nei’
-    diff_test_helper: no visible binding for global variable ‘Size_Factor’
-    exportCDS: no visible binding for global variable ‘use_for_ordering’
-    extract_good_ordering: no visible global function definition for ‘nei’
-    fit_model_helper: no visible binding for global variable ‘Size_Factor’
-    get_next_node_id: no visible binding for '<<-' assignment to
-    ...
-      variable ‘Branch’
-    project2MST: no visible global function definition for ‘nei’
-    reverseEmbeddingCDS : <anonymous>: no visible global function
-      definition for ‘quantile’
-    Undefined global functions or variables:
-      Branch Size_Factor nei next_node pseudocount quantile
-      use_for_ordering
-    Consider adding
-      importFrom("stats", "quantile")
-    to your NAMESPACE file.
-    ```
-
-# moocore
-
-<details>
-
-* Version: 0.1.2
-* GitHub: https://github.com/multi-objective/moocore
-* Source code: https://github.com/cran/moocore
-* Date/Publication: 2024-09-18 04:50:02 UTC
-* Number of recursive dependencies: 44
-
-Run `revdepcheck::revdep_details(, "moocore")` for more info
-
-</details>
-
-## In both
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# MOSim
-
-<details>
-
-* Version: 2.2.0
-* GitHub: https://github.com/ConesaLab/MOSim
-* Source code: https://github.com/cran/MOSim
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 217
-
-Run `revdepcheck::revdep_details(, "MOSim")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘MOSim’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘dplyr::count’ by ‘matrixStats::count’ when loading ‘MOSim’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/MOSim/new/MOSim.Rcheck/00install.out’ for details.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.5Mb
-      sub-directories of 1Mb or more:
-        data   5.8Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    make_association_dataframe : keep_remaining: no visible binding for
-      global variable ‘Freq.a’
-    make_association_dataframe : keep_remaining: no visible binding for
-      global variable ‘Freq.ao’
-    make_association_dataframe : keep_remaining: no visible binding for
-      global variable ‘cluster’
-    make_association_dataframe : keep_remaining: no visible binding for
-      global variable ‘Freq’
-    make_association_dataframe : keep_remaining2: no visible binding for
-      global variable ‘Freq.a’
-    ...
-    make_association_dataframe : keep_remaining2: no visible binding for
-      global variable ‘cluster’
-    make_association_dataframe : keep_remaining2: no visible binding for
-      global variable ‘Freq’
-    make_association_dataframe: no visible binding for global variable
-      ‘Peak_ID’
-    make_association_dataframe: no visible binding for global variable
-      ‘Gene_ID’
-    Undefined global functions or variables:
-      Freq Freq.a Freq.ao Gene_ID Peak_ID cluster
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) TF_human.Rd:12: Lost braces; missing escapes or markup?
-        12 |  @source {https://tflink.net/}
-           |          ^
-    checkRd: (-1) associationList.Rd:14: Lost braces; missing escapes or markup?
-        14 |  @source {Created in-house to serve as an example}
-           |          ^
-    checkRd: (-1) sc_mosim.Rd:94: Lost braces; missing escapes or markup?
-        94 | {https://tflink.net/}}
-           | ^
-    checkRd: (-1) scatac.Rd:14-15: Lost braces
-        14 |  @source {https://github.com/satijalab/seurat-data, we took 11 cells 
-           |          ^
-    checkRd: (-1) scrna.Rd:14-15: Lost braces
-        14 |  @source {https://github.com/satijalab/seurat-data, we took 11 cells 
-           |          ^
-    checkRd: (-1) scrna.Rd:23-28: Lost braces
-        23 |  for (cell_type in unique_cell_types) {
-           |                                       ^
-    ```
-
-# motifbreakR
-
-<details>
-
-* Version: 2.20.0
-* GitHub: https://github.com/Simon-Coetzee/motifbreakR
-* Source code: https://github.com/cran/motifbreakR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 196
-
-Run `revdepcheck::revdep_details(, "motifbreakR")` for more info
-
-</details>
-
-## In both
-
-*   checking examples ... ERROR
-    ```
-    Running examples in ‘motifbreakR-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: snps.from.rsid
-    > ### Title: Import SNPs from rsid for use in motifbreakR
-    > ### Aliases: snps.from.rsid
-    > 
-    > ### ** Examples
-    > 
-    >  library(BSgenome.Hsapiens.UCSC.hg19)
-    ...
-    >  snps <- as.character(read.table(snps.file)[,1])
-    >  snps.mb <- snps.from.rsid(snps[1],
-    +                            dbSNP = SNPlocs.Hsapiens.dbSNP155.GRCh37,
-    +                            search.genome = BSgenome.Hsapiens.UCSC.hg19)
-    Warning in download.file(url, destfile, method, quiet = TRUE) :
-      cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/': FTP status was '400 Unknown Error'
-    Error in download.file(url, destfile, method, quiet = TRUE) : 
-      cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/'
-    Calls: snps.from.rsid ... .form_assembly_report_url -> find_NCBI_assembly_ftp_dir
-    Execution halted
-    ```
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘motifbreakR-vignette.Rmd’ using rmarkdown
-    
-    Quitting from lines 105-112 [fromrsid] (motifbreakR-vignette.Rmd)
-    Error: processing vignette 'motifbreakR-vignette.Rmd' failed with diagnostics:
-    cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/'
-    --- failed re-building ‘motifbreakR-vignette.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘motifbreakR-vignette.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented data sets:
-      'example.pvalue'
-    All user-level objects in a package should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: 'MotifDb'
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    biomartToGranges: no visible binding for global variable 'chr_name'
-    biomartToGranges: no visible binding for global variable 'chrom_start'
-    biomartToGranges: no visible binding for global variable 'chrom_end'
-    biomartToGranges: no visible binding for global variable 'SNP_id'
-    biomartToGranges: no visible binding for global variable 'REF'
-    biomartToGranges: no visible binding for global variable 'ALT'
-    calculatePvalue: no visible binding for global variable 'Refpvalue'
-    calculatePvalue: no visible binding for global variable 'Altpvalue'
-    convertPeakFile: no visible binding for global variable 'chr'
-    convertPeakFile: no visible binding for global variable 'name'
-    Undefined global functions or variables:
-      ALT Altpvalue REF Refpvalue SNP_id chr chr_name chrom_end chrom_start
-      name
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) calculatePvalue.Rd:7: Lost braces
-         7 | H{\'e}l{\`e}ne Touzet and Jean-St{\'e}phane Varr{\'e} (2007) Efficient and accurate P-value computation for Position Weight Matrices.
-           |  ^
-    checkRd: (-1) calculatePvalue.Rd:7: Lost braces
-         7 | H{\'e}l{\`e}ne Touzet and Jean-St{\'e}phane Varr{\'e} (2007) Efficient and accurate P-value computation for Position Weight Matrices.
-           |        ^
-    checkRd: (-1) calculatePvalue.Rd:7: Lost braces
-         7 | H{\'e}l{\`e}ne Touzet and Jean-St{\'e}phane Varr{\'e} (2007) Efficient and accurate P-value computation for Position Weight Matrices.
-           |                                  ^
-    checkRd: (-1) calculatePvalue.Rd:7: Lost braces
-         7 | H{\'e}l{\`e}ne Touzet and Jean-St{\'e}phane Varr{\'e} (2007) Efficient and accurate P-value computation for Position Weight Matrices.
-           |                                                 ^
-    ```
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 12 marked UTF-8 strings
-    ```
-
-# mrfDepth
-
-<details>
-
-* Version: 1.0.17
-* GitHub: NA
-* Source code: https://github.com/cran/mrfDepth
-* Date/Publication: 2024-05-24 21:20:02 UTC
-* Number of recursive dependencies: 44
-
-Run `revdepcheck::revdep_details(, "mrfDepth")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 21.6Mb
-      sub-directories of 1Mb or more:
-        data   1.6Mb
-        libs  19.6Mb
-    ```
-
-# msqrob2
-
-<details>
-
-* Version: 1.14.1
-* GitHub: https://github.com/statOmics/msqrob2
-* Source code: https://github.com/cran/msqrob2
-* Date/Publication: 2024-12-23
-* Number of recursive dependencies: 198
-
-Run `revdepcheck::revdep_details(, "msqrob2")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      ‘.vcovUnscaled’
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .noridge_msqrobLmer: no visible binding for global variable ‘w’
-    .ridge_msqrobLmer: no visible binding for global variable ‘w’
-    Undefined global functions or variables:
-      w
-    ```
-
-# mult.latent.reg
-
-<details>
-
-* Version: 0.2.1
-* GitHub: NA
-* Source code: https://github.com/cran/mult.latent.reg
-* Date/Publication: 2024-11-15 15:50:02 UTC
-* Number of recursive dependencies: 12
-
-Run `revdepcheck::revdep_details(, "mult.latent.reg")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘npmlreg’
-    ```
-
-# MultiBD
-
-<details>
-
-* Version: 0.2.0
-* GitHub: NA
-* Source code: https://github.com/cran/MultiBD
-* Date/Publication: 2016-12-05 18:28:46
-* Number of recursive dependencies: 74
-
-Run `revdepcheck::revdep_details(, "MultiBD")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘SIR-MCMC.Rmd’ using rmarkdown
-    --- finished re-building ‘SIR-MCMC.Rmd’
-    
-    --- re-building ‘SIRtrans.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'SIRtrans.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'SIRtrans.tex'
-    LaTeX errors:
-    ...
-    l.75 \usepackage
-                    {amsmath}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘SIRtrans.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘SIRtrans.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.4Mb
-      sub-directories of 1Mb or more:
-        libs   8.8Mb
-    ```
-
-# multistateQTL
-
-<details>
-
-* Version: 1.2.0
-* GitHub: https://github.com/dunstone-a/multistateQTL
-* Source code: https://github.com/cran/multistateQTL
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 143
-
-Run `revdepcheck::revdep_details(, "multistateQTL")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘Rtsne’
-    ```
-
-# muscat
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/HelenaLC/muscat
-* Source code: https://github.com/cran/muscat
-* Date/Publication: 2024-11-06
-* Number of recursive dependencies: 242
-
-Run `revdepcheck::revdep_details(, "muscat")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.2Mb
-      sub-directories of 1Mb or more:
-        doc   7.4Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    pbHeatmap: no visible binding for global variable ‘gene’
-    pbHeatmap: no visible binding for global variable ‘p_adj.loc’
-    pbHeatmap: no visible binding for global variable ‘logFC’
-    Undefined global functions or variables:
-      gene logFC p_adj.loc
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' calls not declared from:
-      ‘cowplot’ ‘tidyr’
-    ```
-
-# muscData
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/HelenaLC/muscData
-* Source code: https://github.com/cran/muscData
-* Date/Publication: 2024-11-05
-* Number of recursive dependencies: 279
-
-Run `revdepcheck::revdep_details(, "muscData")` for more info
-
-</details>
-
-## In both
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘Crowell19_4vs4’
-    All user-level objects in a package should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: ‘SingleCellExperiment’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-# mvgam
-
-<details>
-
-* Version: 1.1.3
-* GitHub: https://github.com/nicholasjclark/mvgam
-* Source code: https://github.com/cran/mvgam
-* Date/Publication: 2024-09-04 03:40:02 UTC
-* Number of recursive dependencies: 147
-
-Run `revdepcheck::revdep_details(, "mvgam")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘cmdstanr’
-    
-    Packages which this enhances but not available for checking:
-      'gratia', 'tidyr'
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.4Mb
-      sub-directories of 1Mb or more:
-        R      1.9Mb
-        doc    2.0Mb
-        libs   2.6Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Packages unavailable to check Rd xrefs: ‘cmdstanr’, ‘patchwork’
-    ```
-
-# mvpd
-
-<details>
-
-* Version: 0.0.4
-* GitHub: https://github.com/swihart/mvpd
-* Source code: https://github.com/cran/mvpd
-* Date/Publication: 2023-09-03 14:20:02 UTC
-* Number of recursive dependencies: 50
-
-Run `revdepcheck::revdep_details(, "mvpd")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) dmvss.Rd:92: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dmvss.Rd:93: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dmvss.Rd:94: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dmvss.Rd:95: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dmvss.Rd:96: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) pmvss.Rd:97: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) pmvss.Rd:98: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) pmvss.Rd:99: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) pmvss.Rd:100: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) pmvss.Rd:101: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# mzipmed
-
-<details>
-
-* Version: 1.4.0
-* GitHub: NA
-* Source code: https://github.com/cran/mzipmed
-* Date/Publication: 2023-07-07 16:30:02 UTC
-* Number of recursive dependencies: 31
-
-Run `revdepcheck::revdep_details(, "mzipmed")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) mzipmed_data.Rd:22: Lost braces; missing escapes or markup?
-        22 | @source {Simulated to serve as an example}
-           |         ^
-    ```
-
-# NanoStringDiff
-
-<details>
-
-* Version: 1.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/NanoStringDiff
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 48
-
-Run `revdepcheck::revdep_details(, "NanoStringDiff")` for more info
-
-</details>
-
-## In both
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented code objects:
-      ‘compute.baseSigma’ ‘est.dispersion’ ‘fun5’ ‘glmfit.OneGroup’
-      ‘glmfit.full’ ‘glmfit.reduce’ ‘rnegbinom’
-    All user-level objects in a package should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘NanoStringDiff.Rnw’ using Sweave
-    Loading required package: Biobase
-    Loading required package: BiocGenerics
-    
-    Attaching package: ‘BiocGenerics’
-    
-    The following objects are masked from ‘package:stats’:
-    
-        IQR, mad, sd, var, xtabs
-    ...
-    l.37 \sectionfont
-                     {\sffamily\bfseries\color{BiocBlue}\sectionrule{0pt}{0pt}{-...
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘NanoStringDiff.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘NanoStringDiff.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking Rd contents ... NOTE
-    ```
-    Auto-generated content requiring editing in Rd file 'NanoStringDiff-package.Rd':
-      \references: ‘This optional section can contain literature or other refere...’
-      \seealso: ‘Optional links to other man pages’
-      \examples: ‘\dontrun{      ## Optional simple examples of the most impor...’
-    ```
-
-*   checking installed files from ‘inst/doc’ ... NOTE
-    ```
-    The following files look like leftovers/mistakes:
-      ‘NanoStringDiff.log’
-    Please remove them from your package.
-    ```
-
-# nearBynding
-
-<details>
-
-* Version: 1.16.0
-* GitHub: NA
-* Source code: https://github.com/cran/nearBynding
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 119
-
-Run `revdepcheck::revdep_details(, "nearBynding")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.8Mb
-      sub-directories of 1Mb or more:
-        extdata   6.9Mb
-    ```
-
-# netZooR
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/netZoo/netZooR
-* Source code: https://github.com/cran/netZooR
-* Date/Publication: 2024-10-30
-* Number of recursive dependencies: 231
-
-Run `revdepcheck::revdep_details(, "netZooR")` for more info
-
-</details>
-
-## In both
-
-*   checking tests ...
-    ```
-      Running ‘testthat.R’
-     ERROR
-    Running the tests in ‘tests/testthat.R’ failed.
-    Last 50 lines of output:
-      [1] 187
-      [1] 188
-      [1] 189
-      [1] 190
-      [1] 191
-      [1] 192
-    ...
-      Backtrace:
-          ▆
-       1. └─netZooR::pandaPy(...) at test-panda.R:29:4
-       2.   └─reticulate::source_python(pandapath, convert = TRUE)
-       3.     └─reticulate::py_run_file(file, local = FALSE, convert = convert)
-       4.       └─reticulate:::py_run_file_impl(file, local, convert)
-      
-      [ FAIL 1 | WARN 9 | SKIP 1 | PASS 48 ]
-      Error: Test failures
-      Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data      1.5Mb
-        extdata   2.9Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: ‘matrixcalc’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    estimatePenaltyParameters: no visible global function definition for
-      ‘matrix.trace’
-    runEgret: no visible binding for global variable ‘NA12878’
-    show,panda: no visible global function definition for ‘print.panda’
-    Undefined global functions or variables:
-      NA12878 matrix.trace print.panda
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) condorCluster.Rd:39: Lost braces; missing escapes or markup?
-        39 | in the modularity for each iteration. Default is min(10^{-4},1/(number of edges)),
-           |                                                         ^
-    checkRd: (-1) dragon.Rd:29: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dragon.Rd:30: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dragon.Rd:31: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dragon.Rd:32: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dragon.Rd:33: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) dragon.Rd:34: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# nn2poly
-
-<details>
-
-* Version: 0.1.2
-* GitHub: NA
-* Source code: https://github.com/cran/nn2poly
-* Date/Publication: 2024-11-11 15:20:02 UTC
-* Number of recursive dependencies: 97
-
-Run `revdepcheck::revdep_details(, "nn2poly")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++14: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 12.6Mb
-      sub-directories of 1Mb or more:
-        libs  12.0Mb
-    ```
-
-# nnSVG
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/lmweber/nnSVG
-* Source code: https://github.com/cran/nnSVG
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 150
-
-Run `revdepcheck::revdep_details(, "nnSVG")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# NormalyzerDE
-
-<details>
-
-* Version: 1.24.0
-* GitHub: https://github.com/ComputationalProteomics/NormalyzerDE
-* Source code: https://github.com/cran/NormalyzerDE
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 134
-
-Run `revdepcheck::revdep_details(, "NormalyzerDE")` for more info
-
-</details>
-
-## In both
-
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'NormalyzerEvaluationResults.Rd':
-    NormalyzerEvaluationResults
-      Code: function(nr, categoricalAnova = TRUE)
-      Docs: function(nr)
-      Argument names in code not in docs:
-        categoricalAnova
-    NormalyzerEvaluationResults
-      Code: function(nr, categoricalAnova = TRUE)
-      Docs: function(nr)
-      Argument names in code not in docs:
-        categoricalAnova
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .travis.yml
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'calculateFeatureCV.Rd':
-      ‘sampleReplicateGroups’
-    
-    Documented arguments not in \usage in Rd file 'verifySummarizedExperiment.Rd':
-      ‘fullMatrix’ ‘designMatrix’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# numbat
-
-<details>
-
-* Version: 1.4.2
-* GitHub: https://github.com/kharchenkolab/numbat
-* Source code: https://github.com/cran/numbat
-* Date/Publication: 2024-09-20 12:20:07 UTC
-* Number of recursive dependencies: 141
-
-Run `revdepcheck::revdep_details(, "numbat")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.9Mb
-      sub-directories of 1Mb or more:
-        data   4.2Mb
-        libs   1.2Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘R.utils’ ‘optparse’ ‘vcfR’
-      All declared Imports should be used.
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# omicplotR
-
-<details>
-
-* Version: 1.26.0
-* GitHub: NA
-* Source code: https://github.com/cran/omicplotR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 105
-
-Run `revdepcheck::revdep_details(, "omicplotR")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: ‘ALDEx2’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-# omicsPrint
-
-<details>
-
-* Version: 1.26.0
-* GitHub: NA
-* Source code: https://github.com/cran/omicsPrint
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 141
-
-Run `revdepcheck::revdep_details(, "omicsPrint")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘omicsPrint.Rmd’ using rmarkdown
-    trying URL 'ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE100nnn/GSE100940/matrix/GSE100940_series_matrix.txt.gz'
-    
-    Quitting from lines 251-261 [downloadretry] (omicsPrint.Rmd)
-    Error: processing vignette 'omicsPrint.Rmd' failed with diagnostics:
-    cannot open URL 'ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE100nnn/GSE100940/matrix/GSE100940_series_matrix.txt.gz'
-    --- failed re-building ‘omicsPrint.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘omicsPrint.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking LazyData ... WARNING
-    ```
-      LazyData DB of 7.3 MB without LazyDataCompression set
-      See §1.1.6 of 'Writing R Extensions'
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.8Mb
-      sub-directories of 1Mb or more:
-        data   7.4Mb
-        doc    1.3Mb
-    ```
-
-# omicsViewer
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/mengchen18/omicsViewer
-* Source code: https://github.com/cran/omicsViewer
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 187
-
-Run `revdepcheck::revdep_details(, "omicsViewer")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.4Mb
-      sub-directories of 1Mb or more:
-        extdata   4.8Mb
-    ```
-
-# OncoBayes2
-
-<details>
-
-* Version: 0.8-9
-* GitHub: NA
-* Source code: https://github.com/cran/OncoBayes2
-* Date/Publication: 2023-07-20 18:40:05 UTC
-* Number of recursive dependencies: 99
-
-Run `revdepcheck::revdep_details(, "OncoBayes2")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘cmdstanr’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 82.5Mb
-      sub-directories of 1Mb or more:
-        libs  80.6Mb
-    ```
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) summary.blrm_trial.Rd:20: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:21: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:22: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:23: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:24: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:25: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:26: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:27: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:28-29: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:30: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:31-33: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) summary.blrm_trial.Rd:34: Lost braces in \itemize; meant \describe ?
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# OptHoldoutSize
-
-<details>
-
-* Version: 0.1.0.0
-* GitHub: NA
-* Source code: https://github.com/cran/OptHoldoutSize
-* Date/Publication: 2022-02-18 12:20:02 UTC
-* Number of recursive dependencies: 35
-
-Run `revdepcheck::revdep_details(, "OptHoldoutSize")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) optimal_holdout_size.Rd:30: Lost braces; missing escapes or markup?
-        30 | List/data frame of dimension (number of evaluations) x (4 + n_par) containing input data and results. Columns \code{size} and \code{cost} are optimal holdout size and cost at this size respectively. Parameters N, k1, theta.1, theta.2,...,theta.{n_par} are input data.
-           |                                                                                                                                                                                                                                                     ^
-    ```
-
-# OptimalDesign
-
-<details>
-
-* Version: 1.0.1
-* GitHub: NA
-* Source code: https://github.com/cran/OptimalDesign
-* Date/Publication: 2019-12-02 08:50:07 UTC
-* Number of recursive dependencies: 37
-
-Run `revdepcheck::revdep_details(, "OptimalDesign")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages which this enhances but not available for checking:
-      'gurobi', 'slam'
-    ```
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# OUTRIDER
-
-<details>
-
-* Version: 1.24.0
-* GitHub: https://github.com/gagneurlab/OUTRIDER
-* Source code: https://github.com/cran/OUTRIDER
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 202
-
-Run `revdepcheck::revdep_details(, "OUTRIDER")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘OUTRIDER.Rnw’ using knitr
-    The magick package is required to crop "figure/deVsOutlier-1.png" but not available.
-    The magick package is required to crop "figure/quick_guide-1.png" but not available.
-    The magick package is required to crop "figure/filtering-1.png" but not available.
-    The magick package is required to crop "figure/filtering-2.png" but not available.
-    The magick package is required to crop "figure/plotting_between_sample_correlations-1.png" but not available.
-    The magick package is required to crop "figure/plotting_between_sample_correlations-2.png" but not available.
-    The magick package is required to crop "figure/controlling_for_confounders-1.png" but not available.
-    The magick package is required to crop "figure/aberrantperSample-1.png" but not available.
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘OUTRIDER.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘OUTRIDER.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.7Mb
-      sub-directories of 1Mb or more:
-        doc    2.4Mb
-        libs   3.1Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: 'ggbio:::.buildFacetsFromArgs'
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) results.Rd:48-50: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:51-52: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:53-54: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:55: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:56-57: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:58-60: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:61-62: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:63-64: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:65-66: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:67: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) results.Rd:68-71: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# pandaR
-
-<details>
-
-* Version: 1.38.0
-* GitHub: NA
-* Source code: https://github.com/cran/pandaR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 59
-
-Run `revdepcheck::revdep_details(, "pandaR")` for more info
-
-</details>
-
-## In both
-
-*   checking package subdirectories ... WARNING
-    ```
-    Invalid citation information in ‘inst/CITATION’:
-      Error in tools:::.parse_CITATION_file(file, meta$Encoding): non-ASCII input in a CITATION file without a declared encoding
-    ```
-
-*   checking LazyData ... WARNING
-    ```
-      LazyData DB of 9.0 MB without LazyDataCompression set
-      See §1.1.6 of 'Writing R Extensions'
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.5Mb
-      sub-directories of 1Mb or more:
-        data   9.0Mb
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    S3 methods shown with full name in Rd file 'summary.panda.Rd':
-      ‘summary.panda’
-    
-    The \usage entries for S3 methods should use the \method markup and not
-    their full name.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# pARI
-
-<details>
-
-* Version: 1.1.2
-* GitHub: https://github.com/angeella/pARI
-* Source code: https://github.com/cran/pARI
-* Date/Publication: 2024-09-06 18:50:06 UTC
-* Number of recursive dependencies: 33
-
-Run `revdepcheck::revdep_details(, "pARI")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.2Mb
-      sub-directories of 1Mb or more:
-        libs  13.0Mb
-    ```
-
-# PathoStat
-
-<details>
-
-* Version: 1.32.0
-* GitHub: https://github.com/mani2012/PathoStat
-* Source code: https://github.com/cran/PathoStat
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 197
-
-Run `revdepcheck::revdep_details(, "PathoStat")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘ComplexHeatmap’ ‘RColorBrewer’
-      All declared Imports should be used.
-    ```
-
-# pcaMethods
-
-<details>
-
-* Version: 1.98.0
-* GitHub: https://github.com/hredestig/pcamethods
-* Source code: https://github.com/cran/pcaMethods
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 32
-
-Run `revdepcheck::revdep_details(, "pcaMethods")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘ade4’
-    ```
-
-# penppml
-
-<details>
-
-* Version: 0.2.3
-* GitHub: https://github.com/tomzylkin/penppml
-* Source code: https://github.com/cran/penppml
-* Date/Publication: 2023-09-08 14:10:02 UTC
-* Number of recursive dependencies: 130
-
-Run `revdepcheck::revdep_details(, "penppml")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.3Mb
-      sub-directories of 1Mb or more:
-        data   1.8Mb
-        libs  11.1Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘fixest’
-      All declared Imports should be used.
-    ```
-
-# PepsNMR
-
-<details>
-
-* Version: 1.24.0
-* GitHub: https://github.com/ManonMartin/PepsNMR
-* Source code: https://github.com/cran/PepsNMR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 65
-
-Run `revdepcheck::revdep_details(, "PepsNMR")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) Normalization.Rd:47: Escaped LaTeX specials: \&
-    ```
-
-# phosphonormalizer
-
-<details>
-
-* Version: 1.30.0
-* GitHub: NA
-* Source code: https://github.com/cran/phosphonormalizer
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 44
-
-Run `revdepcheck::revdep_details(, "phosphonormalizer")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘MSnbase’
-    ```
-
-# Pigengene
-
-<details>
-
-* Version: 1.32.0
-* GitHub: NA
-* Source code: https://github.com/cran/Pigengene
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 189
-
-Run `revdepcheck::revdep_details(, "Pigengene")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘Pigengene_inference.Rnw’ using knitr
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'Pigengene_inference.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'Pigengene_inference.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `nowidow.sty' not found.
-    
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘Pigengene_inference.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘Pigengene_inference.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    'library' or 'require' calls in package code:
-      ‘AnnotationDbi’ ‘biomaRt’ ‘energy’ ‘org.Hs.eg.db’ ‘org.Mm.eg.db’
-      Please use :: or requireNamespace() instead.
-      See section 'Suggested packages' in the 'Writing R Extensions' manual.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    Found the following possibly unsafe calls:
-    File ‘Pigengene/R/bn.calculation.R’:
-      assignInNamespace("supported.clusters", fixArgs, "bnlearn")
-    
-    one.step.pigengene: no visible binding for global variable
-      ‘org.Hs.eg.db’
-    Undefined global functions or variables:
-      org.Hs.eg.db
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) draw.bn.Rd:47: Lost braces
-        47 |      rename the nodes name.  See code{rename.node}.}
-           |                                      ^
-    checkRd: (-1) eigengenes33.Rd:21-22: Lost braces
-        21 |  {A 202 by 34 matrix. 
-           |  ^
-    checkRd: (-1) eigengenes33.Rd:25: Lost braces; missing escapes or markup?
-        25 |  {A 164 by 34 matrix for MDS cases with columns similar to aml.}
-           |  ^
-    checkRd: (-1) eigengenes33.Rd:28: Lost braces; missing escapes or markup?
-    ...
-    checkRd: (-1) pigengene-class.Rd:45-47: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:48-49: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:50-52: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:53-55: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:56-57: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:58-59: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:60-63: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:64-68: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:73-76: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) pigengene-class.Rd:77-79: Lost braces in \itemize; meant \describe ?
-    ```
-
-# pipeComp
-
-<details>
-
-* Version: 1.16.0
-* GitHub: https://github.com/plger/pipeComp
-* Source code: https://github.com/cran/pipeComp
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 212
-
-Run `revdepcheck::revdep_details(, "pipeComp")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.8Mb
-      sub-directories of 1Mb or more:
-        doc   5.0Mb
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      ‘.compileExcludedCells’ ‘.getMM’ ‘.homogenizeDEA’ ‘.runf’
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    scrna_describeDatasets: no visible binding for global variable
-      ‘cluster’
-    scrna_describeDatasets: no visible binding for global variable ‘nb’
-    scrna_describeDatasets : pf: no visible binding for global variable
-      ‘.x’
-    scrna_describeDatasets : rd: no visible binding for global variable ‘y’
-    scrna_describeDatasets : rd: no visible binding for global variable
-      ‘cluster’
-    scrna_evalPlot_filtering: no visible binding for global variable
-      ‘max.lost’
-    ...
-    scrna_evalPlot_filtering: no visible binding for global variable
-      ‘doubletmethod’
-    scrna_evalPlot_filtering: no visible binding for global variable
-      ‘method’
-    scrna_evalPlot_overall: no visible binding for global variable
-      ‘true.nbClusts’
-    scrna_evalPlot_overall: no visible binding for global variable ‘n_clus’
-    Undefined global functions or variables:
-      .x cluster doubletmethod filt max.lost mean_F1 method n_clus nb
-      true.nbClusts y
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' calls not declared from:
-      ‘edgeR’ ‘sva’
-    ```
-
-# PlackettLuce
-
-<details>
-
-* Version: 0.4.3
-* GitHub: https://github.com/hturner/PlackettLuce
-* Source code: https://github.com/cran/PlackettLuce
-* Date/Publication: 2023-06-16 14:30:02 UTC
-* Number of recursive dependencies: 181
-
-Run `revdepcheck::revdep_details(, "PlackettLuce")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) adjacency.Rd:27: Lost braces; missing escapes or markup?
-        27 | item j. For example, in the ranking \\{1\\} > \\{3, 4\\} > \\{2\\},
-           |                                       ^
-    checkRd: (-1) adjacency.Rd:27: Lost braces; missing escapes or markup?
-        27 | item j. For example, in the ranking \\{1\\} > \\{3, 4\\} > \\{2\\},
-           |                                                 ^
-    checkRd: (-1) adjacency.Rd:27: Lost braces; missing escapes or markup?
-        27 | item j. For example, in the ranking \\{1\\} > \\{3, 4\\} > \\{2\\},
-           |                                                              ^
-    checkRd: (-1) rankings.Rd:127: Lost braces; missing escapes or markup?
-       127 | rank skipped. For example {1, 0, 2, 1}, ranks the first and fourth items in
-           |                           ^
-    ```
-
-# pmp
-
-<details>
-
-* Version: 1.18.0
-* GitHub: NA
-* Source code: https://github.com/cran/pmp
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 107
-
-Run `revdepcheck::revdep_details(, "pmp")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.0Mb
-      sub-directories of 1Mb or more:
-        data   1.8Mb
-        doc    6.0Mb
-    ```
-
-# PolySTest
-
-<details>
-
-* Version: 1.0.2
-* GitHub: https://github.com/computproteomics/PolySTest
-* Source code: https://github.com/cran/PolySTest
-* Date/Publication: 2024-11-28
-* Number of recursive dependencies: 142
-
-Run `revdepcheck::revdep_details(, "PolySTest")` for more info
-
-</details>
-
-## In both
-
-*   checking package subdirectories ... WARNING
-    ```
-    Invalid citation information in ‘inst/CITATION’:
-      Error in parse(con): 11:41: unexpected ','
-      10:          year="2020",
-      11:          doi="10.1074/mcp.RA119.001777"),
-                                                  ^
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.3Mb
-      sub-directories of 1Mb or more:
-        doc     4.3Mb
-        shiny   1.4Mb
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    perm_unpaired: no visible binding for global variable ‘NumTests’
-    permtest_paired: no visible binding for global variable ‘NumTests’
-    Undefined global functions or variables:
-      NumTests
-    ```
-
-# priorsense
-
-<details>
-
-* Version: 1.0.4
-* GitHub: NA
-* Source code: https://github.com/cran/priorsense
-* Date/Publication: 2024-11-01 12:30:02 UTC
-* Number of recursive dependencies: 112
-
-Run `revdepcheck::revdep_details(, "priorsense")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages suggested but not available for checking: 'cmdstanr', 'iwmm'
-    ```
-
-# PRONE
-
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/lisiarend/PRONE
-* Source code: https://github.com/cran/PRONE
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 285
-
-Run `revdepcheck::revdep_details(, "PRONE")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.5Mb
-      sub-directories of 1Mb or more:
-        doc   10.4Mb
-        help   1.1Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘NormalyzerDE:::calculateAvgMadMem’
-      ‘NormalyzerDE:::calculateAvgReplicateVariation’
-      ‘NormalyzerDE:::calculatePercentageAvgDiffInMat’
-      ‘NormalyzerDE:::calculateReplicateCV’
-      ‘NormalyzerDE:::calculateSummarizedCorrelationVector’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-# ProteoDisco
-
-<details>
-
-* Version: 1.12.0
-* GitHub: https://github.com/ErasmusMC-CCBC/ProteoDisco
-* Source code: https://github.com/cran/ProteoDisco
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 186
-
-Run `revdepcheck::revdep_details(, "ProteoDisco")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘ProteoDisco’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: replacing previous import ‘dplyr::rename’ by ‘plyr::rename’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::count’ by ‘plyr::count’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::failwith’ by ‘plyr::failwith’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::id’ by ‘plyr::id’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::summarize’ by ‘plyr::summarize’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::summarise’ by ‘plyr::summarise’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::mutate’ by ‘plyr::mutate’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::desc’ by ‘plyr::desc’ when loading ‘ProteoDisco’
-      Warning: replacing previous import ‘dplyr::arrange’ by ‘plyr::arrange’ when loading ‘ProteoDisco’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/ProteoDisco/new/ProteoDisco.Rcheck/00install.out’ for details.
-    ```
-
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented S4 methods:
-      generic 'show' and siglist 'ProteoDiscography'
-    All user-level objects in a package (including S4 classes and methods)
-    should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking whether the namespace can be loaded with stated dependencies ... NOTE
-    ```
-    Warning: no function found corresponding to methods exports from ‘ProteoDisco’ for: ‘show’
-    
-    A namespace must be able to be loaded with just the base namespace
-    loaded: otherwise if the namespace gets loaded by a saved object, the
-    session will be unable to start.
-    
-    Probably some imports need to be declared in the NAMESPACE file.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) checkProteotypicFragments.Rd:25: Lost braces; missing escapes or markup?
-        25 | \item{x}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
-           |           ^
-    checkRd: (-1) checkProteotypicFragments.Rd:39: Lost braces; missing escapes or markup?
-        39 | {ProteoDiscography} with an additional column specifying the number of proteotypic fragments per record.
-           | ^
-    checkRd: (-1) generateJunctionModels.Rd:36: Lost braces; missing escapes or markup?
-        36 | of the given {ProteoDiscography}; strand-information is taken into account. If no strand-information is given, the nearest (or overlapping) known
-           |              ^
-    checkRd: (-1) importGenomicVariants.MAF.Rd:17: Lost braces; missing escapes or markup?
-    ...
-           |                           ^
-    checkRd: (-1) importTranscriptSequences.Rd:15: Lost braces; missing escapes or markup?
-        15 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
-           |                           ^
-    checkRd: (-1) incorporateGenomicVariants.Rd:34: Lost braces; missing escapes or markup?
-        34 | \code{incorporateMutations} Incorporates SNV, MNV and InDels present in the {ProteoDiscography} on the transcripts.
-           |                                                                             ^
-    checkRd: (-1) incorporateGenomicVariants.Rd:17: Lost braces; missing escapes or markup?
-        17 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
-           |                           ^
-    ```
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Error loading dataset 'ProteoDiscographyExample.hg19':
-       Error in h(simpleError(msg, call)) : 
-        error in evaluating the argument 'x' in selecting a method for function 'seqlevels': UCSC library operation failed
-      
-    ```
-
-# ProteoMM
-
-<details>
-
-* Version: 1.24.0
-* GitHub: NA
-* Source code: https://github.com/cran/ProteoMM
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 99
-
-Run `revdepcheck::revdep_details(, "ProteoMM")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License components which are templates and need '+ file LICENSE':
-      MIT
-    ```
-
-# QDNAseq
-
-<details>
-
-* Version: 1.42.0
-* GitHub: https://github.com/ccagc/QDNAseq
-* Source code: https://github.com/cran/QDNAseq
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 94
-
-Run `revdepcheck::revdep_details(, "QDNAseq")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘QDNAseq.Rnw’ using Sweave
-    EM algorithm started ... 
-    
-    Warning in allprior/tot :
-      Recycling array of length 1 in vector-array arithmetic is deprecated.
-      Use c() or as.vector() instead.
-    Warning in allprior/tot :
-      Recycling array of length 1 in vector-array arithmetic is deprecated.
-      Use c() or as.vector() instead.
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘QDNAseq.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘QDNAseq.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# QFeatures
-
-<details>
-
-* Version: 1.16.0
-* GitHub: https://github.com/RforMassSpectrometry/QFeatures
-* Source code: https://github.com/cran/QFeatures
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 173
-
-Run `revdepcheck::revdep_details(, "QFeatures")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd cross-references ... WARNING
-    ```
-    Missing link or links in Rd file 'QFeatures-aggregate.Rd':
-      ‘sparseMatrix’
-    
-    See section 'Cross-references' in the 'Writing R Extensions' manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.7Mb
-      sub-directories of 1Mb or more:
-        doc   5.2Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘BiocGenerics:::replaceSlots’
-      ‘MultiAssayExperiment:::.sampleMapFromData’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-# RaceID
-
-<details>
-
-* Version: 0.3.9
-* GitHub: NA
-* Source code: https://github.com/cran/RaceID
-* Date/Publication: 2024-11-24 22:50:02 UTC
-* Number of recursive dependencies: 142
-
-Run `revdepcheck::revdep_details(, "RaceID")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 11.9Mb
-      sub-directories of 1Mb or more:
-        data   2.1Mb
-        doc    6.6Mb
-        libs   2.3Mb
-    ```
-
-# rADA
-
-<details>
-
-* Version: 1.1.9
-* GitHub: NA
-* Source code: https://github.com/cran/rADA
-* Date/Publication: 2021-03-23 19:40:06 UTC
-* Number of recursive dependencies: 104
-
-Run `revdepcheck::revdep_details(, "rADA")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘rada_vignette.Rmd’ using knitr
-    
-    Quitting from lines 62-70 [unnamed-chunk-2] (rada_vignette.Rmd)
-    Error: processing vignette 'rada_vignette.Rmd' failed with diagnostics:
-    there is no package called 'codetools'
-    --- failed re-building ‘rada_vignette.Rmd’
-    
-    --- re-building ‘rada_vignette_supplemental.Rmd’ using knitr
-    ...
-    Quitting from lines 62-70 [unnamed-chunk-2] (rada_vignette_supplemental.Rmd)
-    Error: processing vignette 'rada_vignette_supplemental.Rmd' failed with diagnostics:
-    there is no package called 'codetools'
-    --- failed re-building ‘rada_vignette_supplemental.Rmd’
-    
-    SUMMARY: processing the following files failed:
-      ‘rada_vignette.Rmd’ ‘rada_vignette_supplemental.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.7Mb
-      sub-directories of 1Mb or more:
-        doc   5.5Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘Hmisc’ ‘car’ ‘dplyr’ ‘grid’ ‘gridExtra’ ‘knitr’ ‘lmerTest’ ‘tidyr’
-      All declared Imports should be used.
-    ```
-
-# RadioGx
-
-<details>
-
-* Version: 2.10.0
-* GitHub: NA
-* Source code: https://github.com/cran/RadioGx
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 149
-
-Run `revdepcheck::revdep_details(, "RadioGx")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.2Mb
-      sub-directories of 1Mb or more:
-        data   3.5Mb
-    ```
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 52 marked UTF-8 strings
-    ```
-
-# RBesT
-
-<details>
-
-* Version: 1.7-4
-* GitHub: https://github.com/Novartis/RBesT
-* Source code: https://github.com/cran/RBesT
-* Date/Publication: 2024-11-21 14:10:03 UTC
-* Number of recursive dependencies: 142
-
-Run `revdepcheck::revdep_details(, "RBesT")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 101.5Mb
-      sub-directories of 1Mb or more:
-        libs  99.5Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# regsem
-
-<details>
-
-* Version: 1.9.5
-* GitHub: https://github.com/Rjacobucci/regsem
-* Source code: https://github.com/cran/regsem
-* Date/Publication: 2023-06-02 09:00:02 UTC
-* Number of recursive dependencies: 163
-
-Run `revdepcheck::revdep_details(, "regsem")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.3Mb
-      sub-directories of 1Mb or more:
-        libs   5.9Mb
-    ```
-
-# reservr
-
-<details>
-
-* Version: 0.0.3
-* GitHub: https://github.com/AshesITR/reservr
-* Source code: https://github.com/cran/reservr
-* Date/Publication: 2024-06-24 16:40:02 UTC
-* Number of recursive dependencies: 133
-
-Run `revdepcheck::revdep_details(, "reservr")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 18.7Mb
-      sub-directories of 1Mb or more:
-        R      1.5Mb
-        doc    1.2Mb
-        libs  15.7Mb
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# RGCCA
-
-<details>
-
-* Version: 3.0.3
-* GitHub: https://github.com/rgcca-factory/RGCCA
-* Source code: https://github.com/cran/RGCCA
-* Date/Publication: 2023-12-11 21:00:06 UTC
-* Number of recursive dependencies: 190
-
-Run `revdepcheck::revdep_details(, "RGCCA")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘RGCCA.Rmd’ using rmarkdown
-    ! LaTeX Error: File `ifsym.sty' not found.
-    
-    ! Emergency stop.
-    <read *> 
-    
-    Error: processing vignette 'RGCCA.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/RGCCA/new/RGCCA.Rcheck/vign_test/RGCCA/vignettes/RGCCA.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See RGCCA.log for more info.
-    --- failed re-building ‘RGCCA.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘RGCCA.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# RiboDiPA
-
-<details>
-
-* Version: 1.14.0
-* GitHub: NA
-* Source code: https://github.com/cran/RiboDiPA
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 153
-
-Run `revdepcheck::revdep_details(, "RiboDiPA")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data   2.9Mb
-        doc    1.5Mb
-        libs   1.4Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .pMappingChr: no visible global function definition for
-      ‘pcoverageByTranscript’
-    Undefined global functions or variables:
-      pcoverageByTranscript
-    ```
-
-# RJcluster
-
-<details>
-
-* Version: 3.2.4
-* GitHub: NA
-* Source code: https://github.com/cran/RJcluster
-* Date/Publication: 2022-02-14 21:30:02 UTC
-* Number of recursive dependencies: 52
-
-Run `revdepcheck::revdep_details(, "RJcluster")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.4Mb
-      sub-directories of 1Mb or more:
-        libs   7.1Mb
-    ```
-
-# RNAmodR
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/FelixErnst/RNAmodR
-* Source code: https://github.com/cran/RNAmodR
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 189
-
-Run `revdepcheck::revdep_details(, "RNAmodR")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      'BiocGenerics:::replaceSlots' 'Biostrings:::XString'
-      'IRanges:::.valid.CompressedList' 'IRanges:::coerceToCompressedList'
-      'S4Vectors:::.valid.DataFrame' 'S4Vectors:::labeledLine'
-      'S4Vectors:::make_zero_col_DataFrame'
-      'S4Vectors:::prepare_objects_to_bind'
-      See the note in ?`:::` about the use of this operator.
-    There are ::: calls to the package's namespace in its code. A package
-      almost never needs to use ::: for its own objects:
-      '.get_inosine_score'
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) ModInosine-functions.Rd:64-66: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ModInosine-functions.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine-functions.Rd:45: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine-functions.Rd:46: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine-functions.Rd:47-49: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine-functions.Rd:50: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine-functions.Rd:51: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) ModInosine.Rd:39-40: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ModInosine.Rd:41-42: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) ModInosine.Rd:43-44: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) plotData.Rd:122-124: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotData.Rd:125-127: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotData.Rd:128-129: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) plotData.Rd:130-131: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) subsetByCoord.Rd:99-105: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) subsetByCoord.Rd:106-107: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) subsetByCoord.Rd:108-110: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) subsetByCoord.Rd:111-113: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) subsetByCoord.Rd:124-125: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) subsetByCoord.Rd:128-129: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'RNAmodR-internals.Rd':
-      ‘object’ ‘range’ ‘data’ ‘modType’ ‘scoreFun’ ‘source’ ‘type’ ‘j’
-      ‘value’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# RnBeads
-
-<details>
-
-* Version: 2.24.0
-* GitHub: NA
-* Source code: https://github.com/cran/RnBeads
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 274
-
-Run `revdepcheck::revdep_details(, "RnBeads")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘RnBeads.Rnw’ using Sweave
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'RnBeads.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'RnBeads.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `vmargin.sty' not found.
-    
-    Type X to quit or <RETURN> to proceed,
-    ...
-    l.10 \usepackage
-                    [english,american]{babel}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘RnBeads_Annotations.Rnw’
-    
-    SUMMARY: processing the following files failed:
-      ‘RnBeads.Rnw’ ‘RnBeads_Annotations.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'BiocGenerics', 'S4Vectors', 'GenomicRanges', 'MASS', 'cluster',
-      'ff', 'fields', 'ggplot2', 'gplots', 'grid', 'gridExtra', 'limma',
-      'matrixStats', 'illuminaio', 'methylumi', 'plyr'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .travis.yml
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.7Mb
-      sub-directories of 1Mb or more:
-        R     3.2Mb
-        doc   4.1Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Package listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘qvalue’
-    A package should be listed in only one of these fields.
-    ```
-
-*   checking whether the namespace can be loaded with stated dependencies ... NOTE
-    ```
-    Warning: no function found corresponding to methods exports from ‘RnBeads’ for: ‘samples’
-    
-    A namespace must be able to be loaded with just the base namespace
-    loaded: otherwise if the namespace gets loaded by a saved object, the
-    session will be unable to start.
-    
-    Probably some imports need to be declared in the NAMESPACE file.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: 'grid'
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    Unexported objects imported by ':::' calls:
-      'Gviz:::.getBMFeatureMap' 'doParallel:::.options'
-      'grDevices:::.smoothScatterCalcDensity'
-      'minfi:::.default.450k.annotation' 'minfi:::.extractFromRGSet450k'
-      'minfi:::.normalizeFunnorm450k'
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .stopImplicitCluster: no visible global function definition for
-      ‘stopCluster’
-    MethyLumiSet2RnBeadSet: no visible global function definition for
-      ‘phenoData’
-    MethyLumiSet2RnBeadSet: no visible global function definition for
-      ‘assayDataElementNames’
-    MethyLumiSet2RnBeadSet: no visible global function definition for
-      ‘featureNames’
-    MethyLumiSet2RnBeadSet: no visible global function definition for
-      ‘varLabels’
-    ...
-      plotTracks preprocessSWAN pvalues qvalue readMethylome readSNPTable
-      refText reg.type region.size registerDoParallel relative.coord
-      removeSNPs report runLOLA samples segmentPMDs segmentUMRsLMRs
-      seqlengths seqlevels<- setNames sigCategories sigset.l sites2ignore
-      size solve.QP stopCluster sva target texthere tsne type types
-      ucscTableQuery universeCounts useMart v var.diff varFit varLabels x
-      x2 xmlValue y y2 yint
-    Consider adding
-      importFrom("stats", "setNames")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) as.RnBeadRawSet.Rd:9: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) as.RnBeadRawSet.Rd:10: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) as.RnBeadRawSet.Rd:11: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReport.Rd:50-51: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReport.Rd:52-54: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReport.Rd:55-57: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReport.Rd:58-59: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReport.Rd:60-61: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReportPlot.Rd:48: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) createReportPlot.Rd:49: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) createReportPlot.Rd:50: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.combine.seq.Rd:26-27: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.combine.seq.Rd:28: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.combine.seq.Rd:29: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.combine.seq.Rd:30: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.execute.export.csv.Rd:40: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.execute.export.csv.Rd:41-43: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.execute.export.csv.Rd:44: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.execute.export.csv.Rd:45: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) rnb.execute.export.csv.Rd:46: Lost braces in \itemize; meant \describe ?
-    ```
-
-# robustlm
-
-<details>
-
-* Version: 0.1.0
-* GitHub: NA
-* Source code: https://github.com/cran/robustlm
-* Date/Publication: 2021-03-22 15:40:02 UTC
-* Number of recursive dependencies: 28
-
-Run `revdepcheck::revdep_details(, "robustlm")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# rpm
-
-<details>
-
-* Version: 0.7-3
-* GitHub: https://github.com/handcock/rpm
-* Source code: https://github.com/cran/rpm
-* Date/Publication: 2024-04-18 08:20:03 UTC
-* Number of recursive dependencies: 65
-
-Run `revdepcheck::revdep_details(, "rpm")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 13.4Mb
-      sub-directories of 1Mb or more:
-        libs  12.9Mb
-    ```
-
-# rsvddpd
-
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/subroy13/rsvddpd
-* Source code: https://github.com/cran/rsvddpd
-* Date/Publication: 2021-10-27 14:30:02 UTC
-* Number of recursive dependencies: 34
-
-Run `revdepcheck::revdep_details(, "rsvddpd")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-# rtrend
-
-<details>
-
-* Version: 0.1.5
-* GitHub: https://github.com/rpkgs/rtrend
-* Source code: https://github.com/cran/rtrend
-* Date/Publication: 2024-01-11 03:30:02 UTC
-* Number of recursive dependencies: 60
-
-Run `revdepcheck::revdep_details(, "rtrend")` for more info
-
-</details>
-
-## In both
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    code for methods in class “Rcpp_SpatCategories” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatCategories” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatDataFrame” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatDataFrame” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatExtent” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatExtent” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatFactor” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatFactor” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatGraph” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatGraph” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    ...
-    code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-# samr
-
-<details>
-
-* Version: 3.0
-* GitHub: NA
-* Source code: https://github.com/cran/samr
-* Date/Publication: 2018-10-16 10:00:03 UTC
-* Number of recursive dependencies: 43
-
-Run `revdepcheck::revdep_details(, "samr")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) SAM.Rd:67: Escaped LaTeX specials: \$
-    checkRd: (-1) samr.Rd:59: Escaped LaTeX specials: \$
-    checkRd: (-1) samr.Rd:84: Escaped LaTeX specials: \# \$
-    checkRd: (-1) samr.Rd:88: Escaped LaTeX specials: \$
-    checkRd: (-1) samr.Rd:92: Escaped LaTeX specials: \$
-    checkRd: (-1) samr.Rd:97: Escaped LaTeX specials: \#
-    checkRd: (-1) samr.assess.samplesize.plot.Rd:12: Escaped LaTeX specials: \#
-    ```
-
-# SANvi
-
-<details>
-
-* Version: 0.1.1
-* GitHub: https://github.com/fradenti/SANvi
-* Source code: https://github.com/cran/SANvi
-* Date/Publication: 2024-05-15 11:40:06 UTC
-* Number of recursive dependencies: 15
-
-Run `revdepcheck::revdep_details(, "SANvi")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  9.8Mb
-      sub-directories of 1Mb or more:
-        libs   9.3Mb
-    ```
-
-# scDataviz
-
-<details>
-
-* Version: 1.16.0
-* GitHub: https://github.com/kevinblighe/scDataviz
-* Source code: https://github.com/cran/scDataviz
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 188
-
-Run `revdepcheck::revdep_details(, "scDataviz")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.0Mb
-      sub-directories of 1Mb or more:
-        doc   6.1Mb
-    ```
-
-# scDesign3
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/SONGDONGYUAN1994/scDesign3
-* Source code: https://github.com/cran/scDesign3
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 140
-
-Run `revdepcheck::revdep_details(, "scDesign3")` for more info
-
-</details>
-
-## In both
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# scDHA
-
-<details>
-
-* Version: 1.2.2
-* GitHub: https://github.com/duct317/scDHA
-* Source code: https://github.com/cran/scDHA
-* Date/Publication: 2024-04-02 22:42:03 UTC
-* Number of recursive dependencies: 61
-
-Run `revdepcheck::revdep_details(, "scDHA")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.9Mb
-      sub-directories of 1Mb or more:
-        data   3.2Mb
-        libs   4.4Mb
-    ```
-
-# scISR
-
-<details>
-
-* Version: 0.1.1
-* GitHub: https://github.com/duct317/scISR
-* Source code: https://github.com/cran/scISR
-* Date/Publication: 2022-06-30 06:20:08 UTC
-* Number of recursive dependencies: 47
-
-Run `revdepcheck::revdep_details(, "scISR")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘markdown’
-      All declared Imports should be used.
-    ```
-
-# scmap
-
-<details>
-
-* Version: 1.28.0
-* GitHub: https://github.com/hemberg-lab/scmap
-* Source code: https://github.com/cran/scmap
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 90
-
-Run `revdepcheck::revdep_details(, "scmap")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘scmap.Rmd’ using rmarkdown
-    
-    Quitting from lines 15-17 [knitr-options] (scmap.Rmd)
-    Error: processing vignette 'scmap.Rmd' failed with diagnostics:
-    there is no package called 'codetools'
-    --- failed re-building ‘scmap.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘scmap.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.3Mb
-      sub-directories of 1Mb or more:
-        data   2.6Mb
-        doc    1.1Mb
-        libs   2.3Mb
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘Biobase’
-      All declared Imports should be used.
-    ```
-
-# scMET
-
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/andreaskapou/scMET
-* Source code: https://github.com/cran/scMET
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 115
-
-Run `revdepcheck::revdep_details(, "scMET")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 70.7Mb
-      sub-directories of 1Mb or more:
-        doc    3.7Mb
-        libs  65.7Mb
-    ```
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_rstantools_model_scmet” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    code for methods in class “Rcpp_rstantools_model_scmet” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) scmet_differential.Rd:70: Lost braces; missing escapes or markup?
-        70 | calibration is performed, and `alpha_{E}`` is set to
-           |                                      ^
-    ```
-
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
-
-# scMultiSim
-
-<details>
-
-* Version: 1.2.0
-* GitHub: https://github.com/ZhangLabGT/scMultiSim
-* Source code: https://github.com/cran/scMultiSim
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 140
-
-Run `revdepcheck::revdep_details(, "scMultiSim")` for more info
-
-</details>
-
-## In both
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      inst/shiny-app/www/.prettierrc
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.1Mb
-      sub-directories of 1Mb or more:
-        data   3.7Mb
-        doc    1.6Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .SpatialGrid: no visible global function definition for ‘new’
-    .amplifyOneCell: no visible binding for global variable ‘len2nfrag’
-    .atacSeq: no visible binding for global variable ‘dens_nonzero’
-    .check_opt: no visible binding for global variable ‘val’
-    .check_opt: no visible binding for global variable ‘checker’
-    .check_opt: no visible binding for global variable ‘desc’
-    .check_opt: no visible binding for global variable ‘check’
-    .check_opt: no visible binding for global variable ‘err_msg’
-    .check_opt: no visible global function definition for ‘check’
-    .continuousCIFParamNormal : <anonymous>: no visible binding for global
-    ...
-      path_len paths prcomp regulator rmultinom rowVars target tips to
-      total_ncell val value vx_knn vx_knn2 vx_knn_normalized
-      vx_knn_normalized2 vx_normalized vx_normalized2 vx_raw vx_raw2 vy_knn
-      vy_knn2 vy_knn_normalized vy_knn_normalized2 vy_normalized
-      vy_normalized2 vy_raw vy_raw2 x xend y yend
-    Consider adding
-      importFrom("methods", "new")
-      importFrom("stats", "prcomp", "rmultinom")
-    to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
-    contains 'methods').
-    ```
-
-# scone
-
-<details>
-
-* Version: 1.30.0
-* GitHub: https://github.com/YosefLab/scone
-* Source code: https://github.com/cran/scone
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 270
-
-Run `revdepcheck::revdep_details(, "scone")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    sconeReport: no visible global function definition for
-      ‘visNetworkOutput’
-    sconeReport: no visible global function definition for ‘plotlyOutput’
-    sconeReport : server: no visible global function definition for
-      ‘renderVisNetwork’
-    sconeReport : server: no visible global function definition for ‘%>%’
-    sconeReport : server: no visible global function definition for
-      ‘visNetwork’
-    sconeReport : server: no visible global function definition for
-      ‘visHierarchicalLayout’
-    ...
-    sconeReport : server: no visible global function definition for
-      ‘geom_point’
-    sconeReport : server: no visible global function definition for
-      ‘guides’
-    Undefined global functions or variables:
-      %>% aes coord_cartesian element_blank geom_bar geom_point geom_violin
-      ggplot ggplotly guides labs plot_ly plotlyOutput renderVisNetwork
-      scale_fill_manual theme visEdges visGroups visHierarchicalLayout
-      visLegend visNetwork visNetworkOutput visNetworkProxy visOptions
-      visSelectNodes ylim
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) estimate_ziber.Rd:57: Lost braces; missing escapes or markup?
-        57 | expression rate (Z in {0,1}). Detection conditioned on expression is a 
-           |                       ^
-    checkRd: (-1) estimate_ziber.Rd:42-43: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:43-44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:44-45: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:46: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:47-48: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) estimate_ziber.Rd:48-49: Lost braces in \itemize; \value handles \item{}{} directly
-    ...
-    checkRd: (-1) score_matrix.Rd:98-99: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) score_matrix.Rd:100-101: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) score_matrix.Rd:76-77: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:77-78: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:78-79: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:80-81: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:81-83: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:83-85: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:85-87: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) score_matrix.Rd:87-88: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# scp
-
-<details>
-
-* Version: 1.16.0
-* GitHub: https://github.com/UCLouvain-CBIO/scp
-* Source code: https://github.com/cran/scp
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 196
-
-Run `revdepcheck::revdep_details(, "scp")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 12.4Mb
-      sub-directories of 1Mb or more:
-        doc  11.2Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported objects imported by ':::' calls:
-      ‘MultiAssayExperiment:::.sampleMapFromData’ ‘QFeatures:::.get_Hits’
-      ‘QFeatures:::.normIndex’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' call not declared from: ‘dplyr’
-    ```
-
-# scPCA
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/PhilBoileau/scPCA
-* Source code: https://github.com/cran/scPCA
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 169
-
-Run `revdepcheck::revdep_details(, "scPCA")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘DelayedArray’ ‘matrixStats’
-      All declared Imports should be used.
-    ```
-
-# scpoisson
-
-<details>
-
-* Version: 0.0.1
-* GitHub: NA
-* Source code: https://github.com/cran/scpoisson
-* Date/Publication: 2022-08-17 06:50:02 UTC
-* Number of recursive dependencies: 202
-
-Run `revdepcheck::revdep_details(, "scpoisson")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) HclustDepart.Rd:23: Lost braces; missing escapes or markup?
-        23 | \item{\code{res2}}: {a data frame contains two columns: names (cell names) and clusters (cluster label)}
-           |                     ^
-    checkRd: (-1) HclustDepart.Rd:24-26: Lost braces
-        24 | \item{\code{sigclust_p}}: {a matrix with cells to cluster as rows, split index as columns,
-           |                           ^
-    checkRd: (-1) HclustDepart.Rd:27-29: Lost braces
-        27 | \item{\code{sigclust_z}}: {a matrix with cells to cluster as rows, split index as columns,
-           |                           ^
-    checkRd: (-1) LouvainDepart.Rd:38: Lost braces; missing escapes or markup?
-    ...
-           |                  ^
-    checkRd: (-1) sigp.Rd:21: Lost braces
-        21 | \item{\code{shc_result}}: {a \code{shc} S3-object as defined in sigclust2 package}
-           |                           ^
-    checkRd: (-1) sigp.Rd:22: Lost braces; missing escapes or markup?
-        22 | \item{\code{clust2}}: {a vector with group index for each cell}
-           |                       ^
-    checkRd: (-1) sigp.Rd:23: Lost braces; missing escapes or markup?
-        23 | \item{\code{clust_dat}}: {a matrix of data representation used as input for hierarchical clustering}
-           |                          ^
-    ```
-
-# sctransform
-
-<details>
-
-* Version: 0.4.1
-* GitHub: https://github.com/satijalab/sctransform
-* Source code: https://github.com/cran/sctransform
-* Date/Publication: 2023-10-19 04:40:02 UTC
-* Number of recursive dependencies: 67
-
-Run `revdepcheck::revdep_details(, "sctransform")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package which this enhances but not available for checking: ‘glmGamPoi’
-    ```
-
-# sechm
-
-<details>
-
-* Version: 1.14.0
-* GitHub: https://github.com/plger/sechm
-* Source code: https://github.com/cran/sechm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 93
-
-Run `revdepcheck::revdep_details(, "sechm")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    homogenizeDEA: no visible global function definition for ‘head’
-    homogenizeDEA: no visible global function definition for ‘p.adjust’
-    setRowAttr : <anonymous>: no visible global function definition for
-      ‘setNames’
-    Undefined global functions or variables:
-      head p.adjust setNames
-    Consider adding
-      importFrom("stats", "p.adjust", "setNames")
-      importFrom("utils", "head")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘ggplot2’
-    ```
-
-# seeds
-
-<details>
-
-* Version: 0.9.1
-* GitHub: https://github.com/Newmi1988/seeds
-* Source code: https://github.com/cran/seeds
-* Date/Publication: 2020-07-14 00:00:02 UTC
-* Number of recursive dependencies: 89
-
-Run `revdepcheck::revdep_details(, "seeds")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘rsbml’
-    ```
-
-# seqArchR
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/snikumbh/seqArchR
-* Source code: https://github.com/cran/seqArchR
-* Date/Publication: 2024-12-23
-* Number of recursive dependencies: 121
-
-Run `revdepcheck::revdep_details(, "seqArchR")` for more info
-
-</details>
-
-## In both
-
-*   checking examples ... ERROR
-    ```
-    Running examples in ‘seqArchR-Ex.R’ failed
-    The error most likely occurred in:
-    
-    > ### Name: seqArchR
-    > ### Title: seqArchR: A package for de novo discovery of different sequence
-    > ###   architectures
-    > ### Aliases: seqArchR
-    > 
-    > ### ** Examples
-    > 
-    ...
-    ── Outer chunk 1 of 1 [Size: 200] ──
-    
-    ── Inner chunk 1 of 2 [Size: 100] 
-    Error: BiocParallel errors
-      2 remote errors, element index: 1, 51
-      98 unevaluated and other errors
-      first remote error:
-    Error in py_run_file_impl(file, local, convert): ModuleNotFoundError: No module named 'sklearn'
-    Run `reticulate::py_last_error()` for details.
-    Execution halted
-    ```
-
-*   checking tests ...
-    ```
-      Running ‘testthat.R’
-     ERROR
-    Running the tests in ‘tests/testthat.R’ failed.
-    Last 50 lines of output:
-        6.           └─seqArchR:::.stability_model_select_pyNMF2(...)
-        7.             └─seqArchR:::.perform_multiple_NMF_runs(...)
-        8.               ├─BiocParallel::bplapply(...)
-        9.               └─BiocParallel::bplapply(...)
-       10.                 └─BiocParallel:::.bpinit(...)
-      ── Error ('test_seqArchR_main.R:149:5'): seqArchR (cv) works when timeFlag is FALSE ──
-    ...
-        5.         └─seqArchR:::.handle_chunk_w_NMF2(...)
-        6.           └─seqArchR:::.stability_model_select_pyNMF2(...)
-        7.             └─seqArchR:::.perform_multiple_NMF_runs(...)
-        8.               ├─BiocParallel::bplapply(...)
-        9.               └─BiocParallel::bplapply(...)
-       10.                 └─BiocParallel:::.bpinit(...)
-      
-      [ FAIL 3 | WARN 0 | SKIP 4 | PASS 101 ]
-      Error: Test failures
-      Execution halted
-    ```
-
-# Seurat
-
-<details>
-
-* Version: 5.1.0
-* GitHub: https://github.com/satijalab/seurat
-* Source code: https://github.com/cran/Seurat
-* Date/Publication: 2024-05-10 17:23:17 UTC
-* Number of recursive dependencies: 266
-
-Run `revdepcheck::revdep_details(, "Seurat")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages suggested but not available for checking: 'BPCells', 'presto'
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 16.0Mb
-      sub-directories of 1Mb or more:
-        R      1.7Mb
-        libs  13.5Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘Signac’
-    ```
-
-# SIAMCAT
-
-<details>
-
-* Version: 2.10.0
-* GitHub: NA
-* Source code: https://github.com/cran/SIAMCAT
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 203
-
-Run `revdepcheck::revdep_details(, "SIAMCAT")` for more info
-
-</details>
-
-## In both
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .travis.yml
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 23.7Mb
-      sub-directories of 1Mb or more:
-        doc      18.6Mb
-        extdata   2.1Mb
-        help      1.9Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘ranger’
-    ```
-
-# SICtools
-
-<details>
-
-* Version: 1.36.0
-* GitHub: NA
-* Source code: https://github.com/cran/SICtools
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 51
-
-Run `revdepcheck::revdep_details(, "SICtools")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘SICtools’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      bam.c:128:9: warning: ‘strncpy’ output truncated before terminating nul copying 4 bytes from a string of the same length [-Wstringop-truncation]
-      bam_index.c:178:42: warning: overflow in conversion from ‘uint32_t’ {aka ‘unsigned int’} to ‘int32_t’ {aka ‘int’} changes value from ‘last_bin = 4294967295’ to ‘-1’ [-Woverflow]
-      razf.c:178:9: warning: ‘strncpy’ output truncated before terminating nul copying 4 bytes from a string of the same length [-Wstringop-truncation]
-      errmod.c:79:15: warning: self-comparison always evaluates to false [-Wtautological-compare]
-      bam_tview_curses.c:142:18: warning: ‘base’ is used uninitialized [-Wuninitialized]
-      md5.c:155:26: warning: argument to ‘sizeof’ in ‘memset’ call is the same expression as the destination; did you mean to dereference it? [-Wsizeof-pointer-memaccess]
-      bamcheck.c:1515:15: warning: pointer ‘stats’ used after ‘free’ [-Wuse-after-free]
-      Warning: replacing previous import ‘plyr::count’ by ‘matrixStats::count’ when loading ‘SICtools’
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/SICtools/new/SICtools.Rcheck/00install.out’ for details.
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'Rsamtools', 'doParallel', 'Biostrings', 'stringr', 'matrixStats',
-      'plyr', 'GenomicRanges', 'IRanges'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .indelDiffFunc: no visible global function definition for ‘fisher.test’
-    .indelDiffFunc: no visible global function definition for ‘dist’
-    indelDiff: no visible global function definition for ‘read.delim’
-    snpDiff : calcInfoRange : <anonymous>: no visible global function
-      definition for ‘fisher.test’
-    snpDiff : calcInfoRange : <anonymous>: no visible global function
-      definition for ‘dist’
-    Undefined global functions or variables:
-      dist fisher.test read.delim
-    Consider adding
-      importFrom("stats", "dist", "fisher.test")
-      importFrom("utils", "read.delim")
-    to your NAMESPACE file.
-    ```
-
-# sigminer
-
-<details>
-
-* Version: 2.3.1
-* GitHub: https://github.com/ShixiangWang/sigminer
-* Source code: https://github.com/cran/sigminer
-* Date/Publication: 2024-05-11 08:50:02 UTC
-* Number of recursive dependencies: 209
-
-Run `revdepcheck::revdep_details(, "sigminer")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.7Mb
-      sub-directories of 1Mb or more:
-        extdata   1.0Mb
-        help      1.7Mb
-        libs      1.6Mb
-    ```
-
-# SimBu
-
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/omnideconv/SimBu
-* Source code: https://github.com/cran/SimBu
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 199
-
-Run `revdepcheck::revdep_details(, "SimBu")` for more info
-
-</details>
-
-## In both
-
-*   checking for hidden files and directories ... NOTE
-    ```
-    Found the following hidden files and directories:
-      .BBSoptions
-      .pre-commit-config.yaml
-      .prettierignore
-    These were most likely included in error. See section ‘Package
-    structure’ in the ‘Writing R Extensions’ manual.
-    ```
-
-*   checking whether package ‘SimBu’ can be installed ... NOTE
-    ```
-    Found the following notes/warnings:
-      Non-staged installation was used
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/SimBu/new/SimBu.Rcheck/00install.out’ for details.
-    ```
-
-# simona
-
-<details>
-
-* Version: 1.4.0
-* GitHub: https://github.com/jokergoo/simona
-* Source code: https://github.com/cran/simona
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 147
-
-Run `revdepcheck::revdep_details(, "simona")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 17.3Mb
-      sub-directories of 1Mb or more:
-        libs  15.5Mb
-    ```
-
-# simPop
-
-<details>
-
-* Version: 2.1.3
-* GitHub: https://github.com/statistikat/simPop
-* Source code: https://github.com/cran/simPop
-* Date/Publication: 2024-01-08 10:40:02 UTC
-* Number of recursive dependencies: 117
-
-Run `revdepcheck::revdep_details(, "simPop")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.6Mb
-      sub-directories of 1Mb or more:
-        data   2.0Mb
-        libs   5.7Mb
-    ```
-
-# Single.mTEC.Transcriptomes
-
-<details>
-
-* Version: 1.34.0
-* GitHub: NA
-* Source code: https://github.com/cran/Single.mTEC.Transcriptomes
-* Date/Publication: 2024-10-31
-* Number of recursive dependencies: 177
-
-Run `revdepcheck::revdep_details(, "Single.mTEC.Transcriptomes")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘mTECs.Rnw’ using knitr
-    The magick package is required to crop "figure/Figure_1C_variableNoMarker-1.png" but not available.
-    The magick package is required to crop "figure/Figure_1A_trasvsgenes-1.png" but not available.
-    The magick package is required to crop "figure/Figure_Supp1_percentageTRAs-1.png" but not available.
-    The magick package is required to crop "figure/Figure_1B_saturation-1.png" but not available.
-    The magick package is required to crop "figure/Figure_Supp2_traenrichment-1.png" but not available.
-    The magick package is required to crop "figure/Figure_1D1_histogramAire-1.png" but not available.
-    The magick package is required to crop "figure/Figure_1D2_histogramAire-1.png" but not available.
-    The magick package is required to crop "figure/Figure_1D3_histogramAire-1.png" but not available.
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘mTECs.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘mTECs.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 905.2Mb
-      sub-directories of 1Mb or more:
-        data  895.1Mb
-        doc     9.9Mb
-    ```
-
-*   checking Rd metadata ... NOTE
-    ```
-    Invalid package aliases in Rd file 'Single.mTec.Transcriptomes-package.Rd':
-      ‘Single.mTec.Transcriptomes-package’
-    ```
-
-# singleCellTK
-
-<details>
-
-* Version: 2.16.0
-* GitHub: https://github.com/compbiomed/singleCellTK
-* Source code: https://github.com/cran/singleCellTK
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 405
-
-Run `revdepcheck::revdep_details(, "singleCellTK")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.5Mb
-      sub-directories of 1Mb or more:
-        R         1.0Mb
-        extdata   1.5Mb
-        shiny     3.0Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# singscore
-
-<details>
-
-* Version: 1.26.0
-* GitHub: https://github.com/DavisLaboratory/singscore
-* Source code: https://github.com/cran/singscore
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 145
-
-Run `revdepcheck::revdep_details(, "singscore")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    plotDispersion: no visible binding for global variable ‘Score’
-    plotDispersion: no visible binding for global variable ‘Dispersion’
-    plotDispersion: no visible binding for global variable ‘Class’
-    plotDispersion: no visible binding for global variable ‘SampleText’
-    plotDispersion: no visible binding for global variable ‘SampleLabel’
-    plotRankDensity_intl: no visible binding for global variable ‘Ranks’
-    plotRankDensity_intl: no visible binding for global variable ‘upDown’
-    plotRankDensity_intl: no visible binding for global variable
-      ‘..density..’
-    plotRankDensity_intl: no visible binding for global variable ‘EntrezID’
-    ...
-    plotScoreLandscape: no visible binding for global variable ‘sc1’
-    plotScoreLandscape: no visible binding for global variable ‘sc2’
-    projectScoreLandscape: no visible binding for global variable
-      ‘SampleText’
-    projectScoreLandscape: no visible binding for global variable ‘Class’
-    projectScoreLandscape: no visible binding for global variable
-      ‘SampleLabel’
-    Undefined global functions or variables:
-      ..density.. Class Dispersion EntrezID Ranks SampleLabel SampleText
-      Score sc1 sc2 upDown
-    ```
-
-# slasso
-
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/unina-sfere/slasso
-* Source code: https://github.com/cran/slasso
-* Date/Publication: 2021-10-15 07:40:02 UTC
-* Number of recursive dependencies: 96
-
-Run `revdepcheck::revdep_details(, "slasso")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.1Mb
-      sub-directories of 1Mb or more:
-        R      4.5Mb
-        libs   1.5Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘RcppArmadillo’
-      All declared Imports should be used.
-    ```
-
-# slingshot
-
-<details>
-
-* Version: 2.14.0
-* GitHub: https://github.com/kstreet13/slingshot
-* Source code: https://github.com/cran/slingshot
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 187
-
-Run `revdepcheck::revdep_details(, "slingshot")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) SlingshotDataSet-class.Rd:76-78: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:79-80: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:81-82: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:83-84: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:85-87: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:88-89: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:93-95: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:96-99: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:100-104: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) SlingshotDataSet-class.Rd:105-112: Lost braces in \itemize; meant \describe ?
-    ...
-    checkRd: (-1) slingParams.Rd:32-33: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:34-36: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:37-38: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:42-44: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:45-48: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:49-53: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:54-61: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:62-66: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:67-68: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) slingParams.Rd:68-70: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
-
-# SpaNorm
-
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/bhuvad/SpaNorm
-* Source code: https://github.com/cran/SpaNorm
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 222
-
-Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 16.8Mb
-      sub-directories of 1Mb or more:
-        data  12.5Mb
-        doc    4.0Mb
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    plotSpatial: no visible binding for global variable ‘x’
-    plotSpatial: no visible binding for global variable ‘y’
-    plotSpatial: no visible binding for global variable ‘colour’
-    plotSpatial: no visible binding for global variable ‘r’
-    Undefined global functions or variables:
-      colour r x y
-    ```
-
-# sparrow
-
-<details>
-
-* Version: 1.12.0
-* GitHub: https://github.com/lianos/sparrow
-* Source code: https://github.com/cran/sparrow
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 205
-
-Run `revdepcheck::revdep_details(, "sparrow")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.9Mb
-      sub-directories of 1Mb or more:
-        R         1.1Mb
-        doc       2.1Mb
-        extdata   2.1Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    geneSetsStats: no visible binding for global variable ‘direction’
-    Undefined global functions or variables:
-      direction
-    ```
-
-# SparseArray
-
-<details>
-
-* Version: 1.6.0
-* GitHub: https://github.com/Bioconductor/SparseArray
-* Source code: https://github.com/cran/SparseArray
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 99
-
-Run `revdepcheck::revdep_details(, "SparseArray")` for more info
-
-</details>
 
 ## In both
 
 *   checking compiled code ... NOTE
-    ```
-    File ‘SparseArray/libs/SparseArray.so’:
-      Found non-API calls to R: ‘R_GetConnection’, ‘R_ReadConnection’,
-        ‘Rf_StringFalse’, ‘Rf_StringTrue’, ‘Rf_isBlankString’
-    
-    Compiled code should not call non-API entry points in R.
-    
-    See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
-    ```
-
-# sparseMatrixStats
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/const-ae/sparseMatrixStats
-* Source code: https://github.com/cran/sparseMatrixStats
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 57
-
-Run `revdepcheck::revdep_details(, "sparseMatrixStats")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.0Mb
-      sub-directories of 1Mb or more:
-        libs   5.3Mb
-    ```
-
-*   checking Rd cross-references ... NOTE
-    ```
-    Package unavailable to check Rd xrefs: ‘SummarizedExperiment’
-    ```
-
-# spatzie
-
-<details>
-
-* Version: 1.12.0
-* GitHub: NA
-* Source code: https://github.com/cran/spatzie
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 192
-
-Run `revdepcheck::revdep_details(, "spatzie")` for more info
-
-</details>
-
-## In both
-
-*   checking files in ‘vignettes’ ... NOTE
-    ```
-    The following directory looks like a leftover from 'knitr':
-      ‘figure’
-    Please remove from your package.
-    ```
-
-# splatter
-
-<details>
-
-* Version: 1.30.0
-* GitHub: https://github.com/Oshlack/splatter
-* Source code: https://github.com/cran/splatter
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 250
-
-Run `revdepcheck::revdep_details(, "splatter")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 10.3Mb
-      sub-directories of 1Mb or more:
-        doc   9.4Mb
-    ```
-
-# SpliceWiz
-
-<details>
-
-* Version: 1.8.0
-* GitHub: https://github.com/alexchwong/SpliceWiz
-* Source code: https://github.com/cran/SpliceWiz
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 204
-
-Run `revdepcheck::revdep_details(, "SpliceWiz")` for more info
-
-</details>
-
-## In both
-
-*   checking C++ specification ... NOTE
-    ```
-      Specified C++11: please drop specification unless essential
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is 20.3Mb
-      sub-directories of 1Mb or more:
-        R      2.3Mb
-        doc    6.1Mb
-        libs  10.8Mb
-    ```
-
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
-
-# SPOTlight
-
-<details>
-
-* Version: 1.10.0
-* GitHub: https://github.com/MarcElosua/SPOTlight
-* Source code: https://github.com/cran/SPOTlight
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 199
-
-Run `revdepcheck::revdep_details(, "SPOTlight")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.0Mb
-      sub-directories of 1Mb or more:
-        doc   4.7Mb
-    ```
-
-# spqn
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/hansenlab/spqn
-* Source code: https://github.com/cran/spqn
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 78
-
-Run `revdepcheck::revdep_details(, "spqn")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Package in Depends field not imported from: ‘BiocGenerics’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    ```
-
-# stabiliser
-
-<details>
-
-* Version: 1.0.6
-* GitHub: NA
-* Source code: https://github.com/cran/stabiliser
-* Date/Publication: 2023-05-17 11:00:05 UTC
-* Number of recursive dependencies: 148
-
-Run `revdepcheck::revdep_details(, "stabiliser")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespace in Imports field not imported from: ‘knitr’
-      All declared Imports should be used.
-    ```
-
-# stapler
-
-<details>
-
-* Version: 0.7.1
-* GitHub: https://github.com/muschellij2/stapler
-* Source code: https://github.com/cran/stapler
-* Date/Publication: 2020-01-09 18:50:06 UTC
-* Number of recursive dependencies: 56
-
-Run `revdepcheck::revdep_details(, "stapler")` for more info
-
-</details>
-
-## In both
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# staRdom
-
-<details>
-
-* Version: 1.1.28
-* GitHub: https://github.com/MatthiasPucher/staRdom
-* Source code: https://github.com/cran/staRdom
-* Date/Publication: 2023-06-16 08:20:02 UTC
-* Number of recursive dependencies: 147
-
-Run `revdepcheck::revdep_details(, "staRdom")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) abs_parms.Rd:67: Lost braces; missing escapes or markup?
-        67 |    \item $S_{275-295}$ slope between 275 and 295 nm calculated with nonlinear regression
-           |             ^
-    checkRd: (-1) abs_parms.Rd:68: Lost braces; missing escapes or markup?
-        68 |    \item $S_{350-400}$ slope between 350 and 400 nm calculated with nonlinear regression
-           |             ^
-    checkRd: (-1) abs_parms.Rd:69: Lost braces; missing escapes or markup?
-        69 |    \item $S_{300-700}$ slope between 275 and 295 nm calculated with nonlinear regression
-           |             ^
-    checkRd: (-1) abs_parms.Rd:70: Lost braces; missing escapes or markup?
-    ...
-           |                         ^
-    checkRd: (-1) abs_parms.Rd:72: Lost braces; missing escapes or markup?
-        72 |    \item E4:E6 ratio $a_{465}$/$a_{665}$
-           |                                   ^
-    checkRd: (-1) abs_parms.Rd:73: Lost braces; missing escapes or markup?
-        73 |    \item $a_{254}$ absorbance at 254 nm
-           |             ^
-    checkRd: (-1) abs_parms.Rd:74: Lost braces; missing escapes or markup?
-        74 |    \item $a_{300}$ absorbance at 300 nm
-           |             ^
-    ```
-
-# stm
-
-<details>
-
-* Version: 1.3.7
-* GitHub: https://github.com/bstewart/stm
-* Source code: https://github.com/cran/stm
-* Date/Publication: 2023-12-01 22:30:02 UTC
-* Number of recursive dependencies: 80
-
-Run `revdepcheck::revdep_details(, "stm")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘stmVignette.Rnw’ using Sweave
-    stm v1.3.7 successfully loaded. See ?stm for help. 
-     Papers, resources, and other materials at structuraltopicmodel.com
-    Warning in texi2dvi(file = file, pdf = TRUE, clean = clean, quiet = quiet,  :
-      texi2dvi script/program not available, using emulation
-    Error: processing vignette 'stmVignette.Rnw' failed with diagnostics:
-    unable to run pdflatex on 'stmVignette.tex'
-    LaTeX errors:
-    ! LaTeX Error: File `ulem.sty' not found.
-    ...
-    l.57 ^^M
-            
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building 'stmVignette.Rnw'
-    
-    SUMMARY: processing the following file failed:
-      'stmVignette.Rnw'
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  6.0Mb
-      sub-directories of 1Mb or more:
-        data   1.7Mb
-        libs   3.2Mb
-    ```
-
-# summarytools
-
-<details>
-
-* Version: 1.0.1
-* GitHub: https://github.com/dcomtois/summarytools
-* Source code: https://github.com/cran/summarytools
-* Date/Publication: 2022-05-20 07:30:05 UTC
-* Number of recursive dependencies: 74
-
-Run `revdepcheck::revdep_details(, "summarytools")` for more info
-
-</details>
-
-## In both
-
-*   checking whether package ‘summarytools’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: no DISPLAY variable so Tk is not available
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/summarytools/new/summarytools.Rcheck/00install.out’ for details.
-    ```
-
-*   checking data for non-ASCII characters ... NOTE
-    ```
-      Note: found 78 marked UTF-8 strings
-    ```
-
-# SuperCell
-
-<details>
-
-* Version: 1.0.1
-* GitHub: https://github.com/GfellerLab/SuperCell
-* Source code: https://github.com/cran/SuperCell
-* Date/Publication: 2024-10-25 11:30:02 UTC
-* Number of recursive dependencies: 252
-
-Run `revdepcheck::revdep_details(, "SuperCell")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘velocyto.R’
-    ```
-
-# surveyPrev
-
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/richardli/surveyPrev
-* Source code: https://github.com/cran/surveyPrev
-* Date/Publication: 2024-04-10 19:50:02 UTC
-* Number of recursive dependencies: 166
-
-Run `revdepcheck::revdep_details(, "surveyPrev")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘INLA’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.9Mb
-      sub-directories of 1Mb or more:
-        data   3.0Mb
-        doc    2.5Mb
-    ```
-
-# susieR
-
-<details>
-
-* Version: 0.12.35
-* GitHub: https://github.com/stephenslab/susieR
-* Source code: https://github.com/cran/susieR
-* Date/Publication: 2023-02-17 17:50:02 UTC
-* Number of recursive dependencies: 76
-
-Run `revdepcheck::revdep_details(, "susieR")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘finemapping.Rmd’ using rmarkdown
-    --- finished re-building ‘finemapping.Rmd’
-    
-    --- re-building ‘finemapping_summary_statistics.Rmd’ using rmarkdown
-    --- finished re-building ‘finemapping_summary_statistics.Rmd’
-    
-    --- re-building ‘mwe.Rmd’ using rmarkdown
-    --- finished re-building ‘mwe.Rmd’
-    
-    ...
-    l.8 \usepackage
-                   {xspace}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘trendfiltering_derivations.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘trendfiltering_derivations.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# sva
-
-<details>
-
-* Version: 3.54.0
-* GitHub: NA
-* Source code: https://github.com/cran/sva
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 98
-
-Run `revdepcheck::revdep_details(, "sva")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘sva.Rnw’ using Sweave
-    Loading required package: mgcv
-    Loading required package: nlme
-    This is mgcv 1.9-1. For overview type 'help("mgcv-package")'.
-    Loading required package: genefilter
-    Loading required package: BiocParallel
-    Loading required package: Biobase
-    Loading required package: BiocGenerics
-    
-    ...
-    l.197 \RequirePackage
-                         {parnotes}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘sva.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘sva.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-# TCA
-
-<details>
-
-* Version: 1.2.1
-* GitHub: https://github.com/cozygene/TCA
-* Source code: https://github.com/cran/TCA
-* Date/Publication: 2021-02-14 21:50:06 UTC
-* Number of recursive dependencies: 60
-
-Run `revdepcheck::revdep_details(, "TCA")` for more info
-
-</details>
-
-## In both
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘Matrix’ ‘quadprog’
-      All declared Imports should be used.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) tca.Rd:35: Lost braces; missing escapes or markup?
-        35 | \item{C1.map}{An \code{p1} by \code{k} matrix of 0/1 values, indicating for each of the \code{p1} covariates in \code{C1} whether to consider its potential effects on the values of each of the \code{k} sources (e.g., if position \code{i,j} in \code{C1.map} is 1 then the potential effect of the \code{i}-th covariate in \code{C1} on the {j}-th source will be considered). If \code{C1.map == NULL} then effects for all covariates in \code{C1} will be considered in each of the sources. Note that \code{C1.map} is available only if \code{constrain_mu == TRUE}.}
-           |                                                                                                                                                                                                                                                                                                                                                  ^
-    ```
-
-*   checking LazyData ... NOTE
-    ```
-      'LazyData' is specified without a 'data' directory
-    ```
-
-# templateICAr
-
-<details>
-
-* Version: 0.9.1
-* GitHub: https://github.com/mandymejia/templateICAr
-* Source code: https://github.com/cran/templateICAr
-* Date/Publication: 2024-11-21 16:50:02 UTC
-* Number of recursive dependencies: 133
-
-Run `revdepcheck::revdep_details(, "templateICAr")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘INLA’
-    ```
-
-# tidybulk
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/stemangiola/tidybulk
-* Source code: https://github.com/cran/tidybulk
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 404
-
-Run `revdepcheck::revdep_details(, "tidybulk")` for more info
-
-</details>
-
-## In both
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .adjust_abundance_se: no visible binding for global variable ‘x’
-    .aggregate_duplicates_se: no visible binding for global variable
-      ‘group_name’
-    .aggregate_duplicates_se: no visible binding for global variable
-      ‘group’
-    .deconvolve_cellularity_se: no visible binding for global variable
-      ‘X_cibersort’
-    .describe_transcript_SE: no visible binding for global variable
-      ‘transcript’
-    .describe_transcript_SE: no visible binding for global variable
-    ...
-      sample b sample_idx samples sdev se_data seurat_clusters surv_test
-      tagwise.dispersion temp term test tot tot_filt transcript
-      transcript_upper tt_columns update.formula upper value variable vcov
-      web_page where with_groups x
-    Consider adding
-      importFrom("base", "sample")
-      importFrom("stats", "AIC", "anova", "coef", "kmeans", "logLik",
-                 "predict", "update.formula", "vcov")
-      importFrom("utils", "combn")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) remove_redundancy-methods.Rd:158-175: Lost braces
-       158 | select_closest_pairs = function(df) {
-           |                                     ^
-    checkRd: (-1) remove_redundancy-methods.Rd:161-171: Lost braces
-       161 |                 while (df |> nrow() > 0) {
-           |                                          ^
-    checkRd: (-1) rotate_dimensions-methods.Rd:126-134: Lost braces
-       126 |         rotation = function(m, d) {
-           |                                   ^
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    Documented arguments not in \usage in Rd file 'get_reduced_dimensions_UMAP_bulk.Rd':
-      ‘log_transform’
-    
-    Documented arguments not in \usage in Rd file 'get_reduced_dimensions_UMAP_bulk_SE.Rd':
-      ‘.abundance’ ‘.feature’ ‘.element’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-# TopDom
-
-<details>
-
-* Version: 0.10.1
-* GitHub: https://github.com/HenrikBengtsson/TopDom
-* Source code: https://github.com/cran/TopDom
-* Date/Publication: 2021-05-06 07:40:03 UTC
-* Number of recursive dependencies: 36
-
-Run `revdepcheck::revdep_details(, "TopDom")` for more info
-
-</details>
-
-## In both
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) TopDom.Rd:21: Lost braces; missing escapes or markup?
-        21 | Recommended range is in {5, ..., 20}.}
-           |                         ^
-    ```
-
-# topGO
-
-<details>
-
-* Version: 2.58.0
-* GitHub: NA
-* Source code: https://github.com/cran/topGO
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 58
-
-Run `revdepcheck::revdep_details(, "topGO")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘topGO.Rnw’ using Sweave
-    
-    Loading required package: xtable
-    Loading required package: BiocGenerics
-    
-    Attaching package: ‘BiocGenerics’
-    
-    The following objects are masked from ‘package:stats’:
-    
-    ...
-    l.11 \usepackage
-                    {caption}^^M
-    !  ==> Fatal error occurred, no output PDF file produced!
-    --- failed re-building ‘topGO.Rnw’
-    
-    SUMMARY: processing the following file failed:
-      ‘topGO.Rnw’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'BiocGenerics', 'graph', 'Biobase', 'GO.db', 'AnnotationDbi',
-      'SparseM'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    
-    groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    'library' or 'require' calls in package code:
-      ‘Rgraphviz’ ‘multtest’
-      Please use :: or requireNamespace() instead.
-      See section 'Suggested packages' in the 'Writing R Extensions' manual.
-    Missing object imported by a ':::' call: ‘globaltest:::globaltest’
-    ```
-
-# tradeSeq
-
-<details>
-
-* Version: 1.20.0
-* GitHub: https://github.com/statOmics/tradeSeq
-* Source code: https://github.com/cran/tradeSeq
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 178
-
-Run `revdepcheck::revdep_details(, "tradeSeq")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.6Mb
-      sub-directories of 1Mb or more:
-        doc   6.6Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘Biobase’ ‘igraph’
-      All declared Imports should be used.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    .earlyDETest: no visible binding for global variable ‘X1’
-    .earlyDETest: no visible binding for global variable ‘X2’
-    .findKnots: no visible binding for global variable ‘t1’
-    .findKnots: no visible binding for global variable ‘l1’
-    .plotGeneCount: no visible binding for global variable ‘dim1’
-    .plotGeneCount: no visible binding for global variable ‘dim2’
-    .plotSmoothers: no visible binding for global variable ‘time’
-    .plotSmoothers: no visible binding for global variable ‘gene_count’
-    .plotSmoothers: no visible binding for global variable ‘lineage’
-    .plotSmoothers_conditions: no visible binding for global variable
-    ...
-      ‘pCol’
-    .plotSmoothers_sce: no visible binding for global variable ‘time’
-    .plotSmoothers_sce: no visible binding for global variable ‘gene_count’
-    .plotSmoothers_sce: no visible binding for global variable ‘lineage’
-    .plotSmoothers_sce: no visible binding for global variable ‘pCol’
-    Undefined global functions or variables:
-      X1 X2 dim1 dim2 gene_count l1 lineage pCol t1 time
-    Consider adding
-      importFrom("stats", "time")
-    to your NAMESPACE file.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) fitGAM.Rd:151-154: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) fitGAM.Rd:155-156: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) fitGAM.Rd:157-158: Lost braces in \itemize; meant \describe ?
-    checkRd: (-1) fitGAM.Rd:159-160: Lost braces in \itemize; meant \describe ?
-    ```
-
-# TRESS
-
-<details>
-
-* Version: 1.12.0
-* GitHub: NA
-* Source code: https://github.com/cran/TRESS
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 86
-
-Run `revdepcheck::revdep_details(, "TRESS")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Vignette dependency required without any vignettes:: ‘knitr’
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) CallCandidates.Rd:61: Escaped LaTeX specials: \&
-    checkRd: (-1) CallCandidates.Rd:63: Escaped LaTeX specials: \&
-    checkRd: (-1) CallPeaks.multiRep.Rd:7: Escaped LaTeX specials: \&
-    checkRd: (-1) CallPeaks.paramEsti.Rd:10: Escaped LaTeX specials: \&
-    checkRd: (-1) CallPeaks.paramEsti.Rd:23: Escaped LaTeX specials: \&
-    checkRd: (-1) findBumps.Rd:8: Escaped LaTeX specials: \&
-    ```
-
-# VanillaICE
-
-<details>
-
-* Version: 1.68.0
-* GitHub: NA
-* Source code: https://github.com/cran/VanillaICE
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 87
-
-Run `revdepcheck::revdep_details(, "VanillaICE")` for more info
-
-</details>
-
-## In both
-
-*   checking package dependencies ... NOTE
-    ```
-    Packages which this enhances but not available for checking:
-      'doMC', 'doMPI', 'doSNOW', 'doParallel', 'doRedis'
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.3Mb
-      sub-directories of 1Mb or more:
-        R         1.2Mb
-        doc       1.1Mb
-        extdata   2.1Mb
-    ```
-
-*   checking whether startup messages can be suppressed ... NOTE
-    ```
-    No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
-    
-    It looks like this package (or a package it requires) has a startup
-    message which cannot be suppressed: see ?packageStartupMessage.
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Namespaces in Imports field not imported from:
-      ‘BSgenome.Hsapiens.UCSC.hg18’ ‘MatrixGenerics’
-      All declared Imports should be used.
-    ```
-
-*   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) TransitionParam.Rd:27: Lost braces; missing escapes or markup?
-        27 | computed as e^{-2*d/taup}, where d is the distance between markers
-           |               ^
-    ```
-
-# variancePartition
-
-<details>
-
-* Version: 1.36.2
-* GitHub: https://github.com/DiseaseNeuroGenomics/variancePartition
-* Source code: https://github.com/cran/variancePartition
-* Date/Publication: 2024-11-08
-* Number of recursive dependencies: 202
-
-Run `revdepcheck::revdep_details(, "variancePartition")` for more info
-
-</details>
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-    ```
-    Error(s) in re-building vignettes:
-    --- re-building ‘FAQ.Rmd’ using rmarkdown
-    --- finished re-building ‘FAQ.Rmd’
-    
-    --- re-building ‘additional_visualization.Rmd’ using rmarkdown
-    --- finished re-building ‘additional_visualization.Rmd’
-    
-    --- re-building ‘dream.Rmd’ using rmarkdown
-    --- finished re-building ‘dream.Rmd’
-    
-    ...
-    --- finished re-building ‘rnd_effects.Rmd’
-    
-    --- re-building ‘variancePartition.Rmd’ using rmarkdown
-    --- finished re-building ‘variancePartition.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘mvtests.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
-
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘zenith’
-    ```
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.5Mb
-      sub-directories of 1Mb or more:
-        data   1.3Mb
-        doc    6.0Mb
-    ```
-
-*   checking dependencies in R code ... NOTE
-    ```
-    Unexported object imported by a ':::' call: ‘lmerTest:::as_lmerModLT’
-      See the note in ?`:::` about the use of this operator.
-    ```
-
-*   checking Rd \usage sections ... NOTE
-    ```
-    S3 methods shown with full name in Rd file 'residuals.MArrayLM2.Rd':
-      ‘residuals.MArrayLM2’
-    
-    The \usage entries for S3 methods should use the \method markup and not
-    their full name.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
-
-*   checking files in ‘vignettes’ ... NOTE
-    ```
-    The following directory looks like a leftover from 'knitr':
-      ‘figure’
-    Please remove from your package.
-    ```
-
-*   checking for unstated dependencies in vignettes ... NOTE
-    ```
-    'library' or 'require' calls not declared from:
-      ‘GSEABase’ ‘doParallel’
-    ```
-
-# VaSP
-
-<details>
-
-* Version: 1.18.0
-* GitHub: https://github.com/yuhuihui2011/VaSP
-* Source code: https://github.com/cran/VaSP
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 96
-
-Run `revdepcheck::revdep_details(, "VaSP")` for more info
-
-</details>
-
-## In both
-
-*   checking installed package size ... NOTE
-    ```
-      installed size is  7.2Mb
-      sub-directories of 1Mb or more:
-        doc       3.6Mb
-        extdata   3.5Mb
-    ```
-
-# Voyager
-
-<details>
-
-* Version: 1.8.1
-* GitHub: https://github.com/pachterlab/voyager
-* Source code: https://github.com/cran/Voyager
-* Date/Publication: 2024-11-01
-* Number of recursive dependencies: 235
-
-Run `revdepcheck::revdep_details(, "Voyager")` for more info
-
-</details>
+     ```
+     File ‘Harman/libs/Harman.so’:
+       Found ‘_ZSt4cerr’, possibly from ‘std::cerr’ (C++)
+         Object: ‘Harman.o’
+       Found ‘rand’, possibly from ‘rand’ (C)
+         Object: ‘Harman.o’
+       Found ‘srand’, possibly from ‘srand’ (C)
+         Object: ‘Harman.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘hgu95av2cdf’
+     ```
+
+# hermes (1.17.0)
+
+* GitHub: <https://github.com/insightsengineering/hermes>
+* Email: <mailto:daniel.sabanes_bove@rconis.com>
+
+Run `revdepcheck::revdep_details(, "hermes")` for more info
 
 ## In both
 
 *   checking tests ...
-    ```
-      Running ‘testthat.R’
-     ERROR
-    Running the tests in ‘tests/testthat.R’ failed.
-    Last 50 lines of output:
-      ══ Skipped tests (17) ══════════════════════════════════════════════════════════
-      • On CRAN (16): 'test-bivariate.R:130:5', 'test-bivariate.R:151:5',
-        'test-gstat.R:187:5', 'test-plot.R:356:5', 'test-plot.R:402:5',
-        'test-plot.R:439:5', 'test-plot.R:457:5', 'test-plot.R:471:5',
-        'test-plot.R:521:5', 'test-plot.R:599:5', 'test-plot.R:632:5',
-        'test-plot.R:654:5', 'test-plot.R:814:5', 'test-plot.R:849:5',
-    ...
-      • plot/plotcorrelogram-coldata-i.svg
-      • plot/plotcorrelogram-continuous-color-by.svg
-      • plot/plotcorrelogram-one-gene-c.svg
-      • plot/plotcorrelogram-one-gene-corr.svg
-      • plot/plotcorrelogram-specify-gene-and-coldata-i.svg
-      • plot/plotdimloadings-not-balanced.svg
-      • plot/with-subset-freqpoly.svg
-      • plot/with-subset.svg
-      Error: Test failures
-      Execution halted
-    ```
+     ```
+     ...
+       Expected `normalize(object)` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-pca.R:13:3'): calc_pca function works as expected for HermesData with another assay ──
+       Expected `normalize(object)` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-pca.R:22:3'): calc_pca function works for RangedHermesData with only 2 samples and cpm/rpkm/tpm/voom normalization ──
+       Expected `normalize(object, c("cpm", "rpkm", "tpm", "voom"))` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-pca.R:37:3'): calc_pca function fails as expected with wrong assay choice ──
+       Expected `normalize(object)` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-top_genes.R:14:3'): top_genes function works as expected for HermesData with another assay ──
+       Expected `normalize(object)` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-top_genes.R:29:3'): top_genes function fails as expected with wrong assay choice ──
+       Expected `normalize(hermes_data)` to run silently.
+       Actual noise: messages.
+       ── Failure ('test-top_genes.R:35:3'): top_genes function fails as expected with wrong summary function ──
+       Expected `normalize(hermes_data)` to run silently.
+       Actual noise: messages.
+       
+       [ FAIL 17 | WARN 5 | SKIP 15 | PASS 739 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  5.7Mb
-      sub-directories of 1Mb or more:
-        doc   4.9Mb
-    ```
+# hipathia (3.14.0)
+
+* Email: <mailto:marta.hidalgo@outlook.es>
+
+Run `revdepcheck::revdep_details(, "hipathia")` for more info
+
+## Newly fixed
+
+*   checking tests ...
+     ```
+     ...
+       [1] "try-error"
+       attr(,"condition")
+       <simpleError in download.file(url = URLencode(file$download), destfile = target_file,     quiet = quiet, mode = "wb"): cannot open URL 'https://zenodo.org/api/records/18268423/files/xref_hsa_v3.rda/content'>
+       [zen4R][ERROR] Error while downloading file 'xref_hsa_v3.rda' (size: 4.1 MiB): Error in download.file(url = URLencode(file$download), destfile = target_file,  : 
+         cannot open URL 'https://zenodo.org/api/records/18268423/files/xref_hsa_v3.rda/content'
+       
+       [zen4R][ERROR] File download failed!
+       Saving _problems/test-translate-matrix-8.R
+       [ FAIL 1 | WARN 3 | SKIP 0 | PASS 115 ]
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Error ('test-translate-matrix.R:8:1'): (code run outside of `test_that()`) ──
+       Error in `readChar(con, 5L, useBytes = TRUE)`: cannot open the connection
+       Backtrace:
+           ▆
+        1. └─hipathia:::translate_matrix(brca_data, "hsa") at test-translate-matrix.R:8:1
+        2.   └─hipathia:::load_xref(species) at hipathia/R/utils.R:129:5
+        3.     └─hipathia:::get_file(file) at hipathia/R/load.R:134:5
+        4.       └─base::load(file.path(filepath, file)) at hipathia/R/load.R:42:3
+        5.         └─base::readChar(con, 5L, useBytes = TRUE)
+       
+       [ FAIL 1 | WARN 3 | SKIP 0 | PASS 115 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     Quitting from hipathia-vignette.Rmd:239-242 [unnamed-chunk-7]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `readChar()`:
+     ! cannot open the connection
+     ---
+     Backtrace:
+         x
+      1. \-hipathia::translate_data(brca_data, "hsa")
+      2.   \-hipathia:::translate_matrix(mat, species) at hipathia/R/utils.R:103:5
+      3.     \-hipathia:::load_xref(species) at hipathia/R/utils.R:129:5
+      4.       \-hipathia:::get_file(file) at hipathia/R/load.R:134:5
+      5.         \-base::load(file.path(filepath, file)) at hipathia/R/load.R:42:3
+      6.           \-base::readChar(con, 5L, useBytes = TRUE)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'hipathia-vignette.Rmd' failed with diagnostics:
+     cannot open the connection
+     --- failed re-building ‘hipathia-vignette.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘hipathia-vignette.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     Running examples in ‘hipathia-Ex.R’ failed
+     The error most likely occurred in:
+     
+     > ### Name: get_go_names
+     > ### Title: Tranlates GO IDs to GO names
+     > ### Aliases: get_go_names
+     > 
+     > ### ** Examples
+     > 
+     > data(go_vals)
+     > get_go_names(rownames(go_vals), "hsa")
+     Error: lexical error: invalid char in json text.
+                                            <html>  <head><title>504 Gatewa
+                          (right here) ------^
+     Execution halted
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    .get_tx_df: no visible binding for global variable ‘cell_col’
-    .get_tx_df: no visible global function definition for ‘getTechTxFields’
-    .get_tx_df: no visible global function definition for
-      ‘gdalParquetAvailable’
-    .get_tx_df : <anonymous>: no visible global function definition for
-      ‘gdalParquetAvailable’
-    .get_tx_df : <anonymous>: no visible global function definition for
-      ‘rowGeometryNames’
-    .get_tx_df : <anonymous>: no visible global function definition for
-      ‘st_is_empty’
-    .get_tx_df : <anonymous>: no visible global function definition for
-      ‘readSelectTx’
-    .plot_var_sf: no visible binding for global variable ‘gene’
-    plotTxBin2D: no visible binding for global variable ‘X’
-    plotTxBin2D: no visible binding for global variable ‘Y’
-    Undefined global functions or variables:
-      X Y cell_col gdalParquetAvailable gene getTechTxFields readSelectTx
-      rowGeometryNames st_is_empty
-    ```
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:462-474)
+     summary_plot: no visible binding for global variable ‘nodes’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:462-474)
+     summary_plot: no visible binding for global variable ‘value’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:462-474)
+     summary_plot: no visible binding for global variable ‘UP’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:475)
+     summary_plot: no visible binding for global variable ‘name’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:478)
+     summary_plot: no visible binding for global variable ‘ratio.sigs’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:478)
+     summary_plot: no visible binding for global variable ‘ratio.UPs’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:478)
+     summary_plot: no visible binding for global variable ‘ratio.DOWNs’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:478)
+     summary_plot: no visible binding for global variable ‘variable’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:481-491)
+     summary_plot: no visible binding for global variable ‘name’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:481-491)
+     summary_plot: no visible binding for global variable ‘value’
+       (/scratch/henrik/revdep/matrixStats/checks/hipathia/new/hipathia.Rcheck/00_pkg_src/hipathia/R/devel.R:481-491)
+     Undefined global functions or variables:
+       DOWN DOWN.nodes DOWNs FDRp.value ID Not UP UP.nodes UPs direction
+       feature from functional logPV name nodes p.value ratio.DOWNs
+       ratio.UPs ratio.sigs statistic status to total type value variable
+     ```
 
-# vsclust
+# ICBioMark (0.1.4)
 
-<details>
+* Email: <mailto:cobrbradley@gmail.com>
+* GitHub mirror: <https://github.com/cran/ICBioMark>
 
-* Version: 1.8.0
-* GitHub: NA
-* Source code: https://github.com/cran/vsclust
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 162
+Run `revdepcheck::revdep_details(, "ICBioMark")` for more info
 
-Run `revdepcheck::revdep_details(, "vsclust")` for more info
+## In both
 
-</details>
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) get_p.Rd:29: Lost braces; missing escapes or markup?
+         29 | \item A numeric p_norm, giving the factor between p_{gs} and phi_{0gs} (see paper for details).
+            |                                                     ^
+     checkRd: (-1) get_p.Rd:29: Lost braces; missing escapes or markup?
+         29 | \item A numeric p_norm, giving the factor between p_{gs} and phi_{0gs} (see paper for details).
+            |                                                                  ^
+     ```
+
+# iNETgrate (1.12.0)
+
+* GitHub: <https://github.com/Bioconductor/BiocManager>
+* Email: <mailto:zare@u.washington.edu>
+
+Run `revdepcheck::revdep_details(, "iNETgrate")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     Backtrace:
+         x
+      1. \-Pigengene::get.enriched.pw(...)
+      2.   \-Pigengene::get.enriched.pw(...)
+      3.     \-clusterProfiler::enrichKEGG(...)
+      4.       \-clusterProfiler::append_kegg_category(res)
+      5.         \-clusterProfiler:::kegg_category_data()
+      6.           \-clusterProfiler:::get_cached_kegg_data("category")
+      7.             \-yulab.utils::download_yulab_file(...)
+      8.               \-yulab.utils::yulab_abort(...)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'iNETgrate_inference.Rnw' failed with diagnostics:
+     Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl); https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl)
+     --- failed re-building ‘iNETgrate_inference.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘iNETgrate_inference.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# iPath (1.20.0)
+
+* GitHub: <https://github.com/suke18/iPath>
+* Email: <mailto:kenong.su@emory.edu>
+
+Run `revdepcheck::revdep_details(, "iPath")` for more info
+
+## In both
+
+*   checking whether package ‘iPath’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       SystemRequirements specified C++11: support has been removed
+     See ‘/scratch/henrik/revdep/matrixStats/checks/iPath/new/iPath.Rcheck/00install.out’ for details.
+     ```
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     water_fall: no visible binding for global variable ‘value’
+       (/scratch/henrik/revdep/matrixStats/checks/iPath/new/iPath.Rcheck/00_pkg_src/iPath/R/iES_plots.R:34-39)
+     water_fall: no visible binding for global variable ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/iPath/new/iPath.Rcheck/00_pkg_src/iPath/R/iES_plots.R:34-39)
+     water_fall: no visible binding for global variable ‘value’
+       (/scratch/henrik/revdep/matrixStats/checks/iPath/new/iPath.Rcheck/00_pkg_src/iPath/R/iES_plots.R:41-45)
+     water_fall: no visible binding for global variable ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/iPath/new/iPath.Rcheck/00_pkg_src/iPath/R/iES_plots.R:41-45)
+     Undefined global functions or variables:
+       type value
+     ```
+
+# irace (4.5.1)
+
+* GitHub: <https://github.com/MLopez-Ibanez/irace>
+* Email: <mailto:manuel.lopez-ibanez@manchester.ac.uk>
+* GitHub mirror: <https://github.com/cran/irace>
+
+Run `revdepcheck::revdep_details(, "irace")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘irace-package.Rnw’ using knitr
+     Error: processing vignette 'irace-package.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'irace-package.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `relsize.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.78 \usepackage
+                     {fancyvrb}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘irace-package.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘irace-package.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid238731: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid238731.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid238731: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid238731.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid238731.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     ```
+
+*   checking for detritus in the temp directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘ompi.dev3.34002’
+     ```
+
+# jmv (2.8.0)
+
+* GitHub: <https://github.com/jamovi/jmv>
+* Email: <mailto:jon@thon.cc>
+* GitHub mirror: <https://github.com/cran/jmv>
+
+Run `revdepcheck::revdep_details(, "jmv")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘BayesFactor’ ‘GGally’ ‘GPArotation’ ‘Hmisc’ ‘MASS’ ‘R6’ ‘ROCR’
+       ‘afex’ ‘car’ ‘dplyr’ ‘ggrepel’ ‘ggridges’ ‘lavaan’ ‘matrixStats’
+       ‘multcomp’ ‘mvnormtest’ ‘nnet’ ‘psych’ ‘vcd’ ‘vcdExtra’
+       All declared Imports should be used.
+     ```
+
+# lemur (1.12.0)
+
+* GitHub: <https://github.com/const-ae/lemur>
+* Email: <mailto:artjom31415@googlemail.com>
+
+Run `revdepcheck::revdep_details(, "lemur")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+       
+       
+       Quitting from Introduction.qmd:71-76 [install1]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       codetools
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       
+       
+       Quitting from Introduction.qmd:71-76 [install1]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       NULL
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       
+       Execution halted
+       WARN: Error encountered when rendering files
+       
+     Caused by error in `processx::run()`:
+     ! System command 'quarto' failed
+     --- failed re-building ‘Introduction.qmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘Introduction.qmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... WARNING
+     ```
+     Missing or unexported object: ‘BiocNeighbors::findAnnoy’
+     Unexported object imported by a ':::' call: ‘S4Vectors:::disableValidity’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     Documented arguments not in \usage in Rd file 'fold_left.Rd':
+       ‘x’ ‘FUN’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# LFDREmpiricalBayes (1.0)
+
+* Email: <mailto:ali_karimnezhad@yahoo.com>
+* GitHub mirror: <https://github.com/cran/LFDREmpiricalBayes>
+
+Run `revdepcheck::revdep_details(, "LFDREmpiricalBayes")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     log:
+       function(x, base)
+     log.likelihood1:
+       function(p0, ncp, stat)
+     
+     log:
+       function(x, base)
+     log.likelihood:
+       function(x, p0.hat, ncp.hat)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+# Linnorm (2.38.0)
+
+* Email: <mailto:shunyip@bu.edu>
+
+Run `revdepcheck::revdep_details(, "Linnorm")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘Linnorm_User_Manual.Rmd’ using rmarkdown
+     ! LaTeX Error: No counter 'none' defined.
+     
+     Error: processing vignette 'Linnorm_User_Manual.Rmd' failed with diagnostics:
+     LaTeX failed to compile /scratch/henrik/revdep/matrixStats/checks/Linnorm/new/Linnorm.Rcheck/vign_test/Linnorm/vignettes/Linnorm_User_Manual.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See Linnorm_User_Manual.log for more info.
+     --- failed re-building ‘Linnorm_User_Manual.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘Linnorm_User_Manual.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+     checkRd: (-1) Linnorm.HVar.Rd:48: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:49: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:54: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:55: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:56: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:57: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.HVar.Rd:58: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.PCA.Rd:56: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.PCA.Rd:57: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.PCA.Rd:58: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.PCA.Rd:59: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.Rd:70: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.Rd:71: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:38: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:39: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:40: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:41: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:42: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:43: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:48: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.limma.Rd:49: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.tSNE.Rd:50: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.tSNE.Rd:51: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.tSNE.Rd:52: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) Linnorm.tSNE.Rd:53: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# M3Drop (1.40.0)
+
+* GitHub: <https://github.com/tallulandrews/M3Drop>
+* Email: <mailto:tallulandrews@gmail.com>
+
+Run `revdepcheck::revdep_details(, "M3Drop")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘scater’
+       All declared Imports should be used.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     M3DropConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/basics.R:28)
+     M3DropConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/basics.R:29)
+     M3DropConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/basics.R:30)
+     M3DropConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/basics.R:34)
+     M3DropConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/basics.R:36)
+     NBumiConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/NB_UMI.R:534)
+     NBumiConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/NB_UMI.R:535)
+     NBumiConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/NB_UMI.R:537)
+     NBumiConvertData: no visible global function definition for ‘assays’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/NB_UMI.R:539)
+     bg__filter_cells: no visible binding for global variable ‘x’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/Normalization.R:37)
+     bg__get_extreme_residuals: no visible binding for global variable ‘x’
+       (/scratch/henrik/revdep/matrixStats/checks/M3Drop/new/M3Drop.Rcheck/00_pkg_src/M3Drop/R/Extremes.R:154)
+     Undefined global functions or variables:
+       assays x
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     prepare_Rd: NBumi_FSOther.Rd:8-10: Dropping empty section \usage
+     prepare_Rd: NBumi_TradDE.Rd:7-8: Dropping empty section \usage
+     ```
+
+# maEndToEnd (2.34.0)
+
+* Email: <mailto:steffi.reisenauer@tum.de>
+
+Run `revdepcheck::revdep_details(, "maEndToEnd")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     Error in `handle_data()`:
+     ! An unknown option was passed in to libcurl
+     ---
+     Backtrace:
+         ▆
+      1. ├─ArrayExpress::getAE("E-MTAB-2967", path = raw_data_dir, type = "raw")
+      2. │ └─ArrayExpress:::get_request(httpURL)
+      3. │   └─httr::GET(qr)
+      4. │     └─httr:::request_perform(req, hu$handle$handle)
+      5. │       ├─httr:::request_fetch(req$output, req$url, handle)
+      6. │       └─httr:::request_fetch.write_memory(req$output, req$url, handle)
+      7. │         └─curl::curl_fetch_memory(url, handle = handle)
+      8. │           └─curl::handle_data(handle)
+      9. └─curl:::raise_libcurl_error(48L, "An unknown option was passed in to libcurl")
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'MA-Workflow.Rmd' failed with diagnostics:
+     An unknown option was passed in to libcurl
+     --- failed re-building ‘MA-Workflow.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘MA-Workflow.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking DESCRIPTION meta-information ... WARNING
+     ```
+     Invalid license file pointers: LICENSE
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENCE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘AnnotationDbi’
+     ```
+
+# magpie (1.14.0)
+
+* GitHub: <https://github.com/dxd429/magpie>
+* Email: <mailto:dxd429@case.edu>
+
+Run `revdepcheck::revdep_details(, "magpie")` for more info
 
 ## In both
 
 *   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'estimClustNum.Rd':
-    estimClustNum
-      Code: function(dat, maxClust = 25, scaling = "standardize", cores =
-                     1)
-      Docs: function(dat, maxClust = 25, cores = 1)
-      Argument names in code not in docs:
-        scaling
-      Mismatches in argument names:
-        Position: 3 Code: scaling Docs: cores
-    
-    ...
-    runClustWrapper
-      Code: function(dat, NClust, proteins = NULL, VSClust = TRUE, scaling
-                     = "standardize", cores, verbose = FALSE)
-      Docs: function(dat, NClust, proteins = NULL, VSClust = TRUE, cores,
-                     verbose = FALSE)
-      Argument names in code not in docs:
-        scaling
-      Mismatches in argument names:
-        Position: 5 Code: scaling Docs: cores
-        Position: 6 Code: cores Docs: verbose
-    ```
+     ```
+     Codoc mismatches from Rd file 'powerEval.Rd':
+     powerEval
+       Code: function(Input.file, IP.file, BamDir, annoDir, variable,
+                      bam_factor, nsim = 10, N.reps = c(2, 3, 5),
+                      depth_factor = c(1, 2, 5), thres = c(0.01, 0.05, 0.1,
+                      0.2), dmrProp = NULL, Test_method = "TRESS")
+       Docs: function(Input.file, IP.file, BamDir, annoDir, variable,
+                      bam_factor, nsim = 10, N.reps = c(2, 3, 5),
+                      depth_factor = c(1, 2, 5), thres = c(0.01, 0.05, 0.1,
+                      0.2), Test_method = "TRESS")
+       Argument names in code not in docs:
+         dmrProp
+       Mismatches in argument names:
+         Position: 11 Code: dmrProp Docs: Test_method
+     ```
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is  8.5Mb
-      sub-directories of 1Mb or more:
-        doc    4.7Mb
-        libs   1.9Mb
-    ```
-
-*   checking top-level files ... NOTE
-    ```
-    File
-      LICENSE
-    is not mentioned in the DESCRIPTION file.
-    ```
-
-*   checking R code for possible problems ... NOTE
-    ```
-    runFuncEnrich: no visible global function definition for
-      ‘compareCluster’
-    runFuncEnrich: no visible global function definition for ‘new’
-    Undefined global functions or variables:
-      compareCluster new
-    Consider adding
-      importFrom("methods", "new")
-    to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
-    contains 'methods').
-    ```
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     log:
+       function(x, base)
+     log.lik_NB:
+       function(x, y, sx, sy, D, R, s, t)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    prepare_Rd: vsclust-package.Rd:29-31: Dropping empty section \seealso
-    prepare_Rd: vsclust-package.Rd:32-33: Dropping empty section \examples
-    ```
+     ```
+     checkRd: (-1) QuickPower.Rd:28: Lost braces
+         28 | {GSE46705: }{Human HeLa cell line: Two replicates of wild type (WT) and two replicates of knockdown (KD) of complex METTL3.}\cr
+            |             ^
+     checkRd: (-1) QuickPower.Rd:29: Lost braces; missing escapes or markup?
+         29 | {GSE55575: }{Mouse embryonic fibroblasts: Two replicates of wild type (WT) and four replicates of knockdown (KD) of WTAP.}\cr
+            | ^
+     checkRd: (-1) QuickPower.Rd:29: Lost braces
+         29 | {GSE55575: }{Mouse embryonic fibroblasts: Two replicates of wild type (WT) and four replicates of knockdown (KD) of WTAP.}\cr
+            |             ^
+     checkRd: (-1) QuickPower.Rd:30: Lost braces; missing escapes or markup?
+         30 | {GSE115105: }{Two sample types from WT and YTHDF1 KO mice. Each type has two replicates.}\cr
+            | ^
+     checkRd: (-1) QuickPower.Rd:30: Lost braces
+         30 | {GSE115105: }{Two sample types from WT and YTHDF1 KO mice. Each type has two replicates.}\cr
+            |              ^
+     checkRd: (-1) QuickPower.Rd:31: Lost braces; missing escapes or markup?
+         31 | {GSE94613: }{Human leukemia cell line: Four replicates of wild type (WT) and eight replicates of knockdown (KD) of complex METTL3.}
+            | ^
+     checkRd: (-1) QuickPower.Rd:31: Lost braces
+         31 | {GSE94613: }{Human leukemia cell line: Four replicates of wild type (WT) and eight replicates of knockdown (KD) of complex METTL3.}
+            |             ^
+     ```
 
-# wateRmelon
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘htmltools’
+     ```
 
-<details>
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘test_TRESS.xlsx’ ‘test_strata_TRESS.xlsx’
+     ```
 
-* Version: 2.12.0
-* GitHub: NA
-* Source code: https://github.com/cran/wateRmelon
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 186
+# MEAL (1.43.0)
 
-Run `revdepcheck::revdep_details(, "wateRmelon")` for more info
+* Email: <mailto:xavier.escriba@isglobal.org>
 
-</details>
+Run `revdepcheck::revdep_details(, "MEAL")` for more info
+
+## In both
+
+*   checking tests ...
+     ```
+     ...
+       ── Failure ('test_15correlationMethExpr.R:22:3'): Check lineal correlation is working ──
+       Expected `nrow(results)` to equal 1.
+       Differences:
+       1/1 mismatches
+       [1] 0 - 1 == -1
+       ── Failure ('test_15correlationMethExpr.R:24:3'): Check lineal correlation is working ──
+       Expected `nrow(results)` to equal 1.
+       Differences:
+       1/1 mismatches
+       [1] 0 - 1 == -1
+       ── Failure ('test_15correlationMethExpr.R:26:3'): Check lineal correlation is working ──
+       Expected `nrow(results)` to equal 1.
+       Differences:
+       1/1 mismatches
+       [1] 0 - 1 == -1
+       ── Failure ('test_15correlationMethExpr.R:29:3'): Check lineal correlation is working ──
+       Expected `nrow(results)` to equal 1.
+       Differences:
+       1/1 mismatches
+       [1] 0 - 1 == -1
+       
+       [ FAIL 4 | WARN 11 | SKIP 0 | PASS 27 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     <error/rlang_error>
+     Error in `data.frame()`:
+     ! arguments imply differing number of rows: 0, 1
+     ---
+     Backtrace:
+         ▆
+      1. ├─base::plot(resAdj, rid = "DiffMean", type = "manhattan", highlight = targetRange)
+      2. └─MultiDataSet::plot(...)
+      3.   └─MultiDataSet (local) .local(x, y, ...)
+      4.     └─qqman::manhattan(...)
+      5.       └─base::data.frame(...)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'MEAL.Rmd' failed with diagnostics:
+     arguments imply differing number of rows: 0, 1
+     --- failed re-building ‘MEAL.Rmd’
+     
+     sh: line 1: 131260 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/hb/Rtmp3zZiCG/working_dir/RtmpxGUe7N/file1d4ee69dca1d9' 2>&1 < '/scratch/hb/Rtmp3zZiCG/working_dir/RtmpxGUe7N/file1d4ee11f1a10a'
+     --- re-building ‘caseExample.Rmd’ using rmarkdown
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/vign_test/MEAL/vignettes/caseExample_files/figure-html/Plot QQ 1-1.png" but not available.
+     SUMMARY: processing the following files failed:
+       ‘MEAL.Rmd’ ‘caseExample.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... WARNING
+     ```
+     '::' or ':::' import not declared from: 'sva'
+     ```
+
+*   checking Rd \usage sections ... WARNING
+     ```
+     Undocumented arguments in Rd file 'getProbeResults.Rd'
+       ‘robust’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     plotRegion: no visible global function definition for
+       ‘subsetByOverlaps’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/plotRegion.R:175)
+     plotRegion: no visible global function definition for
+       ‘subsetByOverlaps’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/plotRegion.R:196)
+     plotRegion: no visible global function definition for
+       ‘subsetByOverlaps’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/plotRegion.R:219)
+     plotRegion: no visible global function definition for ‘mcols<-’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/plotRegion.R:235)
+     plotRegion: no visible global function definition for
+       ‘subsetByOverlaps’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/plotRegion.R:238)
+     runRDA: no visible global function definition for ‘rowData’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/runRDA.R:68-70)
+     runSVA: no visible global function definition for ‘resid’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/runPipeline.R:162)
+     runSVA: no visible global function definition for ‘quantile’
+       (/scratch/henrik/revdep/matrixStats/checks/MEAL/new/MEAL.Rcheck/00_pkg_src/MEAL/R/runPipeline.R:170-171)
+     Undefined global functions or variables:
+       mcols<- quantile resid rowData subsetByOverlaps
+     Consider adding
+       importFrom("stats", "quantile", "resid")
+     to your NAMESPACE file.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘DiffMeanResults.csv’
+     ```
+
+# memes (1.22.0)
+
+* GitHub: <https://github.com/snystrom/memes>
+* Email: <mailto:nystromdev@gmail.com>
+
+Run `revdepcheck::revdep_details(, "memes")` for more info
 
 ## In both
 
 *   checking dependencies in R code ... WARNING
-    ```
-    '::' or ':::' import not declared from: ‘R.utils’
-    Packages in Depends field not imported from:
-      ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ ‘matrixStats’
-      ‘methylumi’
-      These packages need to be imported from (in the NAMESPACE file)
-      for when this namespace is loaded but not attached.
-    Unexported objects imported by ':::' calls:
-      ‘minfi:::.annoGet’ ‘minfi:::.availableAnnotation’
-      ‘minfi:::.isRGOrStop’
-      See the note in ?`:::` about the use of this operator.
-    ```
+     ```
+     Missing or unexported objects:
+       ‘plyranges::mutate’ ‘plyranges::select’
+     ```
 
-*   checking Rd metadata ... WARNING
-    ```
-    Rd files with duplicated alias 'NChannelSetToMethyLumiSet2':
-      ‘NChannelSetToMethyLumiSet2.Rd’ ‘wm_internal.Rd’
-    Rd files with duplicated alias 'fot':
-      ‘dot-getManifestString.Rd’ ‘got.Rd’
-    Rd files with duplicated alias 'got':
-      ‘dot-getManifestString.Rd’ ‘got.Rd’
-    ```
+*   checking S3 generic/method consistency ... WARNING
+     ```
+     ...
+       function(x, ...)
+     motif_input.data.frame:
+       function(input, path)
+     
+     sequence_input:
+       function(x)
+     sequence_input.DNAStringSet:
+       function(input)
+     
+     sequence_input:
+       function(x)
+     sequence_input.character:
+       function(input)
+     
+     sequence_input:
+       function(x)
+     sequence_input.BStringSet:
+       function(input)
+     
+     sequence_input:
+       function(x)
+     sequence_input.AAStringSet:
+       function(input)
+     See section ‘Generic functions and methods’ in the ‘Writing R
+     Extensions’ manual.
+     ```
 
-*   checking for missing documentation entries ... WARNING
-    ```
-    Undocumented data sets:
-      ‘ageCoefs’ ‘epicV2.controls’ ‘sex_coef’
-    Undocumented S4 methods:
-      generic 'adjustedDasen' and siglist 'MethyLumiSet'
-      generic 'adjustedDasen' and siglist 'MethylSet'
-      generic 'adjustedDasen' and siglist 'RGChannelSet'
-    All user-level objects in a package (including S4 classes and methods)
-    should have documentation entries.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) runTomTom.Rd:51: Lost braces; missing escapes or markup?
+         51 | \item{...}{additional flags passed to tomtom using {cmdfun} formating (see table below for details)}
+            |                                                    ^
+     ```
 
-*   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'readEPIC.Rd':
-    readEPIC
-      Code: function(idatPath, barcodes = NULL, pdat = NULL, parallel = F,
-                     n = T, oob = F, force = F, two = TRUE, ...)
-      Docs: function(idatPath, barcodes = NULL, pdat = NULL, parallel = F,
-                     n = T, oob = F, force = F, ...)
-      Argument names in code not in docs:
-        two
-      Mismatches in argument names:
-        Position: 8 Code: two Docs: ...
-    ```
+# metabCombiner (1.24.0)
 
-*   checking Rd \usage sections ... WARNING
-    ```
-    Undocumented arguments in Rd file 'canno.Rd'
-      ‘name’
-    
-    Undocumented arguments in Rd file 'dot-createAnnotation.Rd'
-      ‘object’
-    
-    Documented arguments not in \usage in Rd file 'dot-getManifestString.Rd':
-      ‘x’ ‘obj’ ‘fd’ ‘rn’
-    
-    Undocumented arguments in Rd file 'epicv2clean.default.Rd'
-    ...
-    Undocumented arguments in Rd file 'readPepo.Rd'
-      ‘oob’
-    Documented arguments not in \usage in Rd file 'readPepo.Rd':
-      ‘keep’
-    
-    Functions with \usage entries need to have the appropriate \alias
-    entries, and all their arguments documented.
-    The \usage entries must correspond to syntactically valid R code.
-    See chapter ‘Writing R documentation files’ in the ‘Writing R
-    Extensions’ manual.
-    ```
+* Email: <mailto:hhabra1@gmail.com>
 
-*   checking package dependencies ... NOTE
-    ```
-    Depends: includes the non-default packages:
-      'Biobase', 'limma', 'matrixStats', 'methylumi', 'lumi', 'ROC',
-      'IlluminaHumanMethylation450kanno.ilmn12.hg19', 'illuminaio'
-    Adding so many packages to the search path is excessive and importing
-    selectively is preferable.
-    ```
+Run `revdepcheck::revdep_details(, "metabCombiner")` for more info
 
-*   checking DESCRIPTION meta-information ... NOTE
-    ```
-    Package listed in more than one of Depends, Imports, Suggests, Enhances:
-      ‘Biobase’
-    A package should be listed in only one of these fields.
-    ```
+## In both
 
 *   checking R code for possible problems ... NOTE
-    ```
-    readPepo: warning in dir(idatdir, patt = "idat"): partial argument
-      match of 'patt' to 'pattern'
-    .adjusted_normalizeFunnorm450k : unbiased_normalizeQuantiles: no
-      visible global function definition for ‘colQuantiles’
-    .adjusted_normalizeFunnorm450k: no visible global function definition
-      for ‘getMeth’
-    .adjusted_normalizeFunnorm450k: no visible global function definition
-      for ‘getUnmeth’
-    .adjusted_normalizeFunnorm450k: no visible global function definition
-      for ‘assay<-’
-    ...
-      getNBeads getOOB getProbeInfo getProbeType getRed getSex getSnpBeta
-      getUnmeth head hm27.controls hm27.ordering hm450.controls
-      hm450.ordering intensitiesByChannel letterFrequency mapToGenome
-      mclapply metadata methylated methylated<- methylumiR n.sd
-      oligonucleotideFrequency preprocessNoob preprocessRaw preprocessSWAN
-      probeAnnotationsCategory projectName pvals rowMeans2 seqnames
-      sex_coef subsetByLoci unmethylated unmethylated<- warn
-    Consider adding
-      importFrom("utils", "head")
-    to your NAMESPACE file.
-    ```
+     ```
+     form_idtable: no visible binding for global variable ‘id’
+       (/scratch/henrik/revdep/matrixStats/checks/metabCombiner/new/metabCombiner.Rcheck/00_pkg_src/metabCombiner/R/evaluateParams.R:37)
+     Undefined global functions or variables:
+       id
+     ```
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) combo.Rd:24: Lost braces; missing escapes or markup?
-        24 | and \code{phenoData} are joined on \code{sampleName} .  \code{featureData}  and {annotation} are taken from
-           |                                                                                 ^
-    ```
+     ```
+     checkRd: (-1) combineData.Rd:22: Lost braces
+         22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
+            |                          ^
+     checkRd: (-1) combineData.Rd:22: Lost braces
+         22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
+            |                                ^
+     checkRd: (-1) combineData.Rd:22: Lost braces
+         22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
+            |                                                          ^
+     checkRd: (-1) combineData.Rd:22: Lost braces
+         22 | (quasi)merge of the /code{/link{combinedTable}} and /code{/link{featData}}
+            |                                                                ^
+     ```
+
+# MetabolicSurv (1.1.2)
+
+* GitHub: <https://github.com/OlajumokeEvangelina/MetabolicSurv>
+* Email: <mailto:olajumoke.owokotomo@uhasselt.be>
+* GitHub mirror: <https://github.com/cran/MetabolicSurv>
+
+Run `revdepcheck::revdep_details(, "MetabolicSurv")` for more info
+
+## In both
+
+*   checking whether package ‘MetabolicSurv’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘rms::cluster’ by ‘survival::cluster’ when loading ‘MetabolicSurv’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/MetabolicSurv/new/MetabolicSurv.Rcheck/00install.out’ for details.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) CVLasoelacox.Rd:68-69: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:70-71: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:72: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:73: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:74-76: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:77-79: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:80-81: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:82-85: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) CVLasoelacox.Rd:86-87: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# metagenomeSeq (1.56.0)
+
+* GitHub: <https://github.com/nosson/metagenomeSeq>
+* Email: <mailto:josephpaulson@gmail.com>
+
+Run `revdepcheck::revdep_details(, "metagenomeSeq")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘fitTimeSeries.Rnw’
+     
+     --- re-building ‘metagenomeSeq.Rnw’ using knitr
+     Error: processing vignette 'metagenomeSeq.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'metagenomeSeq.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `cite.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.59 \geometry
+                   {hmargin=2.5cm, vmargin=2.5cm}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘metagenomeSeq.Rnw’
+     
+     SUMMARY: processing the following files failed:
+       ‘fitTimeSeries.Rnw’ ‘metagenomeSeq.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# methrix (1.28.0)
+
+* GitHub: <https://github.com/CompEpigen/methrix>
+* Email: <mailto:anand_mt@hotmail.com>
+
+Run `revdepcheck::revdep_details(, "methrix")` for more info
+
+## Newly fixed
+
+*   checking re-building of vignette outputs ...sh: line 1: 144829 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methrix/old/methrix.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/RtmpjOe6NN/file1eaba32cf5c2f'
+     ```
+      ERROR
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘methrix.Rmd’ using rmarkdown
+     ```
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     get_region_summary: no visible binding for global variable ‘..keep’
+       (/scratch/henrik/revdep/matrixStats/checks/methrix/new/methrix.Rcheck/00_pkg_src/methrix/R/methrix_operations.R:149)
+     Undefined global functions or variables:
+       ..keep
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘temp’ ‘temp1’
+     ```
+
+# methylationArrayAnalysis (1.37.0)
+
+* Email: <mailto:jovana.maksimovic@petermac.org>
+
+Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     Error in `req_perform()`:
+     ! HTTP 504 Gateway Timeout.
+     ---
+     Backtrace:
+         ▆
+      1. └─DMRcate::DMR.plot(...)
+      2.   ├─base::suppressWarnings(...)
+      3.   │ └─base::withCallingHandlers(...)
+      4.   └─biomaRt::useEnsembl(...)
+      5.     └─biomaRt::useDataset(mart = mart, dataset = dataset, verbose = verbose)
+      6.       └─biomaRt:::checkDataset(dataset = dataset, mart = mart, useCache = useCache)
+      7.         └─biomaRt:::.listDatasets(mart, sort = FALSE, useCache = useCache)
+      8.           └─biomaRt:::bmRequest(...)
+      9.             └─httr2::req_perform(request)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'methylationArrayAnalysis.Rmd' failed with diagnostics:
+     HTTP 504 Gateway Timeout.
+     --- failed re-building ‘methylationArrayAnalysis.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘methylationArrayAnalysis.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking whether package ‘methylationArrayAnalysis’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import 'rmarkdown::pdf_document' by 'BiocStyle::pdf_document' when loading 'methylationArrayAnalysis'
+       Warning: replacing previous import 'rmarkdown::html_document' by 'BiocStyle::html_document' when loading 'methylationArrayAnalysis'
+       Warning: replacing previous import 'rmarkdown::md_document' by 'BiocStyle::md_document' when loading 'methylationArrayAnalysis'
+     See ‘/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘AnnotationHub’
+     ```
+
+# methylumi (2.60.0)
+
+* GitHub: <https://github.com/seandavi/methylumi>
+* Email: <mailto:seandavi@gmail.com>
+
+Run `revdepcheck::revdep_details(, "methylumi")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     Packages listed in more than one of Depends, Imports, Suggests, Enhances:
+       ‘Biobase’ ‘minfi’
+     A package should be listed in only one of these fields.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Packages in Depends field not imported from:
+       ‘FDb.InfiniumMethylation.hg19’ ‘ggplot2’ ‘methods’ ‘reshape2’
+       ‘scales’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ':::' call which should be '::': ‘lumi:::produceMethylationGEOSubmissionFile’
+       See the note in ?`:::` about the use of this operator.
+     Unexported objects imported by ':::' calls:
+       ‘Biobase:::unsafeSetSlot’ ‘genefilter:::.findCentralMap’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       variable ‘IlluminaHumanMethylation450kCOLORCHANNEL’
+       (/scratch/henrik/revdep/matrixStats/checks/methylumi/new/methylumi.Rcheck/00_pkg_src/methylumi/R/MethyLumiSet-class.R:280-281)
+     plotNAs,methylData: no visible binding for global variable ‘index’
+       (/scratch/henrik/revdep/matrixStats/checks/methylumi/new/methylumi.Rcheck/00_pkg_src/methylumi/R/MoreGenerics.R:72-76)
+     plotNAs,methylData: no visible binding for global variable ‘dropouts’
+       (/scratch/henrik/revdep/matrixStats/checks/methylumi/new/methylumi.Rcheck/00_pkg_src/methylumi/R/MoreGenerics.R:72-76)
+     plotProbeNAs,methylData: no visible binding for global variable ‘mu’
+       (/scratch/henrik/revdep/matrixStats/checks/methylumi/new/methylumi.Rcheck/00_pkg_src/methylumi/R/MoreGenerics.R:85-88)
+     plotProbeNAs,methylData: no visible binding for global variable ‘drops’
+       (/scratch/henrik/revdep/matrixStats/checks/methylumi/new/methylumi.Rcheck/00_pkg_src/methylumi/R/MoreGenerics.R:85-88)
+     Undefined global functions or variables:
+       ..density.. DFsToNChannelSet FDb.InfiniumMethylation.hg19
+       GenomicMethylSet GenomicRatioSet
+       IlluminaHumanMethylation27kCOLORCHANNEL
+       IlluminaHumanMethylation450kCOLORCHANNEL MethylSet RGChannelSet
+       addColorChannelInfo aes allele channel.probes coord_flip dropouts
+       drops facet_grid geom_histogram ggplot glob2rx hm27.controls
+       hm27.ordering hm450.controls hm450.ordering index intensity labs
+       log_trans melt mu position_identity scale_colour_manual
+       scale_fill_manual scale_shape_manual scale_x_continuous
+       scale_y_continuous scale_y_discrete subsetCommonProbes theme_bw value
+       variable
+     Consider adding
+       importFrom("utils", "glob2rx")
+     to your NAMESPACE file.
+     ```
+
+# microbiomeExplorer (1.24.0)
+
+* Email: <mailto:reederj1@gene.com>
+
+Run `revdepcheck::revdep_details(, "microbiomeExplorer")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) plotBeta.Rd:46: Lost braces
+         46 | \item{plotTitle}{Plot title. By default, becomes PCoA (code{dist.method}).}
+            |                                                            ^
+     ```
+
+# miloR (2.10.0)
+
+* GitHub: <https://github.com/MarioniLab/miloR>
+* Email: <mailto:michael.morgan@abdn.ac.uk>
+
+Run `revdepcheck::revdep_details(, "miloR")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported object imported by a ':::' call: ‘S4Vectors:::disableValidity’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     plotNhoodGroups: no visible binding for global variable ‘layout’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:321-323)
+     plotNhoodGroups: no visible binding for global variable ‘layout’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:322)
+     plotNhoodMA: no visible binding for global variable ‘logCPM’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:831-841)
+     plotNhoodMA: no visible binding for global variable ‘logFC’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:831-841)
+     plotNhoodMA: no visible binding for global variable ‘Sig’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:831-841)
+     plotNhoodSizeHist: no visible binding for global variable ‘nh_size’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/plotNhoods.R:51-53)
+     testNhoods: no visible global function definition for ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/testNhoods.R:339)
+     testNhoods: no visible global function definition for ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/testNhoods.R:368)
+     testNhoods: no visible global function definition for ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/miloR/new/miloR.Rcheck/00_pkg_src/miloR/R/testNhoods.R:395)
+     Undefined global functions or variables:
+       . Nhood NhoodGroup Sig SpatialFDR avg_expr cond feature is_signif
+       label layout logCPM logFC logFC_color logFC_rank nh_size size type
+       values weight y
+     Consider adding
+       importFrom("graphics", "layout")
+     to your NAMESPACE file.
+     ```
+
+# MinimumDistance (1.58.0)
+
+* Email: <mailto:rscharpf@jhu.edu>
+
+Run `revdepcheck::revdep_details(, "MinimumDistance")` for more info
+
+## In both
+
+*   checking whether package ‘MinimumDistance’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘ff::pattern’ by ‘grid::pattern’ when loading ‘MinimumDistance’
+       Warning: replacing previous import ‘BiocGenerics::data’ by ‘utils::data’ when loading ‘MinimumDistance’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for code/documentation mismatches ... WARNING
+     ```
+     Functions or methods with usage in Rd file 'coercion-methods.Rd' but not in code:
+       ‘as’
+     ```
+
+*   checking Rd \usage sections ... WARNING
+     ```
+     Objects in \usage without \alias in Rd file 'coercion-methods.Rd':
+       ‘as’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking contents of ‘data’ directory ... WARNING
+     ```
+     Output for data("trioSetListExample", package = "MinimumDistance"):
+       Warning: replacing previous import ‘ff::pattern’ by ‘grid::pattern’ when loading ‘MinimumDistance’
+       Warning: replacing previous import ‘BiocGenerics::data’ by ‘utils::data’ when loading ‘MinimumDistance’
+     ```
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘MatrixGenerics’
+       All declared Imports should be used.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     min:
+       function(..., na.rm)
+     min.width:
+       function(object)
+     
+     range:
+       function(..., na.rm)
+     range.index:
+       function(object)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     combineRanges: no visible global function definition for ‘RangedData’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:173-179)
+     getRefGene: no visible global function definition for ‘RangedData’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:156-160)
+     overlapsCentromere: no visible global function definition for
+       ‘RangedData’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:124-126)
+     pruneMD: no visible global function definition for ‘RangedDataCBS’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:418-423)
+     pruneTrioSet: no visible global function definition for
+       ‘RangedDataList’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/methods-TrioSet.R:476)
+     read.bsfiles2: no visible binding for global variable ‘read.bsfiles’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:1348)
+     read.bsfiles2: no visible binding for global variable ‘read.bsfiles’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/functions.R:1369)
+     GenomeAnnotatedDataFrameFrom,character: no visible global function
+       definition for ‘read.bsfiles’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/methods-AnnotatedDataFrame.R:25)
+     calculateMindist,list: no visible binding for global variable ‘elt’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/methods-list.R:8)
+     calculateMindist,list: no visible binding for global variable ‘elt’
+       (/scratch/henrik/revdep/matrixStats/checks/MinimumDistance/new/MinimumDistance.Rcheck/00_pkg_src/MinimumDistance/R/methods-list.R:11)
+     Undefined global functions or variables:
+       RangedData RangedDataCBS RangedDataList elt read.bsfiles
+     ```
+
+# miRecSurv (1.0.2)
+
+* Email: <mailto:dmorina@ub.edu>
+* GitHub mirror: <https://github.com/cran/miRecSurv>
+
+Run `revdepcheck::revdep_details(, "miRecSurv")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) sim.data.Rd:11: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:12: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:13: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:14: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:15: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:16: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:17: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:18: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:19: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:20: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:21: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:22: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:23: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:24: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:25: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:26: Lost braces in \enumerate; meant \describe ?
+     checkRd: (-1) sim.data.Rd:27: Lost braces in \enumerate; meant \describe ?
+     ```
+
+# mixOmics (6.38.0)
+
+* GitHub: <https://github.com/mixOmics-org/mixOmics>
+* Email: <mailto:kimanh@mixomics.org>
+
+Run `revdepcheck::revdep_details(, "mixOmics")` for more info
+
+## In both
+
+*   checking for portable file names ... NOTE
+     ```
+     ...
+       mixOmics/tests/testthat/_snaps/plotLoadings.mint.plsda/mint-plsda-loadings-ggplot2-specific-study.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-gene-names-and-plot-top-3-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-gene-names-and-plot-top-3-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-labels-and-label-sizes-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-cols-and-borders-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-cols-and-borders-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-gene-names-and-plot-top-3-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-gene-names-and-plot-top-3-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-labels-and-label-sizes-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-legend-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-legend-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-names-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-title-and-labels-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-title-and-labels-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-block-specific-with-contrib-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-block-specific-with-contrib-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-change-labels-and-label-sizes-graphics.svg
+     
+     Tarballs are only required to store paths of up to 100 bytes and cannot
+     store those of more than 256 bytes, with restrictions including to 100
+     bytes for the final component.
+     See section ‘Package structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     t.test:
+       function(x, ...)
+     t.test.process:
+       function(mat.error.rate, alpha, alternative)
+     
+     scale:
+       function(x, center, scale)
+     scale.function_old:
+       function(temp, scale)
+     
+     scale:
+       function(x, center, scale)
+     scale.function:
+       function(temp, scale)
+     
+     sort:
+       function(x, decreasing, ...)
+     sort.roc:
+       function(roc)
+     
+     Apparent methods for exported generics not registered:
+       perf.assess
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.mixo_splsda: no visible binding for global variable
+       ‘color’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.mixo_splsda: no visible binding for global variable
+       ‘group’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:231-235)
+     plotLoadings.pca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pca.R:111-119)
+     plotLoadings.rcc: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.rgcca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.sgcca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.sgccda: no visible binding for global variable
+       ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.sgccda: no visible binding for global variable ‘color’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.sgccda: no visible binding for global variable ‘group’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:231-235)
+     Undefined global functions or variables:
+       color group importance signif.threshold size.axis
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     S3 methods shown with full name in Rd file 'perf.assess.Rd':
+       ‘perf.assess’
+     
+     The \usage entries for S3 methods should use the \method markup and not
+     their full name.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# monocle (2.42.0)
+
+* Email: <mailto:coletrap@uw.edu>
+
+Run `revdepcheck::revdep_details(, "monocle")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘monocle-vignette.Rnw’ using knitr
+     Error: processing vignette 'monocle-vignette.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'monocle-vignette.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `nameref.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.128 \RequirePackage{nameref}[2012/07/28]
+                                               ^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘monocle-vignette.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘monocle-vignette.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘Rcpp’ ‘biocViews’
+       All declared Imports should be used.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     make_canonical: no visible global function definition for ‘nei’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:297)
+     make_canonical: no visible global function definition for ‘nei’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:298)
+     measure_diameter_path: no visible global function definition for ‘nei’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:470-481)
+     orderCells: no visible binding for '<<-' assignment to ‘next_node’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:1097)
+     plot_multiple_branches_pseudotime: no visible binding for global
+       variable ‘pseudocount’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/plotting.R:2740)
+     plot_multiple_branches_pseudotime: no visible binding for global
+       variable ‘Branch’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/plotting.R:2753)
+     project2MST: no visible global function definition for ‘nei’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:1605)
+     reverseEmbeddingCDS : <anonymous>: no visible global function
+       definition for ‘quantile’
+       (/scratch/henrik/revdep/matrixStats/checks/monocle/new/monocle.Rcheck/00_pkg_src/monocle/R/order_cells.R:1819)
+     Undefined global functions or variables:
+       Branch Size_Factor nei next_node pseudocount quantile
+       use_for_ordering
+     Consider adding
+       importFrom("stats", "quantile")
+     to your NAMESPACE file.
+     ```
+
+# MOSim (2.10.0)
+
+* GitHub: <https://github.com/ConesaLab/MOSim>
+* Email: <mailto:sotacam@gmail.com>
+
+Run `revdepcheck::revdep_details(, "MOSim")` for more info
+
+## In both
+
+*   checking whether package ‘MOSim’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘dplyr::count’ by ‘matrixStats::count’ when loading ‘MOSim’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00install.out’ for details.
+     ```
+
+*   checking examples ... WARNING
+     ```
+     Found the following significant warnings:
+     
+       Warning in .local(x, ...) : 'normalizeCounts' is deprecated.
+       Warning in .local(x, ...) : 'normalizeCounts' is deprecated.
+       Warning in .local(x, ...) : 'normalizeCounts' is deprecated.
+     Deprecated functions may be defunct as soon as of the next release of
+     R.
+     See ?Deprecated.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       global variable ‘cluster’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:318-321)
+     make_association_dataframe : keep_remaining: no visible binding for
+       global variable ‘Freq’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:318-321)
+     make_association_dataframe : keep_remaining2: no visible binding for
+       global variable ‘Freq.a’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:330-333)
+     make_association_dataframe : keep_remaining2: no visible binding for
+       global variable ‘Freq.ao’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:330-333)
+     make_association_dataframe : keep_remaining2: no visible binding for
+       global variable ‘cluster’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:330-333)
+     make_association_dataframe : keep_remaining2: no visible binding for
+       global variable ‘Freq’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:330-333)
+     make_association_dataframe: no visible binding for global variable
+       ‘Peak_ID’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:493-495)
+     make_association_dataframe: no visible binding for global variable
+       ‘Gene_ID’
+       (/scratch/henrik/revdep/matrixStats/checks/MOSim/new/MOSim.Rcheck/00_pkg_src/MOSim/R/sc_coexpression.R:493-495)
+     Undefined global functions or variables:
+       Freq Freq.a Freq.ao Gene_ID Peak_ID cluster
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) TF_human.Rd:12: Lost braces; missing escapes or markup?
+         12 |  @source {https://tflink.net/}
+            |          ^
+     checkRd: (-1) associationList.Rd:14: Lost braces; missing escapes or markup?
+         14 |  @source {Created in-house to serve as an example}
+            |          ^
+     checkRd: (-1) sc_mosim.Rd:94: Lost braces; missing escapes or markup?
+         94 | {https://tflink.net/}}
+            | ^
+     checkRd: (-1) scatac.Rd:14-15: Lost braces
+         14 |  @source {https://github.com/satijalab/seurat-data, we took 11 cells 
+            |          ^
+     checkRd: (-1) scrna.Rd:14-15: Lost braces
+         14 |  @source {https://github.com/satijalab/seurat-data, we took 11 cells 
+            |          ^
+     checkRd: (-1) scrna.Rd:23-28: Lost braces
+         23 |  for (cell_type in unique_cell_types) {
+            |                                       ^
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     'library' or 'require' call not declared from: ‘gridExtra’
+     ```
+
+# motifbreakR (2.28.0)
+
+* GitHub: <https://github.com/Simon-Coetzee/motifbreakR>
+* Email: <mailto:coetzee@uthscsa.edu>
+
+Run `revdepcheck::revdep_details(, "motifbreakR")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     biomartToGranges: no visible binding for global variable 'chr_name'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     biomartToGranges: no visible binding for global variable 'chrom_start'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     biomartToGranges: no visible binding for global variable 'chrom_end'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     biomartToGranges: no visible binding for global variable 'SNP_id'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     biomartToGranges: no visible binding for global variable 'REF'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     biomartToGranges: no visible binding for global variable 'ALT'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/locus.from.rsid.R:170-176)
+     calculatePvalue: no visible binding for global variable 'pValueRef'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/scoreMotif.R:810)
+     calculatePvalue: no visible binding for global variable 'pValueAlt'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/scoreMotif.R:810)
+     convertPeakFile: no visible binding for global variable 'chr'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/scoreMotif.R:1496-1502)
+     convertPeakFile: no visible binding for global variable 'name'
+       (/scratch/henrik/revdep/matrixStats/checks/motifbreakR/new/motifbreakR.Rcheck/00_pkg_src/motifbreakR/R/scoreMotif.R:1496-1502)
+     Undefined global functions or variables:
+       ALT REF SNP_id chr chr_name chrom_end chrom_start name pValueAlt
+       pValueRef
+     ```
+
+# msImpute (1.24.0)
+
+* GitHub: <https://github.com/DavisLaboratory/msImpute>
+* Email: <mailto:hediyehzadeh.s@wehi.edu.au>
+
+Run `revdepcheck::revdep_details(, "msImpute")` for more info
+
+## In both
+
+*   checking examples ... WARNING
+     ```
+     Found the following significant warnings:
+     
+       Warning in .local(x, ...) : 'modelGeneVar' is deprecated.
+       Warning in fitTrendVar(fm, fv, ...) : 'fitTrendVar' is deprecated.
+     Deprecated functions may be defunct as soon as of the next release of
+     R.
+     See ?Deprecated.
+     ```
+
+# msqrob2 (1.22.0)
+
+* GitHub: <https://github.com/statOmics/msqrob2>
+* Email: <mailto:lieven.clement@ugent.be>
+
+Run `revdepcheck::revdep_details(, "msqrob2")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/assess_normalisation-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_peptides-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_peptides_boxplot-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_proteins_boxplot-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_charge_state-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_identifications-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_mds_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_correlation_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/explore_model_matrix-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/volcanoplots-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-2.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-3.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/assess_logFC-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/plot_tpr_fdp-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/volcanoplots_with_groundtruth-1.png" but not available.
+     [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+     --- finished re-building ‘staesSpikein-spectronaut.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘staesSpikein-DIA-NN.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# MultiBD (1.0.2)
+
+* Email: <mailto:msuchard@ucla.edu>
+* GitHub mirror: <https://github.com/cran/MultiBD>
+
+Run `revdepcheck::revdep_details(, "MultiBD")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     Running 'texi2dvi' on 'SIRtrans.tex' failed.
+     LaTeX errors:
+     ! Font T1/pplx/m/n/12=pplr9e at 12.0pt not loadable: Metric (TFM) file not found.
+     <to be read again> 
+                        relax 
+     l.116 ...\familydefault\seriesdefault\shapedefault
+                                                       
+     ! LaTeX Error: File `bbm.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.75 \usepackage
+                     {amsmath}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘SIRtrans.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘SIRtrans.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# muscat (1.27.4)
+
+* GitHub: <https://github.com/HelenaLC/muscat>
+* Email: <mailto:helena@crowell.eu>
+
+Run `revdepcheck::revdep_details(, "muscat")` for more info
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     ...
+     
+         rowMedians
+     
+     The following objects are masked from ‘package:matrixStats’:
+     
+         anyMissing, rowMedians
+     
+     > 
+     > # prep. SCE for simulation
+     > ref <- prepSim(example_sce)
+     Argument `group_keep` unspecified; defaulting to retaining “ctrl”-group samples.
+     Filtering...
+     - 1157/1267 genes and 750/1556 cells retained.
+     - 2/5 subpopulations and 2/2 samples retained.
+     Estimating gene and cell parameters...
+     > 
+     > # simulate data
+     > (sim <- simData(ref, nc = 200,
+     +   p_dd = c(0.9, 0, 0.1, 0, 0, 0),
+     +   ng = 100, force = TRUE,
+     +   probs = list(NULL, NULL, c(1, 0))))
+     Error in names(x@listData) <- value : 
+       'names' attribute [2] must be the same length as the vector [1]
+     Calls: simData -> names<- -> names<-
+     Execution halted
+     ```
+
+*   checking tests ...
+     ```
+     ...
+         2. │ └─testthat:::quasi_capture(enquo(object), NULL, evaluate_promise)
+         3. │   ├─testthat (local) .capture(...)
+         4. │   │ ├─withr::with_output_sink(...)
+         5. │   │ │ └─base::force(code)
+         6. │   │ ├─base::withCallingHandlers(...)
+         7. │   │ └─base::withVisible(code)
+         8. │   └─rlang::eval_bare(quo_get_expr(.quo), quo_get_env(.quo))
+         9. └─muscat::simData(ref, ng = 100, force = TRUE)
+        10.   ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+        11.   └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+       ── Error ('test-simData.R:110:9'): Type genes & cluster phylogeny ──────────────
+       Error in `h(simpleError(msg, call))`: error in evaluating the argument 'x' in selecting a method for function 'rowData': 'names' attribute [2] must be the same length as the vector [1]
+       Backtrace:
+           ▆
+        1. ├─SummarizedExperiment::rowData(...) at test-simData.R:110:9
+        2. ├─muscat::simData(...)
+        3. │ ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+        4. │ └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+        5. └─base::.handleSimpleError(...)
+        6.   └─base (local) h(simpleError(msg, call))
+       
+       [ FAIL 8 | WARN 0 | SKIP 0 | PASS 524 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     
+     --- re-building ‘simulation.Rmd’ using rmarkdown
+     
+     Quitting from simulation.Rmd:136-143 [simData]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `names(x@listData) <- value`:
+     ! 'names' attribute [2] must be the same length as the vector [1]
+     ---
+     Backtrace:
+         ▆
+      1. └─muscat::simData(...)
+      2.   ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+      3.   └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'simulation.Rmd' failed with diagnostics:
+     'names' attribute [2] must be the same length as the vector [1]
+     --- failed re-building ‘simulation.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘simulation.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# muscData (1.28.0)
+
+* GitHub: <https://github.com/HelenaLC/muscData>
+* Email: <mailto:helena.crowell@uzh.ch>
+
+Run `revdepcheck::revdep_details(, "muscData")` for more info
+
+## In both
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented code objects:
+       ‘Crowell19_4vs4’
+     All user-level objects in a package should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Package in Depends field not imported from: ‘SingleCellExperiment’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+# mzipmed (1.4.0)
+
+* Email: <mailto:ams329@uab.edu>
+* GitHub mirror: <https://github.com/cran/mzipmed>
+
+Run `revdepcheck::revdep_details(, "mzipmed")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) mzipmed_data.Rd:22: Lost braces; missing escapes or markup?
+         22 | @source {Simulated to serve as an example}
+            |         ^
+     ```
+
+# NanoStringDiff (1.44.0)
+
+* Email: <mailto:tingting.zhai@uky.edu>,hong wang <hong.wang@uky.edu>
+
+Run `revdepcheck::revdep_details(, "NanoStringDiff")` for more info
+
+## In both
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented code objects:
+       ‘compute.baseSigma’ ‘est.dispersion’ ‘fun5’ ‘glmfit.OneGroup’
+       ‘glmfit.full’ ‘glmfit.reduce’ ‘rnegbinom’
+     All user-level objects in a package should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+         Vignettes contain introductory material; view with
+         'browseVignettes()'. To cite Bioconductor, see
+         'citation("Biobase")', and for packages 'citation("pkgname")'.
+     
+     Error: processing vignette 'NanoStringDiff.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'NanoStringDiff.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `sectsty.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.37 \sectionfont
+                      {\sffamily\bfseries\color{BiocBlue}\sectionrule{0pt}{0pt}{-...
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘NanoStringDiff.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘NanoStringDiff.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
 *   checking Rd contents ... NOTE
-    ```
-    Argument items with no description in Rd file 'read.manifest.Rd':
-      ‘file’
-    Argument items with no description in Rd file 'wm_internal.Rd':
-      ‘mats’ ‘chans’ ‘parallel’ ‘protocol.data’ ‘IDAT’ ‘force’
-    ```
+     ```
+     Auto-generated content requiring editing in Rd file 'NanoStringDiff-package.Rd':
+       \references: ‘This optional section can contain literature or other refere...’
+       \seealso: ‘Optional links to other man pages’
+       \examples: ‘\dontrun{      ## Optional simple examples of the most impor...’
+     ```
 
-# WaverideR
+*   checking installed files from ‘inst/doc’ ... NOTE
+     ```
+     The following files look like leftovers/mistakes:
+       ‘NanoStringDiff.log’
+     Please remove them from your package.
+     ```
 
-<details>
+# nestedcv (0.9.0)
 
-* Version: 0.3.2
-* GitHub: https://github.com/stratigraphy/WaverideR
-* Source code: https://github.com/cran/WaverideR
-* Date/Publication: 2023-09-06 15:40:02 UTC
-* Number of recursive dependencies: 164
+* GitHub: <https://github.com/myles-lewis/nestedcv>
+* Email: <mailto:myles.lewis@qmul.ac.uk>
+* GitHub mirror: <https://github.com/cran/nestedcv>
 
-Run `revdepcheck::revdep_details(, "WaverideR")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "nestedcv")` for more info
 
 ## In both
 
-*   checking whether package ‘WaverideR’ can be installed ... WARNING
-    ```
-    Found the following significant warnings:
-      Warning: no DISPLAY variable so Tk is not available
-    See ‘/c4/home/henrik/repositories/matrixStats/revdep/checks/WaverideR/new/WaverideR.Rcheck/00install.out’ for details.
-    ```
+*   checking Rd cross-references ... NOTE
+     ```
+     Unknown package ‘CORElearn’ in Rd xrefs
+     ```
+
+# nnSVG (1.18.0)
+
+* GitHub: <https://github.com/lmweber/nnSVG>
+* Email: <mailto:weberlm3@gmail.com>
+
+Run `revdepcheck::revdep_details(, "nnSVG")` for more info
+
+## In both
+
+*   checking examples ... WARNING
+     ```
+     Found the following significant warnings:
+     
+       Warning in .local(x, ...) : 'normalizeCounts' is deprecated.
+       Warning in .local(x, ...) : 'normalizeCounts' is deprecated.
+     Deprecated functions may be defunct as soon as of the next release of
+     R.
+     See ?Deprecated.
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# NormalyzerDE (1.32.0)
+
+* GitHub: <https://github.com/ComputationalProteomics/NormalyzerDE>
+* Email: <mailto:jakob.willforss@hotmail.com>
+
+Run `revdepcheck::revdep_details(, "NormalyzerDE")` for more info
+
+## In both
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘path’
+     ```
+
+# npRmpi (0.80-3)
+
+* GitHub: <https://github.com/JeffreyRacine/R-Package-np>
+* Email: <mailto:racinej@mcmaster.ca>
+* GitHub mirror: <https://github.com/cran/npRmpi>
+
+Run `revdepcheck::revdep_details(, "npRmpi")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... WARNING
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid635747.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid635747.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid635747: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid635747.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid635747.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     See section ‘Generic functions and methods’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking replacement functions ... WARNING
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid636379.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid636379.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid636379: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid636379.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid636379.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     The argument of a replacement function which corresponds to the right
+     hand side must be named ‘value’.
+     ```
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid639750.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid639750: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid639750.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid639750.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     All user-level objects in a package should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking for code/documentation mismatches ... WARNING
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid642148: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid642148.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid642148: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid642148.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     ```
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid633975.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid633975: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid633975.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid633975.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid634511: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid634511.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid634511: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid634511.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     ```
+
+*   checking foreign function calls ... NOTE
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid636986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid636986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid636986: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid636986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid636986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     See chapter ‘System and foreign language interfaces’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     ...
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid643038: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid643038.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid643038.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     The \usage entries for S3 methods should use the \method markup and not
+     their full name.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# numbat (1.5.2)
+
+* GitHub: <https://github.com/kharchenkolab/numbat>
+* Email: <mailto:tgaoteng@gmail.com>
+* GitHub mirror: <https://github.com/cran/numbat>
+
+Run `revdepcheck::revdep_details(, "numbat")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_Fitch” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_Fitch” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘R.utils’ ‘optparse’ ‘vcfR’
+       All declared Imports should be used.
+     ```
+
+# omicplotR (1.34.0)
+
+* Email: <mailto:dgiguer@uwo.ca>
+
+Run `revdepcheck::revdep_details(, "omicplotR")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Package in Depends field not imported from: ‘ALDEx2’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+# omicsPrint (1.34.0)
+
+* Email: <mailto:davycats.dc@gmail.com>
+
+Run `revdepcheck::revdep_details(, "omicsPrint")` for more info
+
+## In both
+
+*   checking LazyData ... WARNING
+     ```
+       LazyData DB of 7.3 MB without LazyDataCompression set
+       See §1.1.6 of 'Writing R Extensions'
+     ```
+
+# OncoBayes2 (0.10-0)
+
+* GitHub: <https://github.com/Novartis/OncoBayes2>
+* Email: <mailto:sebastian.weber@novartis.com>
+* GitHub mirror: <https://github.com/cran/OncoBayes2>
+
+Run `revdepcheck::revdep_details(, "OncoBayes2")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+# OUTRIDER (1.32.0)
+
+* GitHub: <https://github.com/gagneurlab/OUTRIDER>
+* Email: <mailto:mertes@in.tum.de>
+
+Run `revdepcheck::revdep_details(, "OUTRIDER")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     The magick package is required to crop "figure/visualization2-1.png" but not available.
+     The magick package is required to crop "figure/visualization3-1.png" but not available.
+     The magick package is required to crop "figure/visualization4-1.png" but not available.
+     The magick package is required to crop "figure/visualizationSigLevels-1.png" but not available.
+     Error: processing vignette 'OUTRIDER.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'OUTRIDER.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `tocbibind.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.45 ^^M
+             
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘OUTRIDER.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘OUTRIDER.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License components which are templates and need '+ file LICENSE':
+       MIT
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported object imported by a ':::' call: 'ggbio:::.buildFacetsFromArgs'
+       See the note in ?`:::` about the use of this operator.
+     There are ::: calls to the package's namespace in its code. A package
+       almost never needs to use ::: for its own objects:
+       'checkOutriderDataSet'
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     estimateBestQ: no visible binding for global variable ‘oht’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-estimateBestQ.R:127)
+     estimateBestQ: no visible binding for global variable ‘oht’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-estimateBestQ.R:128)
+     estimateBestQ: no visible binding for global variable ‘oht’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-estimateBestQ.R:129)
+     plotEncDimSearch.OUTRIDER: no visible binding for global variable ‘oht’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-plot.R:1252)
+     plotEncDimSearch.OUTRIDER: no visible binding for global variable
+       ‘singular_values’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-plot.R:1254-1263)
+     plotEncDimSearch,OutriderDataSet: no visible binding for global
+       variable ‘oht’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-plot.R:1252)
+     plotEncDimSearch,OutriderDataSet: no visible binding for global
+       variable ‘singular_values’
+       (/scratch/henrik/revdep/matrixStats/checks/OUTRIDER/new/OUTRIDER.Rcheck/00_pkg_src/OUTRIDER/R/method-plot.R:1254-1263)
+     Undefined global functions or variables:
+       oht singular_values
+     ```
+
+# pandaR (1.46.0)
+
+* Email: <mailto:paulson.joseph@gene.com>, Dan Schlauch <dschlauch@genospace.com>
+
+Run `revdepcheck::revdep_details(, "pandaR")` for more info
+
+## In both
+
+*   checking package subdirectories ... WARNING
+     ```
+     Invalid citation information in ‘inst/CITATION’:
+       Error in tools:::.parse_CITATION_file(file, meta$Encoding): non-ASCII input in a CITATION file without a declared encoding
+     ```
+
+*   checking LazyData ... WARNING
+     ```
+       LazyData DB of 9.0 MB without LazyDataCompression set
+       See §1.1.6 of 'Writing R Extensions'
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     S3 methods shown with full name in Rd file 'summary.panda.Rd':
+       ‘summary.panda’
+     
+     The \usage entries for S3 methods should use the \method markup and not
+     their full name.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# PathoStat (1.40.0)
+
+* GitHub: <https://github.com/mani2012/PathoStat>
+* Email: <mailto:manimaran_1975@hotmail.com>
+
+Run `revdepcheck::revdep_details(, "PathoStat")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘ComplexHeatmap’ ‘RColorBrewer’
+       All declared Imports should be used.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘pstat_data.rda’
+     ```
+
+# PDATK (1.22.0)
+
+* GitHub: <https://github.com/bhklab/PDATK>
+* Email: <mailto:benjamin.haibe.kains@utoronto.ca>
+
+Run `revdepcheck::revdep_details(, "PDATK")` for more info
+
+## In both
+
+*   checking whether package ‘PDATK’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘survival::brier’ by ‘verification::brier’ when loading ‘PDATK’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00install.out’ for details.
+     ```
+
+*   checking Rd cross-references ... WARNING
+     ```
+     Missing link(s) in Rd file 'rankFeatures-MultiAssayExperiment-method.Rd':
+       ‘[dplyr:ranking]{dplyr::dense_rank}’
+     
+     See section 'Cross-references' in the 'Writing R Extensions' manual.
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       variable ‘feature_score’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-rankFeatures.R:163-166)
+     rankFeatures,MultiAssayExperiment: no visible binding for global
+       variable ‘feature_rank’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-rankFeatures.R:168)
+     trainModel,ConsensusMetaclusteringModel: no visible global function
+       definition for ‘pdf’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-trainModel.R:410)
+     trainModel,ConsensusMetaclusteringModel: no visible global function
+       definition for ‘dev.off’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-trainModel.R:418)
+     trainModel,NCSModel: no visible binding for global variable
+       ‘ingroup_proportion’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-trainModel.R:457-461)
+     trainModel,NCSModel: no visible binding for global variable
+       ‘cor_threshold’
+       (/scratch/henrik/revdep/matrixStats/checks/PDATK/new/PDATK.Rcheck/00_pkg_src/PDATK/R/methods-trainModel.R:457-461)
+     Undefined global functions or variables:
+       .error assay_K assay_cohort centroid_K centroid_cohort cluster_label
+       comparison cor_threshold dev.off feature feature_rank feature_score
+       funContext ingroup_proportion legend metric missignAssays pdf tmp
+     Consider adding
+       importFrom("grDevices", "dev.off", "pdf")
+       importFrom("graphics", "legend")
+     to your NAMESPACE file.
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     Documented arguments not in \usage in Rd file 'dot-randomSampleIndex.Rd':
+       ‘numSamples’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# penppml (0.2.4)
+
+* GitHub: <https://github.com/tomzylkin/penppml>
+* Email: <mailto:joaocruz@iseg.ulisboa.pt>
+* GitHub mirror: <https://github.com/cran/penppml>
+
+Run `revdepcheck::revdep_details(, "penppml")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘fixest’
+       All declared Imports should be used.
+     ```
+
+# PepsNMR (1.32.0)
+
+* GitHub: <https://github.com/ManonMartin/PepsNMR>
+* Email: <mailto:manon.martin@uclouvain.be>
+
+Run `revdepcheck::revdep_details(, "PepsNMR")` for more info
+
+## In both
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) anchor_points_grey.Rd:9: Lost braces
-         9 | Zeeden et al., (2013) and anchored to the code{\link{astrosignal_example}} \cr
-           |                                               ^
-    checkRd: (-1) retrack_wt_MC.Rd:206: Lost braces
-       206 | be off in certain intervals. the link[WaverideR]{retrack_wt_MC} mitigates
-           |                                                 ^
-    checkRd: (-1) retrack_wt_MC.Rd:40: Lost braces
-        40 | link[WaverideR]{analyze_wavelet} wavelet function
-           |                ^
-    checkRd: (-1) retrack_wt_MC.Rd:41: Lost braces
-        41 | To create a list use the link[base]{list} function}
-           |                                    ^
-    checkRd: (-1) retrack_wt_MC.Rd:44: Lost braces
-        44 | To create the matrix use the link[base]{cbind} function and only add the
-           |                                        ^
-    ```
+     ```
+     checkRd: (-1) Normalization.Rd:47: Escaped LaTeX specials: \&
+     ```
 
-# winputall
+# phosphonormalizer (1.38.0)
 
-<details>
+* Email: <mailto:sohrab.saraei@blueprintgenetics.com>
 
-* Version: 1.0.1
-* GitHub: NA
-* Source code: https://github.com/cran/winputall
-* Date/Publication: 2024-06-07 14:40:02 UTC
-* Number of recursive dependencies: 102
-
-Run `revdepcheck::revdep_details(, "winputall")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "phosphonormalizer")` for more info
 
 ## In both
 
-*   checking installed package size ... NOTE
-    ```
-      installed size is 103.2Mb
-      sub-directories of 1Mb or more:
-        libs  102.8Mb
-    ```
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     
+     --- re-building ‘phosphonormalizer.Rnw’ using Sweave
+     The number of peptides in the intersect is: 54
+     1 plots generated. Browse through them.
+     Error: processing vignette 'phosphonormalizer.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'phosphonormalizer.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `cite.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.7 \usepackage
+                    {graphicx}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘phosphonormalizer.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘phosphonormalizer.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-*   checking for GNU extensions in Makefiles ... NOTE
-    ```
-    GNU make is a SystemRequirements.
-    ```
+# Pigengene (1.40.0)
 
-# WQM
+* Email: <mailto:zare@u.washington.edu>
 
-<details>
-
-* Version: 0.1.4
-* GitHub: NA
-* Source code: https://github.com/cran/WQM
-* Date/Publication: 2024-10-11 08:00:18 UTC
-* Number of recursive dependencies: 81
-
-Run `revdepcheck::revdep_details(, "WQM")` for more info
-
-</details>
+Run `revdepcheck::revdep_details(, "Pigengene")` for more info
 
 ## In both
 
-*   checking package dependencies ... NOTE
-    ```
-    Package suggested but not available for checking: ‘wmtsa’
-    ```
+*   checking examples ... ERROR
+     ```
+     ...
+     >      library(org.Mm.eg.db)
+     >      g2 <- gene.mapping(ids=c("NM_170730", "NM_001013580"),
+     +         inputType="REFSEQ", inputDb=org.Mm.eg.db,
+     +         outputType=c("SYMBOL","ENTREZID"),
+     +         outputDb=list(org.Hs.eg.db,org.Mm.eg.db), verbose=1)
+     Mapping to:  org.Hs.eg.db-SYMBOL 
+     'select()' returned 1:1 mapping between keys and columns
+     Loading required package: biomaRt
+     Error in `req_perform()`:
+     ! Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl
+     Backtrace:
+          ▆
+       1. └─Pigengene::gene.mapping(...)
+       2.   └─Pigengene::gene.mapping(...) at Pigengene/R/gene.mapping.R:20:17
+       3.     └─Pigengene:::hu.mouse(verbose = verbose) at Pigengene/R/gene.mapping.R:83:9
+       4.       └─biomaRt::useMart(...) at Pigengene/R/hu.mouse.R:11:9
+       5.         └─biomaRt:::.useMart(...)
+       6.           └─biomaRt:::.listMarts(...)
+       7.             └─biomaRt:::bmRequest(...)
+       8.               └─httr2::req_perform(request)
+       9.                 └─httr2:::handle_resp(req, resp, error_call = error_call)
+      10.                   └─rlang::cnd_signal(resp)
+     Execution halted
+     ```
 
-# zinbwave
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     Backtrace:
+         x
+      1. \-Pigengene::get.enriched.pw(...)
+      2.   \-Pigengene::get.enriched.pw(...) at Pigengene/R/get.enriched.pw.R:78:13
+      3.     \-clusterProfiler::enrichKEGG(...) at Pigengene/R/get.enriched.pw.R:119:13
+      4.       \-clusterProfiler::append_kegg_category(res)
+      5.         \-clusterProfiler:::kegg_category_data()
+      6.           \-clusterProfiler:::get_cached_kegg_data("category")
+      7.             \-yulab.utils::download_yulab_file(...)
+      8.               \-yulab.utils::yulab_abort(...)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'Pigengene_inference.Rnw' failed with diagnostics:
+     Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl); https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl)
+     --- failed re-building ‘Pigengene_inference.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘Pigengene_inference.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
-<details>
+*   checking Rd cross-references ... WARNING
+     ```
+     Missing link(s) in Rd file 'draw.bn.Rd':
+       ‘[bnlearn:bn.class]{bn-class}’
+     
+     Missing link(s) in Rd file 'learn.bn.Rd':
+       ‘[bnlearn:bn.class]{bn-class}’
+     
+     See section 'Cross-references' in the 'Writing R Extensions' manual.
+     ```
 
-* Version: 1.28.0
-* GitHub: https://github.com/drisso/zinbwave
-* Source code: https://github.com/cran/zinbwave
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 169
+*   checking dependencies in R code ... NOTE
+     ```
+     'library' or 'require' calls in package code:
+       ‘AnnotationDbi’ ‘biomaRt’ ‘energy’ ‘org.Hs.eg.db’ ‘org.Mm.eg.db’
+       Please use :: or requireNamespace() instead.
+       See section 'Suggested packages' in the 'Writing R Extensions' manual.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     unique:
+       function(x, incomparables, ...)
+     unique.gene.names:
+       function(ids, inputType)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     Found the following possibly unsafe calls:
+     File ‘Pigengene/R/bn.calculation.R’:
+       assignInNamespace("supported.clusters", fixArgs, "bnlearn")
+     
+     one.step.pigengene: no visible binding for global variable
+       ‘org.Hs.eg.db’
+     Undefined global functions or variables:
+       org.Hs.eg.db
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+            |                                      ^
+     checkRd: (-1) eigengenes33.Rd:21-22: Lost braces
+         21 |  {A 202 by 34 matrix. 
+            |  ^
+     checkRd: (-1) eigengenes33.Rd:25: Lost braces; missing escapes or markup?
+         25 |  {A 164 by 34 matrix for MDS cases with columns similar to aml.}
+            |  ^
+     checkRd: (-1) eigengenes33.Rd:28: Lost braces; missing escapes or markup?
+         28 |  {A numeric vector of length 9166 labeling members of each module. Named by Entrez ID.}
+            |  ^
+     checkRd: (-1) pigengene-class.Rd:25-26: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:27-29: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:30-39: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:40-41: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:42-44: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:45-47: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:48-49: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:50-52: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:53-55: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:56-57: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:58-59: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:60-63: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:64-68: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:73-76: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) pigengene-class.Rd:77-79: Lost braces in \itemize; meant \describe ?
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘Module_sizes.png’ ‘TomModule.RData’ ‘compacted’
+       ‘distance_degrees.png’ ‘filter_degrees.png’ ‘membership.csv’
+       ‘net.RData’ ‘pigengene’ ‘pigengene.RData’ ‘pigengene_pvalue.csv’
+       ‘plots’ ‘trees’ ‘wgOneStep.RData’
+     ```
+
+# pipeComp (1.24.0)
+
+* GitHub: <https://github.com/plger/pipeComp>
+* Email: <mailto:pierre-luc.germain@hest.ethz.ch>
+
+Run `revdepcheck::revdep_details(, "pipeComp")` for more info
+
+## In both
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     There are ::: calls to the package's namespace in its code. A package
+       almost never needs to use ::: for its own objects:
+       ‘.compileExcludedCells’ ‘.getMM’ ‘.homogenizeDEA’ ‘.runf’
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     scrna_evalPlot_filtering: no visible binding for global variable ‘filt’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:212-215)
+     scrna_evalPlot_filtering: no visible binding for global variable
+       ‘doubletmethod’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:212-215)
+     scrna_evalPlot_filtering: no visible binding for global variable
+       ‘max.lost’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:217-219)
+     scrna_evalPlot_filtering: no visible binding for global variable
+       ‘mean_F1’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:217-219)
+     scrna_evalPlot_filtering: no visible binding for global variable
+       ‘method’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:217-219)
+     scrna_evalPlot_overall: no visible binding for global variable
+       ‘true.nbClusts’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:381-383)
+     scrna_evalPlot_overall: no visible binding for global variable ‘n_clus’
+       (/scratch/henrik/revdep/matrixStats/checks/pipeComp/new/pipeComp.Rcheck/00_pkg_src/pipeComp/R/scrna_plot.R:381-383)
+     Undefined global functions or variables:
+       .x FDR TPR cluster doubletmethod filt id max.lost mean_F1 method
+       n_clus nb step true.nbClusts value y
+     Consider adding
+       importFrom("stats", "step")
+     to your NAMESPACE file.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     'library' or 'require' calls not declared from:
+       ‘edgeR’ ‘sva’
+     ```
+
+# PolySTest (1.8.0)
+
+* GitHub: <https://github.com/computproteomics/PolySTest>
+* Email: <mailto:veits@bmb.sdu.dk>
+
+Run `revdepcheck::revdep_details(, "PolySTest")` for more info
+
+## In both
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     perm_unpaired: no visible binding for global variable ‘NumTests’
+       (/scratch/henrik/revdep/matrixStats/checks/PolySTest/new/PolySTest.Rcheck/00_pkg_src/PolySTest/R/StatTestUnpaired.R:435)
+     permtest_paired: no visible binding for global variable ‘NumTests’
+       (/scratch/henrik/revdep/matrixStats/checks/PolySTest/new/PolySTest.Rcheck/00_pkg_src/PolySTest/R/StatTestPaired.R:304)
+     Undefined global functions or variables:
+       NumTests
+     ```
+
+# PostChicago (1.0.0)
+
+* GitHub: <https://github.com/FeldmannLabDKFZ/PostChicago>
+* Email: <mailto:angelika.feldmann@dkfz-heidelberg.de>
+
+Run `revdepcheck::revdep_details(, "PostChicago")` for more info
+
+## In both
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘bedgraphs’ ‘ints_aggregatePeaks_dis5.txt’
+       ‘ints_aggregatePeaks_dis5.txt.bed’
+       ‘ints_aggregatePeaks_dis5000bp.txt’
+       ‘ints_aggregatePeaks_dis5000bp.txt.bed’ ‘matrices’ ‘matrices_summits’
+       ‘oneGeneOnePeak’ ‘pheatmaps_QC.pdf’
+     ```
+
+# PRONE (1.8.0)
+
+* GitHub: <https://github.com/daisybio/PRONE>
+* Email: <mailto:lis.arend@tum.de>
+
+Run `revdepcheck::revdep_details(, "PRONE")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘NormalyzerDE:::calculateAvgMadMem’
+       ‘NormalyzerDE:::calculateAvgReplicateVariation’
+       ‘NormalyzerDE:::calculatePercentageAvgDiffInMat’
+       ‘NormalyzerDE:::calculateReplicateCV’
+       ‘NormalyzerDE:::calculateSummarizedCorrelationVector’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     plot_identified_spiked_proteins: no visible global function definition
+       for ‘everything’
+       (/scratch/henrik/revdep/matrixStats/checks/PRONE/new/PRONE.Rcheck/00_pkg_src/PRONE/R/SpikeOverview.R:35)
+     plot_upset_DE: no visible global function definition for
+       ‘packageVersion’
+       (/scratch/henrik/revdep/matrixStats/checks/PRONE/new/PRONE.Rcheck/00_pkg_src/PRONE/R/DEIntersection.R:20-94)
+     Undefined global functions or variables:
+       everything packageVersion
+     Consider adding
+       importFrom("utils", "packageVersion")
+     to your NAMESPACE file.
+     ```
+
+# ProteoDisco (1.20.0)
+
+* GitHub: <https://github.com/ErasmusMC-CCBC/ProteoDisco>
+* Email: <mailto:jobvriet@gmail.com>
+
+Run `revdepcheck::revdep_details(, "ProteoDisco")` for more info
+
+## In both
+
+*   checking whether package ‘ProteoDisco’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘dplyr::rename’ by ‘plyr::rename’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::count’ by ‘plyr::count’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::summarize’ by ‘plyr::summarize’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::summarise’ by ‘plyr::summarise’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::mutate’ by ‘plyr::mutate’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::desc’ by ‘plyr::desc’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::arrange’ by ‘plyr::arrange’ when loading ‘ProteoDisco’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/ProteoDisco/new/ProteoDisco.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented S4 methods:
+       generic 'show' and siglist 'ProteoDiscography'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking whether the namespace can be loaded with stated dependencies ... NOTE
+     ```
+     Warning: no function found corresponding to methods exports from ‘ProteoDisco’ for: ‘show’
+     
+     A namespace must be able to be loaded with just the base namespace
+     loaded: otherwise if the namespace gets loaded by a saved object, the
+     session will be unable to start.
+     
+     Probably some imports need to be declared in the NAMESPACE file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+            |          ^
+     checkRd: (-1) importGenomicVariants.Rd:40: Lost braces; missing escapes or markup?
+         40 | into the {ProteoDiscography} as a {VRanges}. This genomic variants can later be incorporated within transcript 
+            |                                   ^
+     checkRd: (-1) importGenomicVariants.Rd:19: Lost braces; missing escapes or markup?
+         19 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importGenomicVariants.VCF.Rd:17: Lost braces; missing escapes or markup?
+         17 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importSpliceJunctions.Rd:39: Lost braces; missing escapes or markup?
+         39 | Input should be a {tibble} containing the following columns:
+            |                   ^
+     checkRd: (-1) importSpliceJunctions.Rd:18: Lost braces; missing escapes or markup?
+         18 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importTranscriptSequences.Rd:15: Lost braces; missing escapes or markup?
+         15 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) incorporateGenomicVariants.Rd:34: Lost braces; missing escapes or markup?
+         34 | \code{incorporateMutations} Incorporates SNV, MNV and InDels present in the {ProteoDiscography} on the transcripts.
+            |                                                                             ^
+     checkRd: (-1) incorporateGenomicVariants.Rd:17: Lost braces; missing escapes or markup?
+         17 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘out.fasta’
+     ```
+
+# ProteoMM (1.32.0)
+
+* Email: <mailto:yuliya.k@gmail.com>
+
+Run `revdepcheck::revdep_details(, "ProteoMM")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License components which are templates and need '+ file LICENSE':
+       MIT
+     ```
+
+# QFeatures (1.24.0)
+
+* GitHub: <https://github.com/rformassspectrometry/QFeatures>
+* Email: <mailto:laurent.gatto@uclouvain.be>
+
+Run `revdepcheck::revdep_details(, "QFeatures")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘BiocGenerics:::replaceSlots’
+       ‘MultiAssayExperiment:::.sampleMapFromData’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .aggregateSamplesSE: no visible binding for global variable ‘rowSds’
+       (/scratch/henrik/revdep/matrixStats/checks/QFeatures/new/QFeatures.Rcheck/00_pkg_src/QFeatures/R/QFeatures-aggregation.R:609)
+     Undefined global functions or variables:
+       rowSds
+     ```
+
+# QFeaturesGUI (1.0.0)
+
+* GitHub: <https://github.com/rformassspectrometry/QFeaturesGUI>
+* Email: <mailto:leopold.guyot@uclouvain.be>
+
+Run `revdepcheck::revdep_details(, "QFeaturesGUI")` for more info
+
+## In both
+
+*   checking whether package ‘QFeaturesGUI’ can be installed ... ERROR
+     ```
+     Installation failed.
+     See ‘/scratch/henrik/revdep/matrixStats/checks/QFeaturesGUI/new/QFeaturesGUI.Rcheck/00install.out’ for details.
+     ```
+
+## Installation
+
+### Devel
+
+```
+* installing *source* package ‘QFeaturesGUI’ ...
+** this is package ‘QFeaturesGUI’ version ‘1.0.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+ERROR: hard-coded installation path: please report to the package maintainer and use ‘--no-staged-install’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/QFeaturesGUI/new/QFeaturesGUI.Rcheck/QFeaturesGUI’
+
+
+```
+### CRAN
+
+```
+* installing *source* package ‘QFeaturesGUI’ ...
+** this is package ‘QFeaturesGUI’ version ‘1.0.0’
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+ERROR: hard-coded installation path: please report to the package maintainer and use ‘--no-staged-install’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/QFeaturesGUI/old/QFeaturesGUI.Rcheck/QFeaturesGUI’
+
+
+```
+# rADA (1.1.9)
+
+* Email: <mailto:emmahelengail@gmail.com>
+* GitHub mirror: <https://github.com/cran/rADA>
+
+Run `revdepcheck::revdep_details(, "rADA")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     loadNamespace(x)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from rada_vignette_supplemental.Rmd:61-70 [unnamed-chunk-2]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     codetools
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from rada_vignette_supplemental.Rmd:61-70 [unnamed-chunk-2]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     NULL
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'rada_vignette_supplemental.Rmd' failed with diagnostics:
+     there is no package called 'codetools'
+     --- failed re-building ‘rada_vignette_supplemental.Rmd’
+     
+     SUMMARY: processing the following files failed:
+       ‘rada_vignette.Rmd’ ‘rada_vignette_supplemental.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘Hmisc’ ‘car’ ‘dplyr’ ‘grid’ ‘gridExtra’ ‘knitr’ ‘lmerTest’ ‘tidyr’
+       All declared Imports should be used.
+     ```
+
+# redist (4.3.2)
+
+* GitHub: <https://github.com/alarm-redist/redist>
+* Email: <mailto:ctkenny@proton.me>
+* GitHub mirror: <https://github.com/cran/redist>
+
+Run `revdepcheck::revdep_details(, "redist")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     ...
+     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid581685: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid581685.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     No OpenFabrics connection schemes reported that they were able to be
+     used on a specific port.  As such, the openib BTL (OpenFabrics
+     support) will be disabled for this port.
+     
+       Local host:           dev3
+       Local device:         mlx5_0
+       Local port:           1
+       CPCs attempted:       rdmacm, udcm
+     --------------------------------------------------------------------------
+     dev3.wynton.ucsf.edu:pid581685: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid581685.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     --------------------------------------------------------------------------
+     Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
+     unusual; your job may behave unpredictably (and/or abort) after this.
+     
+       Local host: dev3
+       Location: mtl_ofi_component.c:513
+       Error: Invalid argument (22)
+     --------------------------------------------------------------------------
+     ```
+
+*   checking for detritus in the temp directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘ompi.dev3.34002’
+     ```
+
+# reservr (0.0.3)
+
+* GitHub: <https://github.com/AshesITR/reservr>
+* Email: <mailto:alexander.rosenstock@web.de>
+* GitHub mirror: <https://github.com/cran/reservr>
+
+Run `revdepcheck::revdep_details(, "reservr")` for more info
+
+## In both
+
+*   checking Rd cross-references ... NOTE
+     ```
+     Unknown package ‘evmix’ in Rd xrefs
+     ```
+
+# RiboDiPA (1.22.0)
+
+* Email: <mailto:jzwang@northwestern.edu>
+
+Run `revdepcheck::revdep_details(, "RiboDiPA")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .pMappingChr: no visible global function definition for
+       ‘pcoverageByTranscript’
+       (/scratch/henrik/revdep/matrixStats/checks/RiboDiPA/new/RiboDiPA.Rcheck/00_pkg_src/RiboDiPA/R/package.R:304-305)
+     Undefined global functions or variables:
+       pcoverageByTranscript
+     ```
+
+# RNAmodR (1.28.0)
+
+* GitHub: <https://github.com/FelixErnst/RNAmodR>
+* Email: <mailto:felix.gm.ernst@outlook.com>
+
+Run `revdepcheck::revdep_details(, "RNAmodR")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       'BiocGenerics:::replaceSlots' 'Biostrings:::XString'
+       'IRanges:::.valid.CompressedList' 'IRanges:::coerceToCompressedList'
+       'S4Vectors:::.valid.DataFrame' 'S4Vectors:::labeledLine'
+       'S4Vectors:::make_zero_col_DataFrame'
+       'S4Vectors:::prepare_objects_to_bind'
+       See the note in ?`:::` about the use of this operator.
+     There are ::: calls to the package's namespace in its code. A package
+       almost never needs to use ::: for its own objects:
+       '.get_inosine_score'
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     Documented arguments not in \usage in Rd file 'RNAmodR-internals.Rd':
+       ‘object’ ‘range’ ‘data’ ‘modType’ ‘scoreFun’ ‘source’ ‘type’ ‘j’
+       ‘value’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+# RnBeads (2.32.0)
+
+* Email: <mailto:team@rnbeads.org>
+
+Run `revdepcheck::revdep_details(, "RnBeads")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘RnBeads.Rnw’
+     
+     --- re-building ‘RnBeads_Annotations.Rnw’ using Sweave
+     Error: processing vignette 'RnBeads_Annotations.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'RnBeads_Annotations.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `vmargin.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.10 \usepackage
+                     [english,american]{babel}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘RnBeads_Annotations.Rnw’
+     
+     SUMMARY: processing the following files failed:
+       ‘RnBeads.Rnw’ ‘RnBeads_Annotations.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .travis.yml
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking whether the namespace can be loaded with stated dependencies ... NOTE
+     ```
+     Warning: no function found corresponding to methods exports from ‘RnBeads’ for: ‘samples’
+     
+     A namespace must be able to be loaded with just the base namespace
+     loaded: otherwise if the namespace gets loaded by a saved object, the
+     session will be unable to start.
+     
+     Probably some imports need to be declared in the NAMESPACE file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Packages in Depends field not imported from:
+       'grid' 'reshape2'
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     Unexported objects imported by ':::' calls:
+       'Gviz:::.getBMFeatureMap' 'doParallel:::.options'
+       'grDevices:::.smoothScatterCalcDensity'
+       'minfi:::.default.450k.annotation' 'minfi:::.extractFromRGSet450k'
+       'minfi:::.normalizeFunnorm450k'
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     ...
+       function(x, ...)
+     symmetric.melt:
+       function(tbl.symmetric, include.diagonal)
+     
+     print:
+       function(x, ...)
+     print.inferWBCBoot:
+       function(x, digits)
+     
+     print:
+       function(x, ...)
+     print.inferWBC:
+       function(x, digits)
+     
+     print:
+       function(x, ...)
+     print.inferWBCsummary:
+       function(x, digits, displayFactor)
+     
+     format:
+       function(x, ...)
+     format.usage:
+       function(usage.extractor)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       assayDataElementNames ave barcode browserSession bv calculateFDRs
+       chrom clone combinedRank combinedRank.var comma count covgMedian
+       covgPercLow covgPercUp cv.glmnet daglad dataset diffmeth
+       diffmeth.p.adj.fdr diffmeth.p.val dinucleotideFrequency
+       epic_v1_manifest epic_v2_manifest expectedCounts featureData
+       featureData<- featureNames featureNames<- foreach geneCounts genome<-
+       getBM getCN getDoParWorkers getGreen getManifest getMeth getRed
+       getSex getTable getUnmeth getVarCov glmnet grid.draw grid.newpage
+       group group1 group2 i impute.knn install interspecies_probes_v1
+       interspecies_probes_v2 is.subsegmentation k letterFrequency lme
+       loadRegionDB log10FDR log10P mapToGenome mclapply mean.diff
+       mean.quot.log2 mergeRegionDBs muted n.sites num.sites numSites
+       numeric.names oddsRatios openSesame p.vals.t.na.adj pData pIG pII pIR
+       pOOBAH percent_format phenoData phenoData<-
+       plotAlphaDistributionOneChr plotFinalSegmentation plotTracks
+       preprocessSWAN pvalues qvalue readMethylome readSNPTable refText
+       reg.type region.size registerDoParallel relative.coord removeSNPs
+       report runLOLA samples segmentPMDs segmentUMRsLMRs seqlengths
+       seqlevels<- setNames sigCategories sigset.l sites2ignore size
+       solve.QP stopCluster sva target texthere total_signal tsne type types
+       ucscTableQuery universeCounts useMart v var.diff varFit varLabels
+       wrong_color_fraction wrong_color_signal x x2 xmlValue y y2 yint
+     Consider adding
+       importFrom("stats", "ave", "setNames")
+     to your NAMESPACE file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) createReport.Rd:50-51: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) createReport.Rd:52-54: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) createReport.Rd:55-57: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) createReport.Rd:58-59: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) createReport.Rd:60-61: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) limmaP.Rd:40: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) limmaP.Rd:41: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) rnb.combine.seq.Rd:26-27: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) rnb.combine.seq.Rd:28: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) rnb.combine.seq.Rd:29: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) rnb.combine.seq.Rd:30: Lost braces in \itemize; meant \describe ?
+     ```
+
+# rtrend (0.1.5)
+
+* GitHub: <https://github.com/rpkgs/rtrend>
+* Email: <mailto:kongdd.sysu@gmail.com>
+* GitHub mirror: <https://github.com/cran/rtrend>
+
+Run `revdepcheck::revdep_details(, "rtrend")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     ...
+     code for methods in class “Rcpp_SpatMessages” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatMessages” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatNetwork” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatNetwork” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatOptions” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatOptions” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRaster” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRaster” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterStack” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatRasterStack” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatSRS” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatSRS” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatTime_v” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVector” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorCollection” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_SpatVectorProxy” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+# SCArray (1.22.0)
+
+* GitHub: <https://github.com/AbbVie-ComputationalGenomics/SCArray>
+* Email: <mailto:xiuwen.zheng@abbvie.com>
+
+Run `revdepcheck::revdep_details(, "SCArray")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘DelayedArray:::.get_ans_type’ ‘DelayedArray:::get_Nindex_lengths’
+       ‘DelayedArray:::stash_DelayedUnaryIsoOpStack’ ‘gdsfmt:::.reopen’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+# scDesign3 (1.12.0)
+
+* GitHub: <https://github.com/SONGDONGYUAN1994/scDesign3>
+* Email: <mailto:dongyuansong@ucla.edu>
+
+Run `revdepcheck::revdep_details(, "scDesign3")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# scISR (0.1.1)
+
+* GitHub: <https://github.com/duct317/scISR>
+* Email: <mailto:duct@nevada.unr.edu>
+* GitHub mirror: <https://github.com/cran/scISR>
+
+Run `revdepcheck::revdep_details(, "scISR")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘markdown’
+       All declared Imports should be used.
+     ```
+
+# scmap (1.36.0)
+
+* GitHub: <https://github.com/hemberg-lab/scmap>
+* Email: <mailto:vladimir.yu.kiselev@gmail.com>
+
+Run `revdepcheck::revdep_details(, "scmap")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     loadNamespace(x)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from scmap.Rmd:14-17 [knitr-options]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     codetools
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     
+     Quitting from scmap.Rmd:14-17 [knitr-options]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     NULL
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'scmap.Rmd' failed with diagnostics:
+     there is no package called 'codetools'
+     --- failed re-building ‘scmap.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘scmap.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘Biobase’
+       All declared Imports should be used.
+     ```
+
+# scMET (1.15.0)
+
+* GitHub: <https://github.com/andreaskapou/scMET>
+* Email: <mailto:kapouranis.andreas@gmail.com>
+
+Run `revdepcheck::revdep_details(, "scMET")` for more info
+
+## In both
+
+*   checking whether package ‘scMET’ can be installed ... ERROR
+     ```
+     Installation failed.
+     See ‘/scratch/henrik/revdep/matrixStats/checks/scMET/new/scMET.Rcheck/00install.out’ for details.
+     ```
+
+## Installation
+
+### Devel
+
+```
+* installing *source* package ‘scMET’ ...
+** this is package ‘scMET’ version ‘1.15.0’
+** package ‘scMET’ successfully unpacked and MD5 sums checked
+** using staged installation
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+Error in rstan::stanc(file_name, allow_undefined = TRUE, obfuscate_model_name = FALSE,  : 
+  0
+...
+   -------------------------------------------------
+
+Ill-formed declaration. ";" expected after variable declaration.
+  It looks like you are trying to use the old array syntax.
+  Please use the new syntax:
+  array[N] int<lower=0> n;
+Calls: <Anonymous> -> sapply -> lapply -> FUN -> <Anonymous>
+Execution halted
+ERROR: configuration failed for package ‘scMET’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/scMET/new/scMET.Rcheck/scMET’
+
+
+```
+### CRAN
+
+```
+* installing *source* package ‘scMET’ ...
+** this is package ‘scMET’ version ‘1.15.0’
+** package ‘scMET’ successfully unpacked and MD5 sums checked
+** using staged installation
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+Error in rstan::stanc(file_name, allow_undefined = TRUE, obfuscate_model_name = FALSE,  : 
+  0
+...
+   -------------------------------------------------
+
+Ill-formed declaration. ";" expected after variable declaration.
+  It looks like you are trying to use the old array syntax.
+  Please use the new syntax:
+  array[N] int<lower=0> n;
+Calls: <Anonymous> -> sapply -> lapply -> FUN -> <Anonymous>
+Execution halted
+ERROR: configuration failed for package ‘scMET’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/scMET/old/scMET.Rcheck/scMET’
+
+
+```
+# scMultiSim (1.10.0)
+
+* GitHub: <https://github.com/ZhangLabGT/scMultiSim>
+* Email: <mailto:hli691@gatech.edu>
+
+Run `revdepcheck::revdep_details(, "scMultiSim")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       inst/shiny-app/www/.prettierrc
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/scMultiSim/new/scMultiSim.Rcheck/00_pkg_src/scMultiSim/R/results.R:42-48)
+     rna_velo_knn : <anonymous>: no visible global function definition for
+       ‘distMat.KernelKnn’
+       (/scratch/henrik/revdep/matrixStats/checks/scMultiSim/new/scMultiSim.Rcheck/00_pkg_src/scMultiSim/R/results.R:50-56)
+     rna_velo_knn: no visible global function definition for ‘paired_simil’
+       (/scratch/henrik/revdep/matrixStats/checks/scMultiSim/new/scMultiSim.Rcheck/00_pkg_src/scMultiSim/R/results.R:58)
+     sim_example: no visible binding for global variable ‘GRN_params_100’
+       (/scratch/henrik/revdep/matrixStats/checks/scMultiSim/new/scMultiSim.Rcheck/00_pkg_src/scMultiSim/R/8_utils.R:244-253)
+     sim_example_spatial: no visible binding for global variable
+       ‘GRN_params_100’
+       (/scratch/henrik/revdep/matrixStats/checks/scMultiSim/new/scMultiSim.Rcheck/00_pkg_src/scMultiSim/R/8_utils.R:271-285)
+     Undefined global functions or variables:
+       . GRN_params_100 Impulsecifpertip cell_path cell_type
+       current_counts_s_tsne dens_nonzero distMat.KernelKnn
+       future_counts_s_tsne future_counts_s_tsne2 gene_len_pool i_cell index
+       internal len2nfrag max_layers meta metadata<- name new paired_simil
+       path_len paths prcomp rmultinom rowVars tips value vx_knn vx_knn2
+       vx_knn_normalized vx_knn_normalized2 vx_normalized vx_normalized2
+       vx_raw vx_raw2 vy_knn vy_knn2 vy_knn_normalized vy_knn_normalized2
+       vy_normalized vy_normalized2 vy_raw vy_raw2 x xend y yend
+     Consider adding
+       importFrom("methods", "new")
+       importFrom("stats", "prcomp", "rmultinom")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
+
+# scone (1.38.0)
+
+* GitHub: <https://github.com/YosefLab/scone>
+* Email: <mailto:risso.davide@gmail.com>
+
+Run `revdepcheck::revdep_details(, "scone")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     sconeReport : server: no visible global function definition for ‘aes’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for
+       ‘geom_violin’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for ‘labs’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for
+       ‘coord_cartesian’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for
+       ‘scale_fill_manual’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for
+       ‘geom_point’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     sconeReport : server: no visible global function definition for
+       ‘guides’
+       (/scratch/henrik/revdep/matrixStats/checks/scone/new/scone.Rcheck/00_pkg_src/scone/R/sconeReport.R:891-896)
+     Undefined global functions or variables:
+       %>% aes coord_cartesian element_blank geom_bar geom_point geom_violin
+       ggplot ggplotly guides labs plot_ly plotlyOutput renderVisNetwork
+       scale_fill_manual theme type type<- visEdges visGroups
+       visHierarchicalLayout visLegend visNetwork visNetworkOutput
+       visNetworkProxy visOptions visSelectNodes ylim
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+            |                                                 ^
+     checkRd: (-1) impute_expectation.Rd:23: Lost braces; missing escapes or markup?
+         23 |   y_{ij}* = y_{ij} * Pr( No Drop | y_{ij}) + mu_{i} * Pr( Drop | y_{ij}).
+            |                                                                    ^
+     checkRd: (-1) metric_sample_filter.Rd:104-105: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) metric_sample_filter.Rd:105-106: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) metric_sample_filter.Rd:106-107: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) metric_sample_filter.Rd:107-108: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) scone.Rd:126-127: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:128: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:129: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:144: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:145-146: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:147-148: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) scone.Rd:149: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) score_matrix.Rd:98-99: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) score_matrix.Rd:100-101: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) score_matrix.Rd:76-77: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:77-78: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:78-79: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:80-81: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:81-83: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:83-85: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:85-87: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) score_matrix.Rd:87-88: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# scPCA (1.28.0)
+
+* GitHub: <https://github.com/PhilBoileau/scPCA>
+* Email: <mailto:philippe_boileau@berkeley.edu>
+
+Run `revdepcheck::revdep_details(, "scPCA")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘DelayedArray’ ‘matrixStats’
+       All declared Imports should be used.
+     ```
+
+# sechm (1.22.0)
+
+* GitHub: <https://github.com/plger/sechm>
+* Email: <mailto:pierre-luc.germain@hest.ethz.ch>
+
+Run `revdepcheck::revdep_details(, "sechm")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     homogenizeDEA: no visible global function definition for ‘head’
+       (/scratch/henrik/revdep/matrixStats/checks/sechm/new/sechm.Rcheck/00_pkg_src/sechm/R/misc.R:528-529)
+     homogenizeDEA: no visible global function definition for ‘p.adjust’
+       (/scratch/henrik/revdep/matrixStats/checks/sechm/new/sechm.Rcheck/00_pkg_src/sechm/R/misc.R:539-540)
+     meltSE : <anonymous>: no visible global function definition for
+       ‘.flatterDF’
+       (/scratch/henrik/revdep/matrixStats/checks/sechm/new/sechm.Rcheck/00_pkg_src/sechm/R/meltSE.R:55)
+     setRowAttr : <anonymous>: no visible global function definition for
+       ‘setNames’
+       (/scratch/henrik/revdep/matrixStats/checks/sechm/new/sechm.Rcheck/00_pkg_src/sechm/R/misc.R:659)
+     Undefined global functions or variables:
+       .flatterDF head p.adjust setNames
+     Consider adding
+       importFrom("stats", "p.adjust", "setNames")
+       importFrom("utils", "head")
+     to your NAMESPACE file.
+     ```
+
+# SIAMCAT (2.18.0)
+
+* Email: <mailto:jakob.wirbel@embl.de>
+
+Run `revdepcheck::revdep_details(, "SIAMCAT")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .travis.yml
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     plot:
+       function(x, ...)
+     plot.percentage.of.features.plot:
+       function(selected.weights, all.weights, verbose)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘assoc_plot.pdf’ ‘assoc_plot_blue_yellow.pdf’ ‘assoc_plot_box.pdf’
+       ‘assoc_plot_fc.pdf’ ‘conf_plot.pdf’ ‘eval.pdf’ ‘interpretion.pdf’
+       ‘siamcat_output.pcl’ ‘siamcat_output.txt’ ‘volcano.pdf’
+     ```
+
+# SICtools (1.44.0)
+
+* Email: <mailto:xiaobinxing0316@gmail.com>
+
+Run `revdepcheck::revdep_details(, "SICtools")` for more info
+
+## In both
+
+*   checking whether package ‘SICtools’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       bam.c:128:9: warning: ‘strncpy’ output truncated before terminating nul copying 4 bytes from a string of the same length [-Wstringop-truncation]
+       bam_index.c:178:42: warning: overflow in conversion from ‘uint32_t’ {aka ‘unsigned int’} to ‘int32_t’ {aka ‘int’} changes value from ‘last_bin = 4294967295’ to ‘-1’ [-Woverflow]
+       razf.c:178:9: warning: ‘strncpy’ output truncated before terminating nul copying 4 bytes from a string of the same length [-Wstringop-truncation]
+       errmod.c:79:15: warning: self-comparison always evaluates to false [-Wtautological-compare]
+       bam_tview_curses.c:142:18: warning: ‘base’ is used uninitialized [-Wuninitialized]
+       md5.c:155:26: warning: argument to ‘sizeof’ in ‘memset’ call is the same expression as the destination; did you mean to dereference it? [-Wsizeof-pointer-memaccess]
+       bamcheck.c:1515:15: warning: pointer ‘stats’ used after ‘free’ [-Wuse-after-free]
+       Warning: replacing previous import ‘plyr::count’ by ‘matrixStats::count’ when loading ‘SICtools’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .indelDiffFunc: no visible global function definition for ‘fisher.test’
+       (/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00_pkg_src/SICtools/R/SICtools-internal.R:87)
+     .indelDiffFunc: no visible global function definition for ‘dist’
+       (/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00_pkg_src/SICtools/R/SICtools-internal.R:88)
+     indelDiff: no visible global function definition for ‘read.delim’
+       (/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00_pkg_src/SICtools/R/indelDiff.R:35-36)
+     snpDiff : calcInfoRange : <anonymous>: no visible global function
+       definition for ‘fisher.test’
+       (/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00_pkg_src/SICtools/R/snpDiff.R:61)
+     snpDiff : calcInfoRange : <anonymous>: no visible global function
+       definition for ‘dist’
+       (/scratch/henrik/revdep/matrixStats/checks/SICtools/new/SICtools.Rcheck/00_pkg_src/SICtools/R/snpDiff.R:62)
+     Undefined global functions or variables:
+       dist fisher.test read.delim
+     Consider adding
+       importFrom("stats", "dist", "fisher.test")
+       importFrom("utils", "read.delim")
+     to your NAMESPACE file.
+     ```
+
+# SimBu (1.16.0)
+
+* GitHub: <https://github.com/omnideconv/SimBu>
+* Email: <mailto:alex.dietrich@tum.de>
+
+Run `revdepcheck::revdep_details(, "SimBu")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .BBSoptions
+       .pre-commit-config.yaml
+       .prettierignore
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking whether package ‘SimBu’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       Non-staged installation was used
+     See ‘/scratch/henrik/revdep/matrixStats/checks/SimBu/new/SimBu.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for detritus in the temp directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘python-build.20261201163202.2341666.log’ ‘python-patch.bowMAL’
+       ‘tmp4mr6h5yecacert.pem’ ‘tmp_mz4hf_icacert.pem’
+       ‘tmpkmk97hldcacert.pem’
+     ```
+
+# simona (1.12.0)
+
+* GitHub: <https://github.com/jokergoo/simona>
+* Email: <mailto:guzuguang@suat-sz.edu.cn>
+
+Run `revdepcheck::revdep_details(, "simona")` for more info
+
+## In both
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
+
+# Single.mTEC.Transcriptomes (1.42.0)
+
+* Email: <mailto:alejandro.reyes.ds@gmail.com>
+
+Run `revdepcheck::revdep_details(, "Single.mTEC.Transcriptomes")` for more info
+
+## In both
+
+*   checking Rd metadata ... NOTE
+     ```
+     Invalid package aliases in Rd file 'Single.mTec.Transcriptomes-package.Rd':
+       ‘Single.mTec.Transcriptomes-package’
+     ```
+
+# SingleCellStat (0.3.1)
+
+* Email: <mailto:chen.jun2@mayo.edu>
+* GitHub mirror: <https://github.com/cran/SingleCellStat>
+
+Run `revdepcheck::revdep_details(, "SingleCellStat")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘vegan’
+       All declared Imports should be used.
+     ```
+
+# singscore (1.34.0)
+
+* GitHub: <https://github.com/DavisLaboratory/singscore>
+* Email: <mailto:kharbanda.m@wehi.edu.au>
+
+Run `revdepcheck::revdep_details(, "singscore")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     plotRankDensity_intl: no visible binding for global variable ‘upDown’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:524-530)
+     plotRankDensity_intl: no visible binding for global variable ‘hover’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:524-530)
+     plotScoreLandscape: no visible binding for global variable ‘sc1’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:245-249)
+     plotScoreLandscape: no visible binding for global variable ‘sc2’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:245-249)
+     plotScoreLandscape: no visible binding for global variable ‘count’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:256-258)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:387-394)
+     projectScoreLandscape: no visible binding for global variable
+       ‘SampleLabel’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:403-408)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:403-408)
+     projectScoreLandscape: no visible binding for global variable
+       ‘SampleText’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:413-420)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:413-420)
+     Undefined global functions or variables:
+       Class Dispersion Ranks SampleLabel SampleText Score TotalScore count
+       hover label sc1 sc2 upDown value
+     ```
+
+# slingshot (2.22.0)
+
+* GitHub: <https://github.com/kstreet13/slingshot>
+* Email: <mailto:street.kelly@gmail.com>
+
+Run `revdepcheck::revdep_details(, "slingshot")` for more info
+
+## In both
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+     checkRd: (-1) getCurves.Rd:99-100: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) getCurves.Rd:101-102: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) newSlingshotDataSet.Rd:58: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:59-60: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:61-62: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:63-64: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:65-66: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:69-71: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:72-75: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:76-80: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:81-88: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) newSlingshotDataSet.Rd:89-93: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) slingParams.Rd:25-27: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:28-29: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:30-31: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:32-33: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:34-36: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:37-38: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:42-44: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:45-48: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:49-53: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:54-61: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:62-66: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:67-68: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) slingParams.Rd:68-70: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# SpaceMarkers (2.4.0)
+
+* GitHub: <https://github.com/DeshpandeLab/SpaceMarkers>
+* Email: <mailto:adeshpande@jhu.edu>
+
+Run `revdepcheck::revdep_details(, "SpaceMarkers")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       ‘y_c’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:413-428)
+     calculate_gene_set_score,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:298-302)
+     calculate_gene_set_specificity,ANY: no visible binding for global
+       variable ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:898-902)
+     calculate_lr_scores,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:788)
+     calculate_lr_scores,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:789)
+     Undefined global functions or variables:
+       Gene as as.raster ave combn median p.adjust quantile weighted.mean
+       wilcox.test x x_c y y_c
+     Consider adding
+       importFrom("grDevices", "as.raster")
+       importFrom("methods", "as")
+       importFrom("stats", "ave", "median", "p.adjust", "quantile",
+                  "weighted.mean", "wilcox.test")
+       importFrom("utils", "combn")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘overlapScores.png’
+     ```
+
+# spammR (1.0.0)
+
+* GitHub: <https://github.com/PNNL-CompBio/spammR>
+* Email: <mailto:sara.gosline@pnnl.gov>
+
+Run `revdepcheck::revdep_details(, "spammR")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘BiocFileCache’ ‘DT’ ‘cowplot’ ‘magrittr’ ‘readxl’ ‘sf’ ‘terra’
+       ‘tidyverse’
+       All declared Imports should be used.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘stringr’
+     ```
+
+# SpaNorm (1.8.0)
+
+* GitHub: <https://github.com/BhuvaLab/SpaNorm>
+* Email: <mailto:d.bhuva@uq.edu.au>
+
+Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
+
+## In both
+
+*   R CMD check timed out
+
+
+# SparseArray (1.13.5)
+
+* GitHub: <https://github.com/Bioconductor/SparseArray>
+* Email: <mailto:hpages.on.github@gmail.com>
+
+Run `revdepcheck::revdep_details(, "SparseArray")` for more info
+
+## In both
+
+*   checking compiled code ... NOTE
+     ```
+     File ‘SparseArray/libs/SparseArray.so’:
+       Found ‘printf’, possibly from ‘printf’ (C)
+         Object: ‘test.o’
+     
+     Compiled code should not call entry points which might terminate R nor
+     write to stdout/stderr instead of to the console, nor use Fortran I/O
+     nor system RNGs nor [v]sprintf.
+     
+     See ‘Writing portable packages’ in the ‘Writing R Extensions’ manual.
+     ```
+
+# sparseMatrixStats (1.26.0)
+
+* GitHub: <https://github.com/const-ae/sparseMatrixStats>
+* Email: <mailto:artjom31415@googlemail.com>
+
+Run `revdepcheck::revdep_details(, "sparseMatrixStats")` for more info
+
+## In both
+
+*   checking whether package ‘sparseMatrixStats’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       SystemRequirements specified C++11: support has been removed
+     See ‘/scratch/henrik/revdep/matrixStats/checks/sparseMatrixStats/new/sparseMatrixStats.Rcheck/00install.out’ for details.
+     ```
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
+
+# SpliceWiz (1.16.0)
+
+* GitHub: <https://github.com/alexchwong/SpliceWiz>
+* Email: <mailto:alexchwong.github@gmail.com>
+
+Run `revdepcheck::revdep_details(, "SpliceWiz")` for more info
+
+## In both
+
+*   checking whether package ‘SpliceWiz’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       SystemRequirements specified C++11: support has been removed
+     See ‘/scratch/henrik/revdep/matrixStats/checks/SpliceWiz/new/SpliceWiz.Rcheck/00install.out’ for details.
+     ```
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+# spqn (1.26.0)
+
+* GitHub: <https://github.com/hansenlab/spqn>
+* Email: <mailto:yiwangthu5@gmail.com>
+
+Run `revdepcheck::revdep_details(, "spqn")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Package in Depends field not imported from: ‘BiocGenerics’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+# StatescopeR (1.2.0)
+
+* GitHub: <https://github.com/tgac-vumc/StatescopeR>
+* Email: <mailto:m.f.b.steketee@amsterdamumc.nl>
+
+Run `revdepcheck::revdep_details(, "StatescopeR")` for more info
+
+## Newly broken
+
+*   R CMD check timed out
+
+
+## In both
+
+*   checking whether package ‘StatescopeR’ can be installed ... NOTE
+     ```
+     Found the following notes/warnings:
+       Non-staged installation was used
+     See ‘/scratch/henrik/revdep/matrixStats/checks/StatescopeR/new/StatescopeR.Rcheck/00install.out’ for details.
+     ```
+
+# summarytools (1.1.5)
+
+* GitHub: <https://github.com/dcomtois/summarytools>
+* Email: <mailto:dominic.comtois@gmail.com>
+* GitHub mirror: <https://github.com/cran/summarytools>
+
+Run `revdepcheck::revdep_details(, "summarytools")` for more info
+
+## In both
+
+*   checking whether package ‘summarytools’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: no DISPLAY variable so Tk is not available
+     See ‘/scratch/henrik/revdep/matrixStats/checks/summarytools/new/summarytools.Rcheck/00install.out’ for details.
+     ```
+
+# susieR (0.14.2)
+
+* GitHub: <https://github.com/stephenslab/susieR>
+* Email: <mailto:peter.carbonetto@gmail.com>
+* GitHub mirror: <https://github.com/cran/susieR>
+
+Run `revdepcheck::revdep_details(, "susieR")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... WARNING
+     ```
+     ...
+     [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+     --- finished re-building ‘trend_filtering.Rmd’
+     
+     --- re-building ‘trendfiltering_derivations.Rnw’ using Sweave
+     Error: processing vignette 'trendfiltering_derivations.Rnw' failed with diagnostics:
+     Running 'texi2dvi' on 'trendfiltering_derivations.tex' failed.
+     LaTeX errors:
+     ! LaTeX Error: File `mathabx.sty' not found.
+     
+     Type X to quit or <RETURN> to proceed,
+     or enter new name. (Default extension: sty)
+     
+     ! Emergency stop.
+     <read *> 
+              
+     l.8 \usepackage
+                    {xspace}^^M
+     !  ==> Fatal error occurred, no output PDF file produced!
+     --- failed re-building ‘trendfiltering_derivations.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘trendfiltering_derivations.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# sva (3.60.0)
+
+* Email: <mailto:jtleek@gmail.com>
+
+Run `revdepcheck::revdep_details(, "sva")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     
+         Vignettes contain introductory material; view with
+         'browseVignettes()'. To cite Bioconductor, see
+         'citation("Biobase")', and for packages 'citation("pkgname")'.
+     
+     
+     Attaching package: ‘limma’
+     
+     The following object is masked from ‘package:BiocGenerics’:
+     
+         plotMA
+     
+     
+     Error: processing vignette 'sva.Rnw' failed with diagnostics:
+      chunk 14 (label = input) 
+     Error in topTableF(eb, adjust = "BH") : 
+       could not find function "topTableF"
+     
+     --- failed re-building ‘sva.Rnw’
+     
+     SUMMARY: processing the following file failed:
+       ‘sva.Rnw’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# TCA (1.2.1)
+
+* GitHub: <https://github.com/cozygene/TCA>
+* Email: <mailto:elior.rahmani@gmail.com>
+* GitHub mirror: <https://github.com/cran/TCA>
+
+Run `revdepcheck::revdep_details(, "TCA")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘Matrix’ ‘quadprog’
+       All declared Imports should be used.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) tca.Rd:35: Lost braces; missing escapes or markup?
+         35 | \item{C1.map}{An \code{p1} by \code{k} matrix of 0/1 values, indicating for each of the \code{p1} covariates in \code{C1} whether to consider its potential effects on the values of each of the \code{k} sources (e.g., if position \code{i,j} in \code{C1.map} is 1 then the potential effect of the \code{i}-th covariate in \code{C1} on the {j}-th source will be considered). If \code{C1.map == NULL} then effects for all covariates in \code{C1} will be considered in each of the sources. Note that \code{C1.map} is available only if \code{constrain_mu == TRUE}.}
+            |                                                                                                                                                                                                                                                                                                                                                  ^
+     ```
+
+# tidybulk (2.4.0)
+
+* GitHub: <https://github.com/stemangiola/tidybulk>
+* Email: <mailto:mangiolastefano@gmail.com>
+
+Run `revdepcheck::revdep_details(, "tidybulk")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Package in Depends field not imported from: ‘ttservice’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .aggregate_duplicates_se: no visible global function definition for
+       ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     aggregate_duplicates,RangedSummarizedExperiment: no visible global
+       function definition for ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     aggregate_duplicates,SummarizedExperiment: no visible global function
+       definition for ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     Undefined global functions or variables:
+       where
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) remove_redundancy-methods.Rd:104-113: Lost braces
+        104 | select_closest_pairs = function(df) {
+            |                                     ^
+     checkRd: (-1) remove_redundancy-methods.Rd:106-111: Lost braces
+        106 |   while (df |> nrow() > 0) {
+            |                            ^
+     checkRd: (-1) rotate_dimensions-methods.Rd:76-82: Lost braces
+         76 | rotation = function(m, d) {
+            |                           ^
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     'library' or 'require' call not declared from: ‘forcats’
+     ```
+
+# tidyexposomics (1.2.0)
+
+* GitHub: <https://github.com/BioNomad/tidyexposomics>
+* Email: <mailto:jasonlaird5353@gmail.com>
+
+Run `revdepcheck::revdep_details(, "tidyexposomics")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘fenr:::fetch_go_genes_go’ ‘fenr:::fetch_go_terms’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+# topGO (2.66.0)
+
+* GitHub: <https://github.com/federicomarini/topGO>
+* Email: <mailto:marinif@uni-mainz.de>
+
+Run `revdepcheck::revdep_details(, "topGO")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     
+     groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     'library' or 'require' calls in package code:
+       ‘Rgraphviz’ ‘multtest’
+       Please use :: or requireNamespace() instead.
+       See section 'Suggested packages' in the 'Writing R Extensions' manual.
+     Missing object imported by a ':::' call: ‘globaltest:::globaltest’
+     ```
+
+# tradeSeq (1.28.0)
+
+* GitHub: <https://github.com/statOmics/tradeSeq>
+* Email: <mailto:hector.rouxdebezieux@berkeley.edu>
+
+Run `revdepcheck::revdep_details(, "tradeSeq")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘Biobase’ ‘igraph’
+       All declared Imports should be used.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     .plotSmoothers_conditions: no visible binding for global variable
+       ‘time’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:284-286)
+     .plotSmoothers_conditions: no visible binding for global variable
+       ‘gene_count’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:284-286)
+     .plotSmoothers_conditions: no visible binding for global variable
+       ‘lineage’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:288-290)
+     .plotSmoothers_conditions: no visible binding for global variable
+       ‘pCol’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:292-295)
+     .plotSmoothers_sce: no visible binding for global variable ‘time’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:139-141)
+     .plotSmoothers_sce: no visible binding for global variable ‘gene_count’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:139-141)
+     .plotSmoothers_sce: no visible binding for global variable ‘lineage’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:143-145)
+     .plotSmoothers_sce: no visible binding for global variable ‘pCol’
+       (/scratch/henrik/revdep/matrixStats/checks/tradeSeq/new/tradeSeq.Rcheck/00_pkg_src/tradeSeq/R/plotSmoothers.R:147-150)
+     Undefined global functions or variables:
+       X1 X2 dim1 dim2 gene_count l1 lineage pCol t1 time
+     Consider adding
+       importFrom("stats", "time")
+     to your NAMESPACE file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) fitGAM.Rd:151-154: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) fitGAM.Rd:155-156: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) fitGAM.Rd:157-158: Lost braces in \itemize; meant \describe ?
+     checkRd: (-1) fitGAM.Rd:159-160: Lost braces in \itemize; meant \describe ?
+     ```
+
+# TraianProt (1.0.0)
+
+* GitHub: <https://github.com/SamueldelaCamaraFuentes/TraianProt>
+* Email: <mailto:sdelacam@ucm.es>
+
+Run `revdepcheck::revdep_details(, "TraianProt")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     --- re-building ‘TraianProt.Rmd’ using rmarkdown
+     Testing for internet connectivity via https_proxy... failed.
+     
+     Quitting from TraianProt.Rmd:389-393 [functional-analysis]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error:
+     ! No internet connection detected. Please connect to the internet or try again later.
+     ---
+     Backtrace:
+         ▆
+      1. └─TraianProt::Goterms_finder(...)
+      2.   └─gprofiler2::gconvert(...) at TraianProt/R/functions.R:2885:9
+      3.     └─gprofiler2::gprofiler_request(url, body)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'TraianProt.Rmd' failed with diagnostics:
+     No internet connection detected. Please connect to the internet or try again later.
+     --- failed re-building ‘TraianProt.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘TraianProt.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# TRESS (1.20.0)
+
+* Email: <mailto:guozhenxing@cuhk.edu.cn>
+
+Run `revdepcheck::revdep_details(, "TRESS")` for more info
+
+## In both
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     log:
+       function(x, base)
+     log.lik_NB:
+       function(x, y, sx, sy, D, R, s, t)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) CallCandidates.Rd:61: Escaped LaTeX specials: \&
+     checkRd: (-1) CallCandidates.Rd:63: Escaped LaTeX specials: \&
+     checkRd: (-1) CallPeaks.multiRep.Rd:7: Escaped LaTeX specials: \&
+     checkRd: (-1) CallPeaks.paramEsti.Rd:10: Escaped LaTeX specials: \&
+     checkRd: (-1) CallPeaks.paramEsti.Rd:23: Escaped LaTeX specials: \&
+     checkRd: (-1) findBumps.Rd:8: Escaped LaTeX specials: \&
+     ```
+
+# TSENAT (1.0.0)
+
+* GitHub: <https://github.com/gallardoalba/TSENAT>
+* Email: <mailto:gallardoalba@pm.me>
+
+Run `revdepcheck::revdep_details(, "TSENAT")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       build/.gitkeep
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+# VanillaICE (1.76.0)
+
+* Email: <mailto:rscharpf@jhu.edu>
+
+Run `revdepcheck::revdep_details(, "VanillaICE")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     No methods found in package ‘oligoClasses’ for request: ‘mean’ when loading ‘crlmm’
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘BSgenome.Hsapiens.UCSC.hg18’ ‘MatrixGenerics’
+       All declared Imports should be used.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) TransitionParam.Rd:27: Lost braces; missing escapes or markup?
+         27 | computed as e^{-2*d/taup}, where d is the distance between markers
+            |               ^
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘FinalReport6872_baf.rds’ ‘FinalReport6872_gt.rds’
+       ‘FinalReport6872_lrr.rds’
+     ```
+
+# VISTA (1.2.0)
+
+* GitHub: <https://github.com/cparsania/VISTA>
+* Email: <mailto:chirag.parsania@gmail.com>
+
+Run `revdepcheck::revdep_details(, "VISTA")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     get_pca_plot: no visible binding for global variable ‘PC2’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:576-579)
+     get_pca_plot: no visible binding for global variable ‘PC1’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:628-634)
+     get_pca_plot: no visible binding for global variable ‘PC2’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:628-634)
+     get_umap_plot: no visible binding for global variable ‘UMAP1’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:936-939)
+     get_umap_plot: no visible binding for global variable ‘UMAP2’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:936-939)
+     get_umap_plot: no visible binding for global variable ‘UMAP1’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:941-944)
+     get_umap_plot: no visible binding for global variable ‘UMAP2’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/viz_related.R:941-944)
+     run_edger_analysis: no visible binding for global variable ‘regulation’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/utils-internal.R:650-651)
+     run_limma_analysis: no visible binding for global variable ‘regulation’
+       (/scratch/henrik/revdep/matrixStats/checks/VISTA/new/VISTA.Rcheck/00_pkg_src/VISTA/R/utils-internal.R:780-781)
+     Undefined global functions or variables:
+       ..count.. ..stratum.. Description Dim1 Dim2 PC1 PC2 UMAP1 UMAP2 Var1
+       Var2 avg_log2FC cell_type chr cluster comparison display_gene err
+       expr_x expr_y fc_dir gene gene_id gene_label gene_symbol group label
+       log10_baseMean log2FoldChange log2fc log2fc1 log2fc2 logFDR m
+       mean_score n name pos_mb regulation sample_comparisons score sd_score
+       status symbol value value_clipped x_dodge
+     ```
+
+# Voyager (1.16.0)
+
+* GitHub: <https://github.com/pachterlab/voyager>
+* Email: <mailto:lambda.calc29@gmail.com>
+
+Run `revdepcheck::revdep_details(, "Voyager")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     .get_tx_df: no visible global function definition for
+       ‘gdalParquetAvailable’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:38-39)
+     .get_tx_df : <anonymous>: no visible global function definition for
+       ‘gdalParquetAvailable’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:53-54)
+     .get_tx_df : <anonymous>: no visible global function definition for
+       ‘rowGeometryNames’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:55-71)
+     .get_tx_df : <anonymous>: no visible global function definition for
+       ‘readSelectTx’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:74)
+     .plot_var_sf: no visible binding for global variable ‘gene’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot.R:304-307)
+     plotBivariate: no visible binding for global variable ‘bi_class’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot.R:1455-1462)
+     plotGeometry: no visible binding for global variable ‘type’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot.R:1341-1342)
+     plotTxBin2D: no visible binding for global variable ‘X’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:126)
+     plotTxBin2D: no visible binding for global variable ‘Y’
+       (/scratch/henrik/revdep/matrixStats/checks/Voyager/new/Voyager.Rcheck/00_pkg_src/Voyager/R/plot-transcripts.R:126)
+     Undefined global functions or variables:
+       X Y bi_class gdalParquetAvailable gene getTechTxFields readSelectTx
+       rowGeometryNames type
+     ```
+
+# vsclust (1.16.0)
+
+* Email: <mailto:veits@bmb.sdu.dk>
+
+Run `revdepcheck::revdep_details(, "vsclust")` for more info
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     ...
+     > xx <- clusterProfiler::compareCluster(gcSample, fun="enrichKEGG",
+     +                      organism="hsa", pvalueCutoff=0.05)
+     Error in `yulab_abort()`:
+     ! Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl); https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages/kegg_category.rda (Failed to perform HTTP request.
+     Caused by error in `handle_data()`:
+     ! An unknown option was passed in to libcurl)
+     Backtrace:
+          ▆
+       1. └─clusterProfiler::compareCluster(...)
+       2.   └─plyr::llply(...)
+       3.     ├─base::structure(lapply(pieces, .fun, ...), dim = dim(pieces))
+       4.     └─base::lapply(pieces, .fun, ...)
+       5.       └─clusterProfiler (local) FUN(X[[i]], ...)
+       6.         ├─base::suppressMessages(fun(i, ...))
+       7.         │ └─base::withCallingHandlers(...)
+       8.         └─clusterProfiler (local) fun(i, ...)
+       9.           └─clusterProfiler::append_kegg_category(res)
+      10.             └─clusterProfiler:::kegg_category_data()
+      11.               └─clusterProfiler:::get_cached_kegg_data("category")
+      12.                 └─yulab.utils::download_yulab_file(...)
+      13.                   └─yulab.utils::yulab_abort(...)
+      14.                     └─rlang::abort(...)
+     Execution halted
+     ```
+
+*   checking dependencies in R code ... WARNING
+     ```
+     '::' or ':::' import not declared from: ‘methods’
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     Package listed in more than one of Depends, Imports, Suggests, Enhances:
+       ‘httr’
+     A package should be listed in only one of these fields.
+     ```
+
+*   checking top-level files ... NOTE
+     ```
+     File
+       LICENSE
+     is not mentioned in the DESCRIPTION file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     prepare_Rd: vsclust-package.Rd:29-31: Dropping empty section \seealso
+     prepare_Rd: vsclust-package.Rd:32-33: Dropping empty section \examples
+     ```
+
+# wateRmelon (2.20.0)
+
+* Email: <mailto:lschal@essex.ac.uk>
+
+Run `revdepcheck::revdep_details(, "wateRmelon")` for more info
+
+## In both
+
+*   checking dependencies in R code ... WARNING
+     ```
+     '::' or ':::' import not declared from: ‘R.utils’
+     Packages in Depends field not imported from:
+       ‘IlluminaHumanMethylation450kanno.ilmn12.hg19’ ‘matrixStats’
+       ‘methylumi’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     Unexported objects imported by ':::' calls:
+       ‘minfi:::.annoGet’ ‘minfi:::.availableAnnotation’
+       ‘minfi:::.isRGOrStop’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking Rd metadata ... WARNING
+     ```
+     Rd files with duplicated alias 'NChannelSetToMethyLumiSet2':
+       ‘NChannelSetToMethyLumiSet2.Rd’ ‘wm_internal.Rd’
+     Rd files with duplicated alias 'fot':
+       ‘dot-getManifestString.Rd’ ‘got.Rd’
+     Rd files with duplicated alias 'got':
+       ‘dot-getManifestString.Rd’ ‘got.Rd’
+     ```
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented code objects:
+       ‘detectP’
+     Undocumented data sets:
+       ‘ageCoefs’ ‘epicV2.controls’ ‘sex_coef’
+     Undocumented S4 methods:
+       generic 'adjustedDasen' and siglist 'MethyLumiSet'
+       generic 'adjustedDasen' and siglist 'MethylSet'
+       generic 'adjustedDasen' and siglist 'RGChannelSet'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking for code/documentation mismatches ... WARNING
+     ```
+     Codoc mismatches from Rd file 'readEPIC.Rd':
+     readEPIC
+       Code: function(idatPath, barcodes = NULL, pdat = NULL, parallel = F,
+                      n = T, oob = F, force = F, two = TRUE, ...)
+       Docs: function(idatPath, barcodes = NULL, pdat = NULL, parallel = F,
+                      n = T, oob = F, force = F, ...)
+       Argument names in code not in docs:
+         two
+       Mismatches in argument names:
+         Position: 8 Code: two Docs: ...
+     ```
+
+*   checking Rd \usage sections ... WARNING
+     ```
+     Undocumented arguments in Rd file 'canno.Rd'
+       ‘name’
+     
+     Undocumented arguments in Rd file 'dot-createAnnotation.Rd'
+       ‘object’
+     
+     Documented arguments not in \usage in Rd file 'dot-getManifestString.Rd':
+       ‘x’ ‘obj’ ‘fd’ ‘rn’
+     
+     Undocumented arguments in Rd file 'epicv2clean.default.Rd'
+       ‘x’
+     
+     Undocumented arguments in Rd file 'readPepo.Rd'
+       ‘oob’
+     Documented arguments not in \usage in Rd file 'readPepo.Rd':
+       ‘keep’
+     
+     Functions with \usage entries need to have the appropriate \alias
+     entries, and all their arguments documented.
+     The \usage entries must correspond to syntactically valid R code.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     Package listed in more than one of Depends, Imports, Suggests, Enhances:
+       ‘Biobase’
+     A package should be listed in only one of these fields.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       (/scratch/henrik/revdep/matrixStats/checks/wateRmelon/new/wateRmelon.Rcheck/00_pkg_src/wateRmelon/R/y_minfi.R:408-414)
+     uSexQN,RGChannelSet: no visible global function definition for
+       ‘preprocessRaw’
+       (/scratch/henrik/revdep/matrixStats/checks/wateRmelon/new/wateRmelon.Rcheck/00_pkg_src/wateRmelon/R/y_minfi.R:389)
+     Undefined global functions or variables:
+       .manifest .mclapply DNAStringSet
+       IlluminaHumanMethylation450kanno.ilmn12.hg19
+       IlluminaMethylationManifest MethylSet PATH_RES QCdata QCdata<-
+       RGChannelSetExtended addSex assay<- assays betas betas<- chainsaw
+       colCummaxs colData colMads colMeans2 colMedians colQuantiles colSds
+       detectionP epic.controls epic.ordering epicV2.controls
+       epicV2.ordering getAnnotation getAnnotationObject getBeta getCN
+       getControlAddress getGreen getManifest getManifestInfo getMeth
+       getNBeads getOOB getProbeInfo getProbeType getRed getSex getSnpBeta
+       getUnmeth head hm27.controls hm27.ordering hm450.controls
+       hm450.ordering intensitiesByChannel letterFrequency mapToGenome
+       mclapply metadata methylated methylated<- methylumiR n.sd
+       oligonucleotideFrequency pnorm preprocessNoob preprocessRaw
+       preprocessSWAN probeAnnotationsCategory projectName pvals pvals<-
+       rowMeans2 seqnames sex_coef subsetByLoci unmethylated unmethylated<-
+       warn
+     Consider adding
+       importFrom("stats", "pnorm")
+       importFrom("utils", "head")
+     to your NAMESPACE file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) combo.Rd:24: Lost braces; missing escapes or markup?
+         24 | and \code{phenoData} are joined on \code{sampleName} .  \code{featureData}  and {annotation} are taken from
+            |                                                                                 ^
+     ```
+
+*   checking Rd contents ... NOTE
+     ```
+     Argument items with no description in Rd file 'read.manifest.Rd':
+       ‘file’
+     Argument items with no description in Rd file 'wm_internal.Rd':
+       ‘mats’ ‘chans’ ‘parallel’ ‘protocol.data’ ‘IDAT’ ‘force’
+     ```
+
+# ZIHINAR1 (0.3.1)
+
+* Email: <mailto:fusheng.yang@uconn.edu>
+* GitHub mirror: <https://github.com/cran/ZIHINAR1>
+
+Run `revdepcheck::revdep_details(, "ZIHINAR1")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+# zinbwave (1.36.0)
+
+* GitHub: <https://github.com/drisso/zinbwave>
+* Email: <mailto:risso.davide@gmail.com>
 
 Run `revdepcheck::revdep_details(, "zinbwave")` for more info
 
-</details>
-
 ## In both
 
 *   checking Rd files ... NOTE
-    ```
-    checkRd: (-1) zinbSim.Rd:25: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) zinbSim.Rd:26: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) zinbSim.Rd:27: Lost braces in \itemize; \value handles \item{}{} directly
-    checkRd: (-1) zinbSim.Rd:28: Lost braces in \itemize; \value handles \item{}{} directly
-    ```
+     ```
+     checkRd: (-1) zinbSim.Rd:25: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) zinbSim.Rd:26: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) zinbSim.Rd:27: Lost braces in \itemize; \value handles \item{}{} directly
+     checkRd: (-1) zinbSim.Rd:28: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
 
-# zitools
+# zitools (1.8.0)
 
-<details>
-
-* Version: 1.0.0
-* GitHub: https://github.com/kreutz-lab/zitools
-* Source code: https://github.com/cran/zitools
-* Date/Publication: 2024-10-29
-* Number of recursive dependencies: 176
+* GitHub: <https://github.com/kreutz-lab/zitools>
+* Email: <mailto:carlotta.meyring@uniklinik-freiburg.de>
 
 Run `revdepcheck::revdep_details(, "zitools")` for more info
-
-</details>
 
 ## In both
 
 *   checking for code/documentation mismatches ... WARNING
-    ```
-    Codoc mismatches from Rd file 'rowQuantiles.Rd':
-    \S4method{rowQuantiles}{Zi}
-      Code: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
-                     = 1, by = 0.25), na.rm = FALSE, type = 7L, digits =
-                     7L, ..., useNames = TRUE, drop = TRUE)
-      Docs: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
-                     = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
-                     useNames = TRUE, drop = TRUE)
-      Argument names in code not in docs:
-        digits
-    ...
-                     = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
-                     useNames = TRUE, drop = TRUE)
-      Argument names in code not in docs:
-        digits
-      Mismatches in argument names:
-        Position: 7 Code: digits Docs: ...
-        Position: 8 Code: ... Docs: useNames
-        Position: 9 Code: useNames Docs: drop
-      Mismatches in argument default values:
-        Name: 'na.rm' Code: FALSE Docs: TRUE
-    ```
-
-*   checking re-building of vignette outputs ... WARNING
-    ```
-    Error(s) in re-building vignettes:
-      ...
-    --- re-building ‘zitools_tutorial.Rmd’ using rmarkdown
-    ! LaTeX Error: File `titling.sty' not found.
-    
-    ! Emergency stop.
-    <read *> 
-    
-    Error: processing vignette 'zitools_tutorial.Rmd' failed with diagnostics:
-    LaTeX failed to compile /c4/home/henrik/repositories/matrixStats/revdep/checks/zitools/new/zitools.Rcheck/vign_test/zitools/vignettes/zitools_tutorial.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See zitools_tutorial.log for more info.
-    --- failed re-building ‘zitools_tutorial.Rmd’
-    
-    SUMMARY: processing the following file failed:
-      ‘zitools_tutorial.Rmd’
-    
-    Error: Vignette re-building failed.
-    Execution halted
-    ```
+     ```
+     ...
+                      = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
+                      useNames = TRUE, drop = TRUE)
+       Argument names in code not in docs:
+         digits
+       Mismatches in argument names:
+         Position: 7 Code: digits Docs: ...
+         Position: 8 Code: ... Docs: useNames
+         Position: 9 Code: useNames Docs: drop
+       Mismatches in argument default values:
+         Name: 'na.rm' Code: FALSE Docs: TRUE
+     \S4method{colQuantiles}{Zi}
+       Code: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
+                      = 1, by = 0.25), na.rm = FALSE, type = 7L, digits =
+                      7L, ..., useNames = TRUE, drop = TRUE)
+       Docs: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
+                      = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
+                      useNames = TRUE, drop = TRUE)
+       Argument names in code not in docs:
+         digits
+       Mismatches in argument names:
+         Position: 7 Code: digits Docs: ...
+         Position: 8 Code: ... Docs: useNames
+         Position: 9 Code: useNames Docs: drop
+       Mismatches in argument default values:
+         Name: 'na.rm' Code: FALSE Docs: TRUE
+     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
-    ```
-    License stub is invalid DCF.
-    ```
+     ```
+     License stub is invalid DCF.
+     ```
 
 *   checking R code for possible problems ... NOTE
-    ```
-    calcWeights: no visible global function definition for ‘predict’
-    omit_str_zero: no visible global function definition for ‘predict’
-    Undefined global functions or variables:
-      predict
-    Consider adding
-      importFrom("stats", "predict")
-    to your NAMESPACE file.
-    ```
+     ```
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:114)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:117-118)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:119-120)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:123-124)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:125-126)
+     omit_str_zero: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:51-54)
+     Undefined global functions or variables:
+       predict
+     Consider adding
+       importFrom("stats", "predict")
+     to your NAMESPACE file.
+     ```
 

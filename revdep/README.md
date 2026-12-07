@@ -1,538 +1,621 @@
 # Platform
 
-|field    |value                                                 |
-|:--------|:-----------------------------------------------------|
-|version  |R version 4.4.2 (2024-10-31)                          |
-|os       |Rocky Linux 8.10 (Green Obsidian)                     |
-|system   |x86_64, linux-gnu                                     |
-|ui       |X11                                                   |
-|language |en                                                    |
-|collate  |en_US.UTF-8                                           |
-|ctype    |en_US.UTF-8                                           |
-|tz       |America/Los_Angeles                                   |
-|date     |2024-12-28                                            |
-|pandoc   |3.6 @ /software/c4/cbi/software/pandoc-3.6/bin/pandoc |
+|field    |value                                                                  |
+|:--------|:----------------------------------------------------------------------|
+|version  |R version 4.6.2 (2026-10-29)                                           |
+|os       |Rocky Linux 8.10 (Green Obsidian)                                      |
+|system   |x86_64, linux-gnu                                                      |
+|ui       |X11                                                                    |
+|language |(EN)                                                                   |
+|collate  |en_US.UTF-8                                                            |
+|ctype    |en_US.UTF-8                                                            |
+|tz       |America/Los_Angeles                                                    |
+|date     |2026-12-07                                                             |
+|pandoc   |3.11 @ /wynton/home/cbi/shared/software/CBI/pandoc-3.11/bin/pandoc     |
+|quarto   |1.11.9 @ /wynton/home/cbi/shared/software/CBI/quarto-1.11.9/bin/quarto |
 
 # Dependencies
 
 |package     |old   |new        |Δ  |
 |:-----------|:-----|:----------|:--|
-|matrixStats |1.4.1 |1.4.1-9007 |*  |
+|matrixStats |1.5.0 |1.5.0-9000 |*  |
 
 # Revdeps
 
-## Failed to check (2)
+## Failed to check (10)
 
-|package       |version |error |warning |note |
-|:-------------|:-------|:-----|:-------|:----|
-|[flowWorkspace](failures.md#flowworkspace)|4.18.0  |1     |        |     |
-|[graper](failures.md#graper)|1.22.0  |1     |        |     |
+|package           |version |error  |warning |note |
+|:-----------------|:-------|:------|:-------|:----|
+|BSgenome          |?       |       |        |     |
+|[BulkSignalR](failures.md#bulksignalr)|1.6.0   |1      |        |     |
+|celda             |?       |       |        |     |
+|[QFeaturesGUI](failures.md#qfeaturesgui)|1.0.0   |1      |        |     |
+|[scMET](failures.md#scmet)|1.15.0  |1      |        |     |
+|SingleCellSignalR |?       |       |        |     |
+|[SpaNorm](failures.md#spanorm)|1.8.0   |1      |        |     |
+|[StatescopeR](failures.md#statescoper)|1.2.0   |__+1__ |        |1    |
+|variancePartition |?       |       |        |     |
+|WeMix             |?       |       |        |     |
 
-## New problems (1)
+## All (577)
 
-|package |version |error |warning |note   |
-|:-------|:-------|:-----|:-------|:------|
-|[locaR](problems.md#locar)|0.1.2   |      |        |__+1__ |
-
-## All (497)
-
-|package                         |version |error |warning |note   |
-|:-------------------------------|:-------|:-----|:-------|:------|
-|[abcrf](problems.md#abcrf)      |1.9     |      |        |1      |
-|ablasso                         |1.0     |      |        |       |
-|ACNE                            |0.9.1   |      |        |       |
-|ActivityIndex                   |0.3.7   |      |        |       |
-|adproclus                       |2.0.0   |      |        |       |
-|[airpart](problems.md#airpart)  |1.14.0  |      |        |1      |
-|[AlpsNMR](problems.md#alpsnmr)  |4.8.0   |1     |        |       |
-|[AMARETTO](problems.md#amaretto)|1.22.0  |      |1       |4      |
-|[amplican](problems.md#amplican)|1.28.0  |      |        |5      |
-|antiProfiles                    |1.46.0  |      |        |       |
-|[apollo](problems.md#apollo)    |0.3.4   |      |        |1      |
-|[aroma.affymetrix](problems.md#aromaaffymetrix)|3.2.2   |      |        |1      |
-|aroma.cn                        |1.7.1   |      |        |       |
-|[aroma.core](problems.md#aromacore)|3.3.1   |      |        |1      |
-|[aroma.light](problems.md#aromalight)|3.36.0  |      |        |1      |
-|aSPU                            |1.50    |      |        |       |
-|atena                           |1.12.0  |      |        |       |
-|[autonomics](problems.md#autonomics)|1.14.6  |      |        |2      |
-|[bage](problems.md#bage)        |0.7.4   |      |        |1      |
-|[bahc](problems.md#bahc)        |0.3.0   |      |        |1      |
-|[Banksy](problems.md#banksy)    |1.2.0   |      |        |2      |
-|[BASiCS](problems.md#basics)    |2.18.0  |      |        |2      |
-|[BatchQC](problems.md#batchqc)  |2.2.0   |      |        |1      |
-|[BayesfMRI](problems.md#bayesfmri)|0.3.11  |      |        |2      |
-|[BayesianPlatformDesignTimeTrend](problems.md#bayesianplatformdesigntimetrend)|1.2.3   |      |        |2      |
-|BayesTwin                       |1.0     |      |        |       |
-|[bcf](problems.md#bcf)          |2.0.2   |      |        |2      |
-|bigstep                         |1.1.1   |      |        |       |
-|BindingSiteFinder               |2.4.0   |      |        |       |
-|[bingat](problems.md#bingat)    |1.3     |      |        |1      |
-|binsreg                         |1.1     |      |        |       |
-|[BioNERO](problems.md#bionero)  |1.14.0  |      |        |2      |
-|[biscuiteer](problems.md#biscuiteer)|1.20.0  |      |1       |3      |
-|[blackbox](problems.md#blackbox)|1.1.46  |      |        |1      |
-|[BloodGen3Module](problems.md#bloodgen3module)|1.14.0  |      |1       |1      |
-|[bmm](problems.md#bmm)          |1.0.1   |      |        |1      |
-|[bnbc](problems.md#bnbc)        |1.28.0  |      |        |1      |
-|[bnclassify](problems.md#bnclassify)|0.4.8   |1     |        |1      |
-|[bnem](problems.md#bnem)        |1.14.0  |      |        |1      |
-|BREADR                          |1.0.2   |      |        |       |
-|BRISC                           |1.0.6   |      |        |       |
-|[brms](problems.md#brms)        |2.22.0  |      |        |2      |
-|[BSgenome](problems.md#bsgenome)|1.74.0  |1     |1       |3      |
-|bspcov                          |1.0.1   |      |        |       |
-|[BSW](problems.md#bsw)          |0.1.1   |      |        |1      |
-|[bulkAnalyseR](problems.md#bulkanalyser)|1.1.0   |      |        |1      |
-|[bumphunter](problems.md#bumphunter)|1.48.0  |      |        |4      |
-|calmate                         |0.13.0  |      |        |       |
-|Canek                           |0.2.5   |      |        |       |
-|[CARBayesST](problems.md#carbayesst)|4.0     |      |        |1      |
-|[cardelino](problems.md#cardelino)|1.8.0   |      |        |1      |
-|[CATALYST](problems.md#catalyst)|1.30.2  |      |        |2      |
-|[causalOT](problems.md#causalot)|1.0.2   |      |        |2      |
-|[CDI](problems.md#cdi)          |1.4.0   |      |        |1      |
-|[celda](problems.md#celda)      |1.22.0  |      |        |4      |
-|[CelliD](problems.md#cellid)    |1.14.0  |      |1       |2      |
-|[cellmigRation](problems.md#cellmigration)|1.14.0  |      |        |1      |
-|[cellWise](problems.md#cellwise)|2.5.3   |      |        |1      |
-|[CEMiTool](problems.md#cemitool)|1.30.0  |      |        |2      |
-|[ChAMP](problems.md#champ)      |2.36.0  |      |2       |6      |
-|[ChemoSpec2D](problems.md#chemospec2d)|0.5.0   |1     |        |       |
-|Chicago                         |1.34.0  |      |        |       |
-|[ChIPpeakAnno](problems.md#chippeakanno)|3.40.0  |3     |        |1      |
-|[cifti](problems.md#cifti)      |0.4.5   |      |        |1      |
-|CIPerm                          |0.2.3   |      |        |       |
-|[cliqueMS](problems.md#cliquems)|1.20.0  |      |        |2      |
-|Clomial                         |1.42.0  |      |        |       |
-|[clusterExperiment](problems.md#clusterexperiment)|2.26.0  |      |2       |6      |
-|[clustifyr](problems.md#clustifyr)|1.18.0  |      |        |2      |
-|[cmapR](problems.md#cmapr)      |1.18.0  |      |        |3      |
-|[cna](problems.md#cna)          |3.6.2   |      |1       |1      |
-|cnaOpt                          |0.5.2   |      |        |       |
-|[CNVScope](problems.md#cnvscope)|3.7.2   |      |        |3      |
-|coconots                        |1.1.3   |      |        |       |
-|cohetsurr                       |1.0     |      |        |       |
-|[coin](problems.md#coin)        |1.4-3   |      |1       |       |
-|COINr                           |1.1.14  |      |        |       |
-|cointmonitoR                    |0.1.0   |      |        |       |
-|cointReg                        |0.2.0   |      |        |       |
-|[cola](problems.md#cola)        |2.12.0  |      |        |1      |
-|colorrepel                      |0.3.0   |      |        |       |
-|[compcodeR](problems.md#compcoder)|1.42.0  |      |        |2      |
-|[ComplexHeatmap](problems.md#complexheatmap)|2.22.0  |      |        |1      |
-|[condiments](problems.md#condiments)|1.14.0  |      |        |1      |
-|conformalbayes                  |0.1.2   |      |        |       |
-|[conquer](problems.md#conquer)  |1.3.3   |      |        |1      |
-|[consensus](problems.md#consensus)|1.24.0  |      |        |1      |
-|[cophescan](problems.md#cophescan)|1.4.1   |      |        |1      |
-|CopulaGAMM                      |0.4.1   |      |        |       |
-|[corrcoverage](problems.md#corrcoverage)|1.2.1   |      |        |4      |
-|cosinor2                        |0.2.1   |      |        |       |
-|countts                         |0.1.0   |      |        |       |
-|CpGFilter                       |1.1     |      |        |       |
-|[CRISPRball](problems.md#crisprball)|1.2.0   |      |        |2      |
-|[crlmm](problems.md#crlmm)      |1.64.0  |      |1       |5      |
-|csdR                            |1.12.0  |      |        |       |
-|[cSEM](problems.md#csem)        |0.5.0   |      |        |2      |
-|CureDepCens                     |0.1.0   |      |        |       |
-|cvCovEst                        |1.2.2   |      |        |       |
-|[cytofQC](problems.md#cytofqc)  |1.6.0   |      |        |1      |
-|[cytomapper](problems.md#cytomapper)|1.18.0  |      |        |2      |
-|cytoMEM                         |1.10.0  |      |        |       |
-|DAMOCLES                        |2.3     |      |        |       |
-|[DCATS](problems.md#dcats)      |1.4.0   |      |        |4      |
-|DCLEAR                          |1.0.13  |      |        |       |
-|[ddtlcm](problems.md#ddtlcm)    |0.2.1   |      |        |1      |
-|[dearseq](problems.md#dearseq)  |1.18.0  |      |        |1      |
-|decompr                         |6.4.0   |      |        |       |
-|deconvR                         |1.12.0  |      |        |       |
-|[DelayedMatrixStats](problems.md#delayedmatrixstats)|1.28.0  |      |        |1      |
-|[DELocal](problems.md#delocal)  |1.6.0   |      |        |1      |
-|[DeMixT](problems.md#demixt)    |1.22.0  |      |3       |4      |
-|DepCens                         |0.2.3   |      |        |       |
-|[DepecheR](problems.md#depecher)|1.22.0  |      |        |2      |
-|DepInfeR                        |1.10.0  |      |        |       |
-|[DEqMS](problems.md#deqms)      |1.24.0  |      |        |2      |
-|[DESeq2](problems.md#deseq2)    |1.46.0  |      |        |1      |
-|[detrendr](problems.md#detrendr)|0.6.15  |      |        |2      |
-|[DHS.rates](problems.md#dhsrates)|0.9.2   |      |        |1      |
-|[diffUTR](problems.md#diffutr)  |1.14.0  |      |        |2      |
-|[Dino](problems.md#dino)        |1.12.0  |      |        |1      |
-|[disbayes](problems.md#disbayes)|1.1.0   |1     |        |2      |
-|[DiscoRhythm](problems.md#discorhythm)|1.22.0  |      |        |3      |
-|DisHet                          |1.0.0   |      |        |       |
-|DMCFB                           |1.20.0  |      |        |       |
-|[dmrseq](problems.md#dmrseq)    |1.26.0  |      |        |2      |
-|DMtest                          |1.0.0   |      |        |       |
-|[Doscheda](problems.md#doscheda)|1.28.0  |      |        |2      |
-|doseR                           |1.22.0  |      |        |       |
-|dplR                            |1.7.7   |      |        |       |
-|[DSWE](problems.md#dswe)        |1.8.2   |      |        |1      |
-|[dwp](problems.md#dwp)          |1.1     |      |        |1      |
-|dynamicSDM                      |1.3.4   |      |        |       |
-|[eaf](problems.md#eaf)          |2.5.1   |      |        |1      |
-|[easier](problems.md#easier)    |1.12.0  |      |        |2      |
-|ecospat                         |4.1.1   |      |        |       |
-|eGST                            |1.0.0   |      |        |       |
-|[EMDomics](problems.md#emdomics)|2.36.0  |      |        |3      |
-|EMMAgeo                         |0.9.7   |      |        |       |
-|[ENmix](problems.md#enmix)      |1.42.0  |      |        |1      |
-|[EnrichedHeatmap](problems.md#enrichedheatmap)|1.36.0  |      |        |1      |
-|[EpiDISH](problems.md#epidish)  |2.22.0  |      |2       |1      |
-|[epimutacions](problems.md#epimutacions)|1.10.0  |1     |        |3      |
-|[epistasisGA](problems.md#epistasisga)|1.8.0   |      |        |2      |
-|epivizrData                     |1.34.0  |      |        |       |
-|[eseis](problems.md#eseis)      |0.8.0   |      |        |2      |
-|[EstimationTools](problems.md#estimationtools)|4.0.0   |      |        |1      |
-|[evaluomeR](problems.md#evaluomer)|1.22.0  |      |3       |3      |
-|[EventPointer](problems.md#eventpointer)|3.14.0  |      |        |3      |
-|ExceedanceTools                 |1.3.6   |      |        |       |
-|[ExCluster](problems.md#excluster)|1.24.0  |      |        |1      |
-|[ExpHunterSuite](problems.md#exphuntersuite)|1.14.0  |1     |        |3      |
-|[ExpressionNormalizationWorkflow](problems.md#expressionnormalizationworkflow)|1.32.0  |      |2       |5      |
-|[expss](problems.md#expss)      |0.11.6  |      |        |1      |
-|[extraChIPs](problems.md#extrachips)|1.10.0  |      |        |2      |
-|FADA                            |1.3.5   |      |        |       |
-|fairsubset                      |1.0     |      |        |       |
-|familial                        |1.0.7   |      |        |       |
-|[fastcpd](problems.md#fastcpd)  |0.14.6  |      |        |1      |
-|[FastPCS](problems.md#fastpcs)  |0.1.4   |      |        |1      |
-|[FastRCS](problems.md#fastrcs)  |0.0.9   |      |        |1      |
-|FateID                          |0.2.2   |      |        |       |
-|[FDb.FANTOM4.promoters.hg19](problems.md#fdbfantom4promotershg19)|1.0.0   |      |1       |3      |
-|[FEAST](problems.md#feast)      |1.14.0  |      |        |2      |
-|felp                            |0.6.0   |      |        |       |
-|fergm                           |1.1.4   |      |        |       |
-|[fipp](problems.md#fipp)        |1.0.0   |      |        |2      |
-|[fishpond](problems.md#fishpond)|2.12.0  |1     |        |2      |
-|flexmsm                         |0.1.2   |      |        |       |
-|flocker                         |1.0-0   |      |        |       |
-|[flowCore](problems.md#flowcore)|2.18.0  |      |4       |3      |
-|[flowGraph](problems.md#flowgraph)|1.14.0  |      |        |3      |
-|[flowWorkspace](failures.md#flowworkspace)|4.18.0  |1     |        |       |
-|fMRItools                       |0.4.7   |      |        |       |
-|[footBayes](problems.md#footbayes)|0.2.0   |      |        |1      |
-|[FRASER](problems.md#fraser)    |2.2.0   |      |1       |4      |
-|[funcharts](problems.md#funcharts)|1.6.0   |      |        |1      |
-|[funtooNorm](problems.md#funtoonorm)|1.30.0  |      |2       |2      |
-|GAD                             |2.0     |      |        |       |
-|[gap](problems.md#gap)          |1.6     |      |        |3      |
-|gcapc                           |1.30.0  |      |        |       |
-|[gDNAx](problems.md#gdnax)      |1.4.0   |      |        |1      |
-|[GenEst](problems.md#genest)    |1.4.9   |      |        |1      |
-|[geneticae](problems.md#geneticae)|0.4.0   |      |        |1      |
-|[GeneTonic](problems.md#genetonic)|3.0.0   |      |        |1      |
-|[genomation](problems.md#genomation)|1.38.0  |      |1       |4      |
-|[GenomAutomorphism](problems.md#genomautomorphism)|1.8.0   |      |1       |       |
-|[geocmeans](problems.md#geocmeans)|0.3.4   |      |        |1      |
-|GeoThinneR                      |1.1.0   |      |        |       |
-|[geva](problems.md#geva)        |1.14.0  |      |1       |       |
-|[ggdmc](problems.md#ggdmc)      |0.2.6.0 |      |        |3      |
-|[GGPA](problems.md#ggpa)        |1.18.0  |      |        |4      |
-|[GJRM](problems.md#gjrm)        |0.2-6.7 |      |        |1      |
-|[glmGamPoi](problems.md#glmgampoi)|1.18.0  |      |        |2      |
-|GLMMadaptive                    |0.9-1   |      |        |       |
-|glossa                          |1.0.0   |      |        |       |
-|GNET2                           |1.22.0  |      |        |       |
-|[GPGame](problems.md#gpgame)    |1.2.0   |      |        |1      |
-|[GPUmatrix](problems.md#gpumatrix)|1.0.2   |      |1       |       |
-|grandR                          |0.2.5   |      |        |       |
-|[GRaNIE](problems.md#granie)    |1.10.0  |      |        |2      |
-|[graper](failures.md#graper)    |1.22.0  |1     |        |       |
-|graphicalMCP                    |0.2.6   |      |        |       |
-|[GUIDEseq](problems.md#guideseq)|1.36.0  |      |1       |3      |
-|GUniFrac                        |1.8     |      |        |       |
-|[Gviz](problems.md#gviz)        |1.50.0  |      |        |1      |
-|gwasurvivr                      |1.24.0  |      |        |       |
-|[GWENA](problems.md#gwena)      |1.16.0  |      |2       |1      |
-|[HACSim](problems.md#hacsim)    |1.0.6-1 |      |        |2      |
-|haldensify                      |0.2.3   |      |        |       |
-|[Harman](problems.md#harman)    |1.34.0  |      |        |1      |
-|[hbamr](problems.md#hbamr)      |2.3.2   |      |        |2      |
-|[HDSpatialScan](problems.md#hdspatialscan)|1.0.4   |      |        |1      |
-|[hermes](problems.md#hermes)    |1.10.0  |      |        |1      |
-|HERON                           |1.4.0   |      |        |       |
-|[hipathia](problems.md#hipathia)|3.6.0   |      |1       |2      |
-|[Hmsc](problems.md#hmsc)        |3.0-13  |      |        |1      |
-|[Holomics](problems.md#holomics)|1.1.1   |      |        |2      |
-|HonestDiD                       |0.2.6   |      |        |       |
-|[hubEnsembles](problems.md#hubensembles)|0.1.9   |      |        |1      |
-|[ICBioMark](problems.md#icbiomark)|0.1.4   |      |        |1      |
-|icpack                          |0.1.0   |      |        |       |
-|IMIFA                           |2.2.0   |      |        |       |
-|[immApex](problems.md#immapex)  |1.0.4   |3     |        |       |
-|ImpactEffectsize                |0.7     |      |        |       |
-|[incidental](problems.md#incidental)|0.1     |      |        |1      |
-|InDisc                          |1.1.0   |      |        |       |
-|[iNETgrate](problems.md#inetgrate)|1.4.0   |      |1       |       |
-|[InfiniumPurify](problems.md#infiniumpurify)|1.3.1   |      |        |1      |
-|Infusion                        |2.2.0   |      |        |       |
-|[iPath](problems.md#ipath)      |1.12.0  |      |        |3      |
-|iperform                        |0.0.3   |      |        |       |
-|[irace](problems.md#irace)      |4.1     |      |1       |1      |
-|iraceplot                       |2.0.0   |      |        |       |
-|[JMbayes2](problems.md#jmbayes2)|0.5-0   |      |        |1      |
-|JointFPM                        |1.2.1   |      |        |       |
-|jointseg                        |1.0.2   |      |        |       |
-|[kgschart](problems.md#kgschart)|1.3.5   |      |        |1      |
-|[kissDE](problems.md#kissde)    |1.26.0  |      |1       |       |
-|[kpmt](problems.md#kpmt)        |0.1.0   |      |        |1      |
-|latrend                         |1.6.1   |      |        |       |
-|LDM                             |6.0.1   |      |        |       |
-|[ldsep](problems.md#ldsep)      |2.1.5   |      |        |2      |
-|[lemur](problems.md#lemur)      |1.4.0   |      |1       |2      |
-|[LFDREmpiricalBayes](problems.md#lfdrempiricalbayes)|1.0     |      |1       |       |
-|lfproQC                         |1.4.0   |      |        |       |
-|liminal                         |0.1.2   |      |        |       |
-|limorhyde                       |1.0.1   |      |        |       |
-|[Linnorm](problems.md#linnorm)  |2.30.0  |      |1       |3      |
-|localgauss                      |0.41    |      |        |       |
-|[locaR](problems.md#locar)      |0.1.2   |      |        |__+1__ |
-|loo                             |2.8.0   |      |        |       |
-|LS2Wstat                        |2.1-5   |      |        |       |
-|[LSAmitR](problems.md#lsamitr)  |1.0-3   |      |        |2      |
-|[lspartition](problems.md#lspartition)|0.4     |      |        |1      |
-|ltmle                           |1.3-0   |      |        |       |
-|[Luminescence](problems.md#luminescence)|0.9.26  |      |        |1      |
-|[M3Drop](problems.md#m3drop)    |1.32.0  |      |        |4      |
-|[maEndToEnd](problems.md#maendtoend)|2.26.0  |1     |1       |4      |
-|[magpie](problems.md#magpie)    |1.6.0   |      |1       |2      |
-|maic                            |0.1.4   |      |        |       |
-|[MatrixGenerics](problems.md#matrixgenerics)|1.18.0  |      |        |1      |
-|matrixTests                     |0.2.3   |      |        |       |
-|mbsts                           |3.0     |      |        |       |
-|[mcmcsae](problems.md#mcmcsae)  |0.7.8   |      |        |1      |
-|[MEAL](problems.md#meal)        |1.36.0  |1     |2       |3      |
-|MEDseq                          |1.4.1   |      |        |       |
-|[memes](problems.md#memes)      |1.14.0  |      |1       |1      |
-|[metabCombiner](problems.md#metabcombiner)|1.16.0  |      |        |1      |
-|[MetabolicSurv](problems.md#metabolicsurv)|1.1.2   |      |        |1      |
-|[metagenomeSeq](problems.md#metagenomeseq)|1.46.0  |1     |        |       |
-|[metamicrobiomeR](problems.md#metamicrobiomer)|1.2     |      |        |1      |
-|[MetaNeighbor](problems.md#metaneighbor)|1.26.0  |      |        |2      |
-|[methrix](problems.md#methrix)  |1.20.0  |      |        |1      |
-|[MethylAid](problems.md#methylaid)|1.40.0  |      |1       |       |
-|[methylationArrayAnalysis](problems.md#methylationarrayanalysis)|1.29.0  |1     |1       |3      |
-|[methylumi](problems.md#methylumi)|2.52.0  |      |        |8      |
-|mgcViz                          |0.1.11  |      |        |       |
-|miclust                         |1.2.8   |      |        |       |
-|MicrobiomeStat                  |1.2     |      |        |       |
-|miesmuschel                     |0.0.4-2 |      |        |       |
-|[migest](problems.md#migest)    |2.0.4   |      |        |1      |
-|[miloR](problems.md#milor)      |2.2.0   |      |        |3      |
-|MiMIR                           |1.5     |      |        |       |
-|[MinimumDistance](problems.md#minimumdistance)|1.50.0  |      |4       |4      |
-|[miRecSurv](problems.md#mirecsurv)|1.0.2   |      |        |1      |
-|[mixOmics](problems.md#mixomics)|6.30.0  |      |        |2      |
-|[mnem](problems.md#mnem)        |1.22.0  |      |        |1      |
-|[moanin](problems.md#moanin)    |1.14.0  |1     |        |3      |
-|[MOCHA](problems.md#mocha)      |1.1.0   |      |        |1      |
-|MoEClust                        |1.5.2   |      |        |       |
-|[monocle](problems.md#monocle)  |2.34.0  |      |1       |2      |
-|[moocore](problems.md#moocore)  |0.1.2   |      |        |1      |
-|[MOSim](problems.md#mosim)      |2.2.0   |      |1       |3      |
-|[motifbreakR](problems.md#motifbreakr)|2.20.0  |2     |1       |4      |
-|motifTestR                      |1.2.1   |      |        |       |
-|[mrfDepth](problems.md#mrfdepth)|1.0.17  |      |        |1      |
-|msImpute                        |1.16.0  |      |        |       |
-|[msqrob2](problems.md#msqrob2)  |1.14.1  |      |        |2      |
-|[mult.latent.reg](problems.md#multlatentreg)|0.2.1   |      |        |1      |
-|[MultiBD](problems.md#multibd)  |0.2.0   |      |1       |2      |
-|multinomialLogitMix             |1.1     |      |        |       |
-|[multistateQTL](problems.md#multistateqtl)|1.2.0   |      |        |1      |
-|multivarious                    |0.2.0   |      |        |       |
-|[muscat](problems.md#muscat)    |1.20.0  |      |        |3      |
-|[muscData](problems.md#muscdata)|1.20.0  |      |1       |3      |
-|[mvgam](problems.md#mvgam)      |1.1.3   |      |        |3      |
-|[mvpd](problems.md#mvpd)        |0.0.4   |      |        |1      |
-|[mzipmed](problems.md#mzipmed)  |1.4.0   |      |        |1      |
-|nandb                           |2.1.0   |      |        |       |
-|[NanoStringDiff](problems.md#nanostringdiff)|1.36.0  |      |2       |2      |
-|nbconv                          |1.0.1   |      |        |       |
-|[nearBynding](problems.md#nearbynding)|1.16.0  |      |        |1      |
-|nempi                           |1.14.0  |      |        |       |
-|nestedcv                        |0.7.12  |      |        |       |
-|[netZooR](problems.md#netzoor)  |1.10.0  |1     |        |4      |
-|neurobase                       |1.32.4  |      |        |       |
-|[nn2poly](problems.md#nn2poly)  |0.1.2   |      |        |2      |
-|[nnSVG](problems.md#nnsvg)      |1.10.0  |      |        |1      |
-|[NormalyzerDE](problems.md#normalyzerde)|1.24.0  |      |1       |2      |
-|nparMD                          |0.2.1   |      |        |       |
-|[numbat](problems.md#numbat)    |1.4.2   |      |        |3      |
-|obfuscatoR                      |0.2.2   |      |        |       |
-|occupancy                       |1.2     |      |        |       |
-|ODT                             |1.0.0   |      |        |       |
-|[omicplotR](problems.md#omicplotr)|1.26.0  |      |        |2      |
-|[omicsPrint](problems.md#omicsprint)|1.26.0  |1     |1       |1      |
-|[omicsViewer](problems.md#omicsviewer)|1.10.0  |      |        |1      |
-|omicwas                         |0.8.0   |      |        |       |
-|[OncoBayes2](problems.md#oncobayes2)|0.8-9   |      |        |5      |
-|[OptHoldoutSize](problems.md#optholdoutsize)|0.1.0.0 |      |        |1      |
-|[OptimalDesign](problems.md#optimaldesign)|1.0.1   |      |        |2      |
-|Ostats                          |0.2.0   |      |        |       |
-|[OUTRIDER](problems.md#outrider)|1.24.0  |      |1       |5      |
-|[pandaR](problems.md#pandar)    |1.38.0  |      |2       |2      |
-|[pARI](problems.md#pari)        |1.1.2   |      |        |1      |
-|[PathoStat](problems.md#pathostat)|1.32.0  |      |        |1      |
-|[pcaMethods](problems.md#pcamethods)|1.98.0  |      |        |1      |
-|pecora                          |0.1.1   |      |        |       |
-|[penppml](problems.md#penppml)  |0.2.3   |      |        |2      |
-|PepSetTest                      |1.0.0   |      |        |       |
-|[PepsNMR](problems.md#pepsnmr)  |1.24.0  |      |        |1      |
-|pgKDEsphere                     |1.0.1   |      |        |       |
-|[phosphonormalizer](problems.md#phosphonormalizer)|1.30.0  |      |        |1      |
-|[Pigengene](problems.md#pigengene)|1.32.0  |      |1       |3      |
-|PINSPlus                        |2.0.7   |      |        |       |
-|[pipeComp](problems.md#pipecomp)|1.16.0  |      |        |5      |
-|[PlackettLuce](problems.md#plackettluce)|0.4.3   |      |        |1      |
-|[pmp](problems.md#pmp)          |1.18.0  |      |        |1      |
-|[PolySTest](problems.md#polystest)|1.0.2   |      |1       |3      |
-|POMaSPU                         |1.0.0   |      |        |       |
-|posterior                       |1.6.0   |      |        |       |
-|[priorsense](problems.md#priorsense)|1.0.4   |      |        |1      |
-|[PRONE](problems.md#prone)      |1.0.0   |      |        |2      |
-|[ProteoDisco](problems.md#proteodisco)|1.12.0  |      |2       |3      |
-|[ProteoMM](problems.md#proteomm)|1.24.0  |      |        |1      |
-|PSCBS                           |0.67.0  |      |        |       |
-|PSIM                            |0.1.0   |      |        |       |
-|[QDNAseq](problems.md#qdnaseq)  |1.42.0  |      |1       |       |
-|Qest                            |1.0.1   |      |        |       |
-|[QFeatures](problems.md#qfeatures)|1.16.0  |      |1       |2      |
-|Qindex                          |0.1.7   |      |        |       |
-|RAC                             |1.5.5   |      |        |       |
-|[RaceID](problems.md#raceid)    |0.3.9   |      |        |1      |
-|[rADA](problems.md#rada)        |1.1.9   |1     |        |2      |
-|[RadioGx](problems.md#radiogx)  |2.10.0  |      |        |2      |
-|ramr                            |1.14.0  |      |        |       |
-|RandomForestsGLS                |0.1.5   |      |        |       |
-|randomGLM                       |1.10-1  |      |        |       |
-|randomizationInference          |1.0.4   |      |        |       |
-|[RBesT](problems.md#rbest)      |1.7-4   |      |        |2      |
-|RCarb                           |0.1.6   |      |        |       |
-|recommenderlab                  |1.0.6   |      |        |       |
-|reconsi                         |1.18.0  |      |        |       |
-|Rediscover                      |0.3.2   |      |        |       |
-|[regsem](problems.md#regsem)    |1.9.5   |      |        |1      |
-|[reservr](problems.md#reservr)  |0.0.3   |      |        |2      |
-|[RGCCA](problems.md#rgcca)      |3.0.3   |      |1       |       |
-|rhierbaps                       |1.1.4   |      |        |       |
-|RHRT                            |1.0.1   |      |        |       |
-|[RiboDiPA](problems.md#ribodipa)|1.14.0  |      |        |2      |
-|[RJcluster](problems.md#rjcluster)|3.2.4   |      |        |2      |
-|[RNAmodR](problems.md#rnamodr)  |1.20.0  |      |        |3      |
-|RNAseqQC                        |0.2.1   |      |        |       |
-|[RnBeads](problems.md#rnbeads)  |2.24.0  |      |1       |8      |
-|[robustlm](problems.md#robustlm)|0.1.0   |      |        |1      |
-|Rogue                           |2.1.6   |      |        |       |
-|RolDE                           |1.10.0  |      |        |       |
-|[rpm](problems.md#rpm)          |0.7-3   |      |        |1      |
-|RSquaredMI                      |0.2.0   |      |        |       |
-|[rsvddpd](problems.md#rsvddpd)  |1.0.0   |      |        |1      |
-|RTCC                            |0.1.1   |      |        |       |
-|rTLsDeep                        |0.0.5   |      |        |       |
-|[rtrend](problems.md#rtrend)    |0.1.5   |      |        |1      |
-|rvec                            |0.0.7   |      |        |       |
-|[samr](problems.md#samr)        |3.0     |      |        |1      |
-|[SANvi](problems.md#sanvi)      |0.1.1   |      |        |1      |
-|[scDataviz](problems.md#scdataviz)|1.16.0  |      |        |1      |
-|[scDesign3](problems.md#scdesign3)|1.4.0   |      |        |1      |
-|[scDHA](problems.md#scdha)      |1.2.2   |      |        |1      |
-|SCFA                            |1.16.0  |      |        |       |
-|scHOT                           |1.18.0  |      |        |       |
-|[scISR](problems.md#scisr)      |0.1.1   |      |        |1      |
-|scITD                           |1.0.4   |      |        |       |
-|[scmap](problems.md#scmap)      |1.28.0  |1     |        |3      |
-|[scMET](problems.md#scmet)      |1.8.0   |      |        |4      |
-|[scMultiSim](problems.md#scmultisim)|1.2.0   |      |        |3      |
-|[scone](problems.md#scone)      |1.30.0  |      |        |2      |
-|[scp](problems.md#scp)          |1.16.0  |      |        |3      |
-|[scPCA](problems.md#scpca)      |1.20.0  |      |        |1      |
-|scPloidy                        |0.6.2   |      |        |       |
-|[scpoisson](problems.md#scpoisson)|0.0.1   |      |        |1      |
-|[sctransform](problems.md#sctransform)|0.4.1   |      |        |1      |
-|[sechm](problems.md#sechm)      |1.14.0  |      |        |2      |
-|[seeds](problems.md#seeds)      |0.9.1   |      |        |1      |
-|sensobol                        |1.1.5   |      |        |       |
-|[seqArchR](problems.md#seqarchr)|1.10.0  |2     |        |       |
-|[Seurat](problems.md#seurat)    |5.1.0   |      |        |3      |
-|SGP                             |2.2-0.0 |      |        |       |
-|[SIAMCAT](problems.md#siamcat)  |2.10.0  |      |        |3      |
-|[SICtools](problems.md#sictools)|1.36.0  |      |1       |3      |
-|[sigminer](problems.md#sigminer)|2.3.1   |      |        |1      |
-|[SimBu](problems.md#simbu)      |1.8.0   |      |        |2      |
-|[simona](problems.md#simona)    |1.4.0   |      |        |2      |
-|simPIC                          |1.2.0   |      |        |       |
-|[simPop](problems.md#simpop)    |2.1.3   |      |        |1      |
-|sindyr                          |0.2.4   |      |        |       |
-|[Single.mTEC.Transcriptomes](problems.md#singlemtectranscriptomes)|1.34.0  |      |1       |2      |
-|[singleCellTK](problems.md#singlecelltk)|2.16.0  |      |        |2      |
-|[singscore](problems.md#singscore)|1.26.0  |      |        |1      |
-|sizeMat                         |1.1.2   |      |        |       |
-|[slasso](problems.md#slasso)    |1.0.0   |      |        |3      |
-|[slingshot](problems.md#slingshot)|2.14.0  |      |        |1      |
-|SpaceMarkers                    |1.2.1   |      |        |       |
-|[SpaNorm](problems.md#spanorm)  |1.0.0   |      |        |2      |
-|SPARRAfairness                  |0.0.0.2 |      |        |       |
-|[sparrow](problems.md#sparrow)  |1.12.0  |      |        |3      |
-|[SparseArray](problems.md#sparsearray)|1.6.0   |      |        |1      |
-|[sparseMatrixStats](problems.md#sparsematrixstats)|1.18.0  |      |        |3      |
-|[spatzie](problems.md#spatzie)  |1.12.0  |      |        |1      |
-|spdesign                        |0.0.5   |      |        |       |
-|[splatter](problems.md#splatter)|1.30.0  |      |        |1      |
-|[SpliceWiz](problems.md#splicewiz)|1.8.0   |      |        |3      |
-|[SPOTlight](problems.md#spotlight)|1.10.0  |      |        |1      |
-|[spqn](problems.md#spqn)        |1.18.0  |      |        |1      |
-|SQI                             |0.1.0   |      |        |       |
-|SRTsim                          |0.99.7  |      |        |       |
-|[stabiliser](problems.md#stabiliser)|1.0.6   |      |        |1      |
-|stability                       |0.6.0   |      |        |       |
-|stagedtrees                     |2.3.0   |      |        |       |
-|[stapler](problems.md#stapler)  |0.7.1   |      |        |1      |
-|[staRdom](problems.md#stardom)  |1.1.28  |      |        |1      |
-|statar                          |0.7.6   |      |        |       |
-|[stm](problems.md#stm)          |1.3.7   |      |1       |1      |
-|stoppingrule                    |0.5.1   |      |        |       |
-|sts                             |1.2     |      |        |       |
-|[summarytools](problems.md#summarytools)|1.0.1   |      |1       |1      |
-|sumR                            |0.4.15  |      |        |       |
-|[SuperCell](problems.md#supercell)|1.0.1   |      |        |1      |
-|[surveyPrev](problems.md#surveyprev)|1.0.0   |      |        |2      |
-|[susieR](problems.md#susier)    |0.12.35 |      |1       |       |
-|[sva](problems.md#sva)          |3.54.0  |      |1       |       |
-|target                          |1.20.0  |      |        |       |
-|TaxaNorm                        |2.4     |      |        |       |
-|[TCA](problems.md#tca)          |1.2.1   |      |        |3      |
-|[templateICAr](problems.md#templateicar)|0.9.1   |      |        |1      |
-|tenXplore                       |1.28.0  |      |        |       |
-|ThurMod                         |1.1.11  |      |        |       |
-|[tidybulk](problems.md#tidybulk)|1.18.0  |      |        |3      |
-|TOAST                           |1.20.0  |      |        |       |
-|[TopDom](problems.md#topdom)    |0.10.1  |      |        |1      |
-|[topGO](problems.md#topgo)      |2.58.0  |      |1       |3      |
-|[tradeSeq](problems.md#tradeseq)|1.20.0  |      |        |4      |
-|transmogR                       |1.2.0   |      |        |       |
-|[TRESS](problems.md#tress)      |1.12.0  |      |        |2      |
-|ttScreening                     |1.6     |      |        |       |
-|tximport                        |1.34.0  |      |        |       |
-|UBayFS                          |1.0     |      |        |       |
-|Unico                           |0.1.0   |      |        |       |
-|UPG                             |0.3.5   |      |        |       |
-|[VanillaICE](problems.md#vanillaice)|1.68.0  |      |        |5      |
-|[variancePartition](problems.md#variancepartition)|1.36.2  |1     |        |6      |
-|[VaSP](problems.md#vasp)        |1.18.0  |      |        |1      |
-|VICatMix                        |1.0     |      |        |       |
-|[Voyager](problems.md#voyager)  |1.8.1   |1     |        |2      |
-|[vsclust](problems.md#vsclust)  |1.8.0   |      |1       |4      |
-|[wateRmelon](problems.md#watermelon)|2.12.0  |      |5       |5      |
-|[WaverideR](problems.md#waverider)|0.3.2   |      |1       |1      |
-|weakARMA                        |1.0.3   |      |        |       |
-|WeMix                           |4.0.3   |      |        |       |
-|WGCNA                           |1.73    |      |        |       |
-|[winputall](problems.md#winputall)|1.0.1   |      |        |2      |
-|[WQM](problems.md#wqm)          |0.1.4   |      |        |1      |
-|Wrench                          |1.24.0  |      |        |       |
-|yarn                            |1.32.0  |      |        |       |
-|[zinbwave](problems.md#zinbwave)|1.28.0  |      |        |1      |
-|[zitools](problems.md#zitools)  |1.0.0   |      |2       |2      |
+|package                         |version |error  |warning |note |
+|:-------------------------------|:-------|:------|:-------|:----|
+|abcrf                           |2.0     |       |        |     |
+|ablasso                         |1.1     |       |        |     |
+|ACNE                            |0.9.2   |       |        |     |
+|ActivityIndex                   |0.3.7   |       |        |     |
+|adproclus                       |2.0.1   |       |        |     |
+|AgePopDenom                     |1.2.3   |       |        |     |
+|[AGHmatrix](problems.md#aghmatrix)|3.0.3   |1      |        |     |
+|[airpart](problems.md#airpart)  |1.22.0  |       |        |1    |
+|ALDEx3                          |1.4.0   |       |        |     |
+|[AlpsNMR](problems.md#alpsnmr)  |4.16.0  |       |1       |     |
+|[AMARETTO](problems.md#amaretto)|1.29.0  |1      |1       |4    |
+|[amplican](problems.md#amplican)|1.35.6  |       |1       |     |
+|[anglemania](problems.md#anglemania)|1.4.0   |       |        |2    |
+|antiProfiles                    |1.54.0  |       |        |     |
+|apollo                          |0.3.9   |       |        |     |
+|aRD                             |0.1.0   |       |        |     |
+|ARISE                           |0.1.0   |       |        |     |
+|aroma.affymetrix                |3.2.3   |       |        |     |
+|aroma.cn                        |1.7.1   |       |        |     |
+|aroma.core                      |3.3.2   |       |        |     |
+|[aroma.light](problems.md#aromalight)|3.44.0  |       |        |1    |
+|aSPU                            |1.50    |       |        |     |
+|atena                           |1.20.0  |       |        |     |
+|[autonomics](problems.md#autonomics)|1.21.0  |2      |        |1    |
+|bahc                            |0.3.0   |       |        |     |
+|bartMachine                     |1.4.2   |       |        |     |
+|BASiCS                          |2.26.0  |       |        |     |
+|BatchQC                         |2.10.0  |       |        |     |
+|BayesBrainMap                   |0.3.1   |       |        |     |
+|bayesDiagnostics                |0.1.0   |       |        |     |
+|BayesfMRI                       |0.11.0  |       |        |     |
+|BayesianPlatformDesignTimeTrend |1.2.3   |       |        |     |
+|BayesTwin                       |1.0     |       |        |     |
+|bcf                             |2.0.2   |       |        |     |
+|[bdsvd](problems.md#bdsvd)      |1.2.1   |       |        |1    |
+|[betterChromVAR](problems.md#betterchromvar)|2.0.0   |       |        |1    |
+|bigstep                         |1.1.2   |       |        |     |
+|BindingSiteFinder               |2.12.0  |       |        |     |
+|binsreg                         |2.2     |       |        |     |
+|BiocDuckDB                      |1.0.6   |       |        |     |
+|BioNERO                         |1.22.0  |       |        |     |
+|[biscuiteer](problems.md#biscuiteer)|1.28.0  |       |1       |2    |
+|blackbox                        |1.1.54  |       |        |     |
+|[BloodGen3Module](problems.md#bloodgen3module)|1.22.0  |       |1       |1    |
+|blox                            |0.0.2   |       |        |     |
+|bmm                             |1.4.2   |       |        |     |
+|bnbc                            |1.36.0  |       |        |     |
+|[bnem](problems.md#bnem)        |1.22.0  |       |        |1    |
+|BREADR                          |1.1.0   |       |        |     |
+|BRISC                           |1.0.6   |       |        |     |
+|brms                            |2.24.0  |       |        |     |
+|BSgenome                        |?       |       |        |     |
+|bspcov                          |1.0.3   |       |        |     |
+|BSW                             |0.1.2   |       |        |     |
+|[BulkSignalR](failures.md#bulksignalr)|1.6.0   |1      |        |     |
+|[bumphunter](problems.md#bumphunter)|1.56.0  |       |        |3    |
+|calmate                         |0.13.0  |       |        |     |
+|Canek                           |0.3.1   |       |        |     |
+|[CARBayesST](problems.md#carbayesst)|4.0     |       |1       |     |
+|cardelino                       |1.16.0  |       |        |     |
+|[CATALYST](problems.md#catalyst)|1.38.0  |       |        |1    |
+|causalOT                        |1.1     |       |        |     |
+|ccar3                           |0.1.2   |       |        |     |
+|CDF                             |0.1.0   |       |        |     |
+|CDI                             |1.12.0  |       |        |     |
+|celda                           |?       |       |        |     |
+|cellGeometry                    |0.6.4   |       |        |     |
+|[cellmigRation](problems.md#cellmigration)|1.22.0  |       |        |1    |
+|cellWise                        |2.5.7   |       |        |     |
+|[CEMiTool](problems.md#cemitool)|1.38.0  |       |        |2    |
+|[ChAMP](problems.md#champ)      |2.44.0  |1      |        |     |
+|ChemoSpec2D                     |0.5.1   |       |        |     |
+|Chicago                         |1.42.0  |       |        |     |
+|[ChIPpeakAnno](problems.md#chippeakanno)|3.48.0  |1      |        |1    |
+|cifti                           |0.5.0   |       |        |     |
+|CimpleG                         |1.0.1   |       |        |     |
+|CIPerm                          |0.2.3   |       |        |     |
+|CLAMP                           |1.0.0   |       |        |     |
+|[cliqueMS](problems.md#cliquems)|1.28.0  |       |        |2    |
+|[Clomial](problems.md#clomial)  |1.50.0  |       |1       |     |
+|ClustAssess                     |1.2.0   |       |        |     |
+|[clusterExperiment](problems.md#clusterexperiment)|2.34.0  |       |        |3    |
+|[clustifyr](problems.md#clustifyr)|1.26.0  |       |        |1    |
+|cmahalanobis                    |1.1.0   |       |        |     |
+|[cmapR](problems.md#cmapr)      |1.26.0  |       |        |3    |
+|CMEnt                           |1.0.0   |       |        |     |
+|[cna](problems.md#cna)          |4.1.0   |       |1       |     |
+|cnaOpt                          |0.5.3   |       |        |     |
+|CNVScope                        |3.7.10  |       |        |     |
+|cobin                           |1.0.1.4 |       |        |     |
+|coconots                        |2.0.4   |       |        |     |
+|cohetsurr                       |2.0     |       |        |     |
+|[coin](problems.md#coin)        |1.4-6   |       |1       |     |
+|[COINr](problems.md#coinr)      |1.1.14  |       |        |1    |
+|cointmonitoR                    |0.1.0   |       |        |     |
+|cointReg                        |0.2.0   |       |        |     |
+|[cola](problems.md#cola)        |2.20.0  |       |        |1    |
+|colocboost                      |1.0.10  |       |        |     |
+|colorrepel                      |0.5.2   |       |        |     |
+|[CompCausal](problems.md#compcausal)|0.1.0.5 |1      |        |     |
+|[compcodeR](problems.md#compcoder)|1.50.0  |       |        |2    |
+|[ComplexHeatmap](problems.md#complexheatmap)|2.30.0  |       |        |2    |
+|CONCERTDR                       |1.0.0   |       |        |     |
+|[condiments](problems.md#condiments)|1.22.0  |       |        |1    |
+|conformalbayes                  |0.1.4   |       |        |     |
+|conquer                         |1.3.3   |       |        |     |
+|[consensus](problems.md#consensus)|1.32.0  |       |1       |1    |
+|consensusOV                     |1.36.0  |       |        |     |
+|cophescan                       |1.4.3   |       |        |     |
+|CopulaGAMM                      |0.7.4   |       |        |     |
+|[Coralysis](problems.md#coralysis)|1.4.0   |       |1       |3    |
+|cosinor2                        |0.2.1   |       |        |     |
+|countts                         |0.1.0   |       |        |     |
+|[cpam](problems.md#cpam)        |0.2.1   |1      |        |     |
+|CpGFilter                       |1.1     |       |        |     |
+|[CRISPRball](problems.md#crisprball)|1.10.0  |1      |        |4    |
+|[crlmm](problems.md#crlmm)      |1.71.0  |3      |1       |4    |
+|[crupR](problems.md#crupr)      |1.6.0   |3      |        |     |
+|csdR                            |1.20.0  |       |        |     |
+|[cSEM](problems.md#csem)        |0.7.1   |       |        |1    |
+|ctgimme                         |0.1.0   |       |        |     |
+|CureDepCens                     |0.1.0   |       |        |     |
+|cvCovEst                        |1.2.2   |       |        |     |
+|CySA                            |1.0.0   |       |        |     |
+|[cytofQC](problems.md#cytofqc)  |2.2.0   |       |        |1    |
+|cytomapper                      |1.26.0  |       |        |     |
+|[cytoMEM](problems.md#cytomem)  |1.18.0  |       |        |1    |
+|dagHMM                          |0.1.1   |       |        |     |
+|DAMOCLES                        |2.3     |       |        |     |
+|[DaparToolshed](problems.md#dapartoolshed)|1.0.0   |       |        |3    |
+|[DCATS](problems.md#dcats)      |1.12.0  |       |        |4    |
+|DCLEAR                          |1.0.13  |       |        |     |
+|ddtlcm                          |0.2.1   |       |        |     |
+|[dearseq](problems.md#dearseq)  |1.26.0  |1      |        |2    |
+|decemedip                       |1.2.0   |       |        |     |
+|decompr                         |6.9.0   |       |        |     |
+|deconvR                         |1.20.0  |       |        |     |
+|delarr                          |0.1.0   |       |        |     |
+|[DelayedMatrixStats](problems.md#delayedmatrixstats)|1.36.0  |       |        |1    |
+|DELocal                         |1.14.0  |       |        |     |
+|[DeMixT](problems.md#demixt)    |2.2.0   |       |        |2    |
+|[DepCens](problems.md#depcens)  |0.2.3   |       |        |1    |
+|[DepecheR](problems.md#depecher)|1.30.0  |       |        |2    |
+|DepInfeR                        |1.18.0  |       |        |     |
+|[DEqMS](problems.md#deqms)      |1.32.0  |1      |        |2    |
+|[DESeq2](problems.md#deseq2)    |1.54.1  |       |        |1    |
+|detrendr                        |0.6.15  |       |        |     |
+|[DHS.rates](problems.md#dhsrates)|0.9.2   |       |        |1    |
+|[diffUTR](problems.md#diffutr)  |1.22.0  |       |        |2    |
+|[Dino](problems.md#dino)        |1.20.0  |       |        |1    |
+|disbayes                        |1.1.1   |       |        |     |
+|[DiscoRhythm](problems.md#discorhythm)|1.30.0  |       |        |4    |
+|DMCFB                           |1.28.0  |       |        |     |
+|[dmrseq](problems.md#dmrseq)    |1.34.0  |       |        |1    |
+|DMtest                          |1.0.0   |       |        |     |
+|[Doscheda](problems.md#doscheda)|1.36.0  |       |        |1    |
+|doseR                           |1.30.0  |       |        |     |
+|dplR                            |1.8.0   |       |        |     |
+|DspikeIn                        |1.4.0   |       |        |     |
+|DSWE                            |1.8.4   |       |        |     |
+|DuckDBArray                     |1.0.5   |       |        |     |
+|dwp                             |1.2     |       |        |     |
+|dynamicSDM                      |1.3.4   |       |        |     |
+|eaf                             |2.5.2   |       |        |     |
+|ecospat                         |4.1.4   |       |        |     |
+|eGST                            |1.0.0   |       |        |     |
+|[EMDomics](problems.md#emdomics)|2.44.0  |       |        |3    |
+|[ENmix](problems.md#enmix)      |1.50.0  |1      |        |     |
+|[EnrichedHeatmap](problems.md#enrichedheatmap)|1.44.0  |       |        |2    |
+|[EpiDISH](problems.md#epidish)  |2.30.0  |       |        |1    |
+|epimutacions                    |1.18.0  |       |        |     |
+|[epiregulon](problems.md#epiregulon)|2.4.0   |       |        |1    |
+|epistasisGA                     |1.16.0  |       |        |     |
+|epivizrData                     |1.42.0  |       |        |     |
+|ernest                          |1.2.5   |       |        |     |
+|[eseis](problems.md#eseis)      |0.8.1   |       |        |1    |
+|EstimationTools                 |4.3.1   |       |        |     |
+|[evaluomeR](problems.md#evaluomer)|1.30.0  |       |3       |2    |
+|[EventPointer](problems.md#eventpointer)|3.22.0  |       |        |2    |
+|ExceedanceTools                 |1.3.6   |       |        |     |
+|[ExCluster](problems.md#excluster)|1.32.0  |       |        |1    |
+|exdqlm                          |1.1.2   |       |        |     |
+|[ExpHunterSuite](problems.md#exphuntersuite)|1.22.0  |       |1       |2    |
+|[exploreSE](problems.md#explorese)|0.99.18 |       |        |1    |
+|[ExpressionNormalizationWorkflow](problems.md#expressionnormalizationworkflow)|1.40.0  |       |2       |4    |
+|expss                           |0.11.7  |       |        |     |
+|[extraChIPs](problems.md#extrachips)|1.18.0  |       |        |1    |
+|FADA                            |1.3.5   |       |        |     |
+|fairsubset                      |1.0     |       |        |     |
+|familial                        |1.0.7   |       |        |     |
+|fastcpd                         |1.0.0   |       |        |     |
+|FastPCS                         |0.1.4   |       |        |     |
+|FastRCS                         |0.0.9   |       |        |     |
+|FateID                          |0.2.2   |       |        |     |
+|[FDb.FANTOM4.promoters.hg19](problems.md#fdbfantom4promotershg19)|1.0.0   |       |2       |3    |
+|[FEAST](problems.md#feast)      |1.22.0  |       |        |1    |
+|felp                            |0.6.0   |       |        |     |
+|fipp                            |1.0.1   |       |        |     |
+|[fishpond](problems.md#fishpond)|2.20.0  |       |        |1    |
+|fkbma                           |0.2.0   |       |        |     |
+|flexmsm                         |0.1.2   |       |        |     |
+|flocker                         |1.1-0   |       |        |     |
+|[flowCore](problems.md#flowcore)|2.26.0  |       |5       |2    |
+|[flowGraph](problems.md#flowgraph)|1.22.0  |       |        |3    |
+|[flowWorkspace](problems.md#flowworkspace)|4.26.0  |       |5       |6    |
+|fMRItools                       |0.9.2   |       |        |     |
+|[footBayes](problems.md#footbayes)|2.1.0   |       |        |1    |
+|FracFixR                        |1.1.0   |       |        |     |
+|[FRASER](problems.md#fraser)    |2.10.0  |       |1       |5    |
+|[funtooNorm](problems.md#funtoonorm)|1.38.0  |       |2       |3    |
+|GAD                             |2.0     |       |        |     |
+|gap                             |1.15.3  |       |        |     |
+|gcapc                           |1.38.0  |       |        |     |
+|[gDNAx](problems.md#gdnax)      |1.12.0  |       |        |1    |
+|gDRplots                        |1.0.1   |       |        |     |
+|[GenEst](problems.md#genest)    |1.4.9   |       |        |1    |
+|GeneTonic                       |3.8.0   |       |        |     |
+|[genomation](problems.md#genomation)|1.46.0  |       |1       |3    |
+|GenomAutomorphism               |1.16.0  |       |        |     |
+|genpca                          |0.2.2   |       |        |     |
+|geocmeans                       |0.3.4   |       |        |     |
+|GeoThinneR                      |2.1.3   |       |        |     |
+|[geva](problems.md#geva)        |1.22.0  |       |        |2    |
+|ggdmc                           |0.2.6.2 |       |        |     |
+|[GGPA](problems.md#ggpa)        |1.26.0  |       |1       |3    |
+|GJRM                            |0.2-6.9 |       |        |     |
+|[glmGamPoi](problems.md#glmgampoi)|1.26.0  |       |1       |1    |
+|GLMMadaptive                    |0.9-9   |       |        |     |
+|glossa                          |1.2.5   |       |        |     |
+|GPGame                          |1.2.1   |       |        |     |
+|GPUmatrix                       |1.0.3   |       |        |     |
+|grandR                          |0.2.7   |       |        |     |
+|[GRaNIE](problems.md#granie)    |1.18.0  |2      |        |1    |
+|[graper](problems.md#graper)    |1.30.0  |       |        |1    |
+|graphicalMCP                    |0.3.0   |       |        |     |
+|GTEs                            |1.0.0   |       |        |     |
+|[GUIDEseq](problems.md#guideseq)|1.44.0  |       |        |4    |
+|GulFM                           |0.5.1   |       |        |     |
+|GUniFrac                        |1.9     |       |        |     |
+|[Gviz](problems.md#gviz)        |1.58.0  |1      |        |     |
+|[gwasurvivr](problems.md#gwasurvivr)|1.32.0  |       |        |1    |
+|[GWENA](problems.md#gwena)      |1.24.0  |       |2       |     |
+|HACSim                          |1.0.7-2 |       |        |     |
+|haldensify                      |0.2.8   |       |        |     |
+|HaploDiploidEquilibrium         |0.1.0   |       |        |     |
+|harf                            |0.1.0   |       |        |     |
+|[Harman](problems.md#harman)    |1.42.0  |       |        |2    |
+|hbamr                           |2.4.7   |       |        |     |
+|HDSpatialScan                   |1.0.5   |       |        |     |
+|[hermes](problems.md#hermes)    |1.17.0  |1      |        |     |
+|HERON                           |1.12.0  |       |        |     |
+|[hipathia](problems.md#hipathia)|3.14.0  |1 -2   |        |1    |
+|Hmsc                            |3.3-7   |       |        |     |
+|HonestDiD                       |0.2.8   |       |        |     |
+|hrf                             |0.1.3   |       |        |     |
+|hubEnsembles                    |1.0.0   |       |        |     |
+|[ICBioMark](problems.md#icbiomark)|0.1.4   |       |        |1    |
+|icio                            |1.0.0   |       |        |     |
+|icpack                          |0.1.0   |       |        |     |
+|IMIFA                           |2.2.0   |       |        |     |
+|immApex                         |1.8.0   |       |        |     |
+|ImpactEffectsize                |0.8     |       |        |     |
+|inDAGO                          |1.0.4   |       |        |     |
+|[iNETgrate](problems.md#inetgrate)|1.12.0  |1      |        |     |
+|Infusion                        |2.3.12  |       |        |     |
+|[iPath](problems.md#ipath)      |1.20.0  |       |        |3    |
+|iperform                        |0.0.3   |       |        |     |
+|[irace](problems.md#irace)      |4.5.1   |       |1       |2    |
+|iraceplot                       |2.1.0   |       |        |     |
+|JMbayes2                        |0.6-6   |       |        |     |
+|[jmv](problems.md#jmv)          |2.8.0   |       |        |1    |
+|JointFPM                        |1.3.0   |       |        |     |
+|jointseg                        |1.0.3   |       |        |     |
+|kgschart                        |1.3.5   |       |        |     |
+|kissDE                          |1.34.0  |       |        |     |
+|l1rotation                      |1.0.1   |       |        |     |
+|latrend                         |1.6.3   |       |        |     |
+|LDM                             |6.0.1   |       |        |     |
+|ldsep                           |2.1.7   |       |        |     |
+|[lemur](problems.md#lemur)      |1.12.0  |1      |1       |1    |
+|[LFDREmpiricalBayes](problems.md#lfdrempiricalbayes)|1.0     |       |        |1    |
+|lfproQC                         |1.4.3   |       |        |     |
+|LikertMakeR                     |2.3.0   |       |        |     |
+|limorhyde                       |1.0.3   |       |        |     |
+|[Linnorm](problems.md#linnorm)  |2.38.0  |       |1       |2    |
+|localgauss                      |0.41    |       |        |     |
+|locaR                           |0.3.0   |       |        |     |
+|LOCOM2                          |1.1     |       |        |     |
+|LongitudinalEvalue              |0.1.0   |       |        |     |
+|loo                             |2.10.1  |       |        |     |
+|LS2Wstat                        |2.1-5   |       |        |     |
+|LSAmitR                         |1.0-3   |       |        |     |
+|lspartition                     |0.5     |       |        |     |
+|ltmle                           |1.3-0   |       |        |     |
+|Luminescence                    |1.3.1   |       |        |     |
+|[M3Drop](problems.md#m3drop)    |1.40.0  |       |        |3    |
+|[maEndToEnd](problems.md#maendtoend)|2.34.0  |1      |1       |2    |
+|[magpie](problems.md#magpie)    |1.14.0  |       |1       |4    |
+|maicplus                        |0.1.2   |       |        |     |
+|matrixTests                     |0.2.3.1 |       |        |     |
+|mbg                             |1.2.0   |       |        |     |
+|mbsts                           |3.0     |       |        |     |
+|mclink                          |1.3.1   |       |        |     |
+|[MEAL](problems.md#meal)        |1.43.0  |2      |2       |3    |
+|MEDseq                          |1.4.2   |       |        |     |
+|[memes](problems.md#memes)      |1.22.0  |       |2       |1    |
+|mesa                            |1.0.0   |       |        |     |
+|[metabCombiner](problems.md#metabcombiner)|1.24.0  |       |        |2    |
+|[MetabolicSurv](problems.md#metabolicsurv)|1.1.2   |       |1       |1    |
+|MetaDICT                        |1.4.0   |       |        |     |
+|[metagenomeSeq](problems.md#metagenomeseq)|1.56.0  |       |1       |     |
+|[methrix](problems.md#methrix)  |1.28.0  |-1     |        |2    |
+|MethylAid                       |1.48.0  |       |        |     |
+|[methylationArrayAnalysis](problems.md#methylationarrayanalysis)|1.37.0  |1      |1       |1    |
+|methylTFR                       |1.0.0   |       |        |     |
+|[methylumi](problems.md#methylumi)|2.60.0  |       |        |3    |
+|mgcViz                          |0.2.3   |       |        |     |
+|miclust                         |1.3.0   |       |        |     |
+|[microbiomeExplorer](problems.md#microbiomeexplorer)|1.24.0  |       |        |1    |
+|MicrobiomeStat                  |1.4     |       |        |     |
+|midasINLA                       |0.1.2   |       |        |     |
+|miesmuschel                     |0.0.4-3 |       |        |     |
+|migest                          |2.0.6   |       |        |     |
+|[miloR](problems.md#milor)      |2.10.0  |       |        |2    |
+|[MinimumDistance](problems.md#minimumdistance)|1.58.0  |       |4       |4    |
+|[miRecSurv](problems.md#mirecsurv)|1.0.2   |       |        |1    |
+|[mixOmics](problems.md#mixomics)|6.38.0  |       |        |4    |
+|mnem                            |1.30.0  |       |        |     |
+|MoEClust                        |1.6.0   |       |        |     |
+|[monocle](problems.md#monocle)  |2.42.0  |       |1       |2    |
+|moocore                         |0.3.2   |       |        |     |
+|mooplot                         |0.1.1   |       |        |     |
+|MosaiClusteR                    |0.1.4   |       |        |     |
+|[MOSim](problems.md#mosim)      |2.10.0  |       |2       |3    |
+|[motifbreakR](problems.md#motifbreakr)|2.28.0  |       |        |1    |
+|motifTestR                      |1.10.0  |       |        |     |
+|mr.mashr                        |0.3.44  |       |        |     |
+|mrfDepth                        |1.0.17  |       |        |     |
+|MSclassifR                      |0.5.0   |       |        |     |
+|[msImpute](problems.md#msimpute)|1.24.0  |       |1       |     |
+|[msqrob2](problems.md#msqrob2)  |1.22.0  |1      |        |     |
+|mult.latent.reg                 |0.2.2   |       |        |     |
+|[MultiBD](problems.md#multibd)  |1.0.2   |       |1       |     |
+|multinomialLogitMix             |1.1     |       |        |     |
+|multistateQTL                   |2.6.0   |       |        |     |
+|multivarious                    |0.3.2   |       |        |     |
+|[muscat](problems.md#muscat)    |1.27.4  |3      |        |     |
+|[muscData](problems.md#muscdata)|1.28.0  |       |1       |3    |
+|MuTATE                          |0.1.0   |       |        |     |
+|mvnma                           |0.3-0   |       |        |     |
+|mvpd                            |0.0.5   |       |        |     |
+|[mzipmed](problems.md#mzipmed)  |1.4.0   |       |        |1    |
+|nandb                           |2.1.1   |       |        |     |
+|[NanoStringDiff](problems.md#nanostringdiff)|1.44.0  |       |2       |2    |
+|nbconv                          |1.0.1   |       |        |     |
+|NeEDS4BigData                   |1.0.1   |       |        |     |
+|nempi                           |1.22.0  |       |        |     |
+|[nestedcv](problems.md#nestedcv)|0.9.0   |       |        |1    |
+|neuralGAM                       |2.0.1   |       |        |     |
+|neurobase                       |1.34.0  |       |        |     |
+|[nnSVG](problems.md#nnsvg)      |1.18.0  |       |1       |1    |
+|[NormalyzerDE](problems.md#normalyzerde)|1.32.0  |       |        |1    |
+|np                              |0.80-3  |       |        |     |
+|nparMD                          |0.2.3   |       |        |     |
+|[npRmpi](problems.md#nprmpi)    |0.80-3  |       |4       |4    |
+|[numbat](problems.md#numbat)    |1.5.2   |       |        |2    |
+|obfuscatoR                      |0.2.2   |       |        |     |
+|occupancy                       |1.2     |       |        |     |
+|ODT                             |1.0.0   |       |        |     |
+|OmicFlow                        |1.7.0   |       |        |     |
+|[omicplotR](problems.md#omicplotr)|1.34.0  |       |        |2    |
+|[omicsPrint](problems.md#omicsprint)|1.34.0  |       |1       |     |
+|omicsViewer                     |1.18.0  |       |        |     |
+|omicwas                         |0.8.0   |       |        |     |
+|[OncoBayes2](problems.md#oncobayes2)|0.10-0  |       |        |1    |
+|OpenSpecy                       |2.0.3   |       |        |     |
+|OptHoldoutSize                  |0.1.0.3 |       |        |     |
+|OptimalDesign                   |1.0.3   |       |        |     |
+|Ostats                          |0.2.0   |       |        |     |
+|[OUTRIDER](problems.md#outrider)|1.32.0  |       |1       |4    |
+|[pandaR](problems.md#pandar)    |1.46.0  |       |2       |1    |
+|panoramic                       |1.0.0   |       |        |     |
+|pARI                            |1.1.3   |       |        |     |
+|[PathoStat](problems.md#pathostat)|1.40.0  |       |        |2    |
+|pcaMethods                      |2.6.0   |       |        |     |
+|[PDATK](problems.md#pdatk)      |1.22.0  |       |2       |3    |
+|pecora                          |0.1.3   |       |        |     |
+|[penppml](problems.md#penppml)  |0.2.4   |       |        |1    |
+|PepSetTest                      |1.8.0   |       |        |     |
+|[PepsNMR](problems.md#pepsnmr)  |1.32.0  |       |        |1    |
+|pgKDEsphere                     |1.0.2   |       |        |     |
+|[phosphonormalizer](problems.md#phosphonormalizer)|1.38.0  |       |1       |     |
+|[Pigengene](problems.md#pigengene)|1.40.0  |2      |1       |5    |
+|PINSPlus                        |2.0.10  |       |        |     |
+|[pipeComp](problems.md#pipecomp)|1.24.0  |       |        |4    |
+|PlackettLuce                    |0.4.5   |       |        |     |
+|pmp                             |1.26.0  |-1     |        |     |
+|poem                            |1.6.0   |       |        |     |
+|[PolySTest](problems.md#polystest)|1.8.0   |       |        |2    |
+|POMaSPU                         |1.0.0   |       |        |     |
+|[PostChicago](problems.md#postchicago)|1.0.0   |       |        |1    |
+|posterior                       |1.8.1   |       |        |     |
+|priorsense                      |1.4.0   |       |        |     |
+|proBatch                        |2.2.0   |       |        |     |
+|[PRONE](problems.md#prone)      |1.8.0   |       |        |2    |
+|[ProteoDisco](problems.md#proteodisco)|1.20.0  |       |2       |3    |
+|[ProteoMM](problems.md#proteomm)|1.32.0  |       |        |1    |
+|PSCBS                           |0.68.0  |       |        |     |
+|PSIM                            |0.1.0   |       |        |     |
+|Pv3Rs                           |1.0.0   |       |        |     |
+|QDNAseq                         |1.50.0  |       |        |     |
+|Qest                            |2.0.0   |       |        |     |
+|[QFeatures](problems.md#qfeatures)|1.24.0  |       |        |2    |
+|[QFeaturesGUI](failures.md#qfeaturesgui)|1.0.0   |1      |        |     |
+|RAC                             |1.5.5   |       |        |     |
+|RaceID                          |0.4.3   |       |        |     |
+|[rADA](problems.md#rada)        |1.1.9   |1      |        |1    |
+|RadioGx                         |2.18.0  |       |        |     |
+|RAMEN                           |3.0.0   |       |        |     |
+|ramr                            |1.22.0  |       |        |     |
+|RandomForestsGLS                |0.1.5   |       |        |     |
+|randomGLM                       |1.10-1  |       |        |     |
+|randomizationInference          |1.0.4   |       |        |     |
+|RankMap                         |1.2.0   |       |        |     |
+|RBesT                           |1.12-1  |       |        |     |
+|RCarb                           |0.1.8   |       |        |     |
+|RChASM                          |1.0.1   |       |        |     |
+|Reacnorm                        |0.2.1   |       |        |     |
+|recommenderlab                  |1.1.0   |       |        |     |
+|reconsi                         |1.26.0  |       |        |     |
+|Rediscover                      |0.3.3   |       |        |     |
+|[redist](problems.md#redist)    |4.3.2   |       |        |2    |
+|regsem                          |1.9.5   |       |        |     |
+|[reservr](problems.md#reservr)  |0.0.3   |       |        |1    |
+|RFGeneRank                      |1.1.0   |       |        |     |
+|RGCCA                           |3.0.3   |       |        |     |
+|rhierbaps                       |1.1.4   |       |        |     |
+|RHRT                            |1.0.1   |       |        |     |
+|[RiboDiPA](problems.md#ribodipa)|1.22.0  |       |        |1    |
+|riemtan                         |0.2.5   |       |        |     |
+|RMCDA                           |0.3.1   |       |        |     |
+|Rmfrac                          |1.0.0   |       |        |     |
+|[RNAmodR](problems.md#rnamodr)  |1.28.0  |       |        |2    |
+|RNAseqQC                        |0.2.1   |       |        |     |
+|RNAshapeQC                      |1.2.0   |       |        |     |
+|[RnBeads](problems.md#rnbeads)  |2.32.0  |       |1       |6    |
+|robustlm                        |0.1.0   |       |        |     |
+|Rogue                           |2.2.1   |       |        |     |
+|RolDE                           |1.18.0  |       |        |     |
+|RPBC                            |1.0.0   |       |        |     |
+|rpm                             |0.7-4   |       |        |     |
+|RSquaredMI                      |0.2.1   |       |        |     |
+|RSTr                            |1.2.0   |       |        |     |
+|rsvddpd                         |1.0.1   |       |        |     |
+|RTCC                            |0.1.1   |       |        |     |
+|rtemis                          |1.4.3   |       |        |     |
+|[rtrend](problems.md#rtrend)    |0.1.5   |       |        |1    |
+|Ruido                           |1.2.3   |       |        |     |
+|rvec                            |1.0.5   |       |        |     |
+|samr                            |3.0.1   |       |        |     |
+|sanba                           |0.0.4   |       |        |     |
+|SANvi                           |0.1.1   |       |        |     |
+|[SCArray](problems.md#scarray)  |1.22.0  |       |        |1    |
+|scDataviz                       |1.24.0  |       |        |     |
+|[scDesign3](problems.md#scdesign3)|1.12.0  |       |        |1    |
+|scDHA                           |1.2.4   |       |        |     |
+|SCFA                            |1.24.0  |       |        |     |
+|scHOT                           |1.26.0  |       |        |     |
+|[scISR](problems.md#scisr)      |0.1.1   |       |        |1    |
+|scITD                           |1.0.5   |       |        |     |
+|[scmap](problems.md#scmap)      |1.36.0  |1      |        |2    |
+|[scMET](failures.md#scmet)      |1.15.0  |1      |        |     |
+|[scMultiSim](problems.md#scmultisim)|1.10.0  |       |        |2    |
+|[scone](problems.md#scone)      |1.38.0  |       |        |2    |
+|SCoRES                          |0.1.2   |       |        |     |
+|scp                             |1.24.0  |       |        |     |
+|[scPCA](problems.md#scpca)      |1.28.0  |       |        |1    |
+|scPloidy                        |0.6.2   |       |        |     |
+|scpoisson                       |0.0.2   |       |        |     |
+|sctransform                     |0.4.3   |       |        |     |
+|[sechm](problems.md#sechm)      |1.22.0  |       |        |1    |
+|sensobol                        |1.2.0   |       |        |     |
+|Seurat                          |6.0.1   |       |        |     |
+|SGP                             |2.2-0.0 |       |        |     |
+|[SIAMCAT](problems.md#siamcat)  |2.18.0  |       |        |3    |
+|[SICtools](problems.md#sictools)|1.44.0  |       |1       |2    |
+|SigBridgeRUtils                 |0.2.7   |       |        |     |
+|sigminer                        |2.4.0   |       |        |     |
+|signifinder                     |1.16.0  |       |        |     |
+|[SimBu](problems.md#simbu)      |1.16.0  |       |        |3    |
+|[simona](problems.md#simona)    |1.12.0  |       |        |1    |
+|simPIC                          |1.10.0  |       |        |     |
+|simPop                          |2.1.3   |       |        |     |
+|sindyr                          |0.2.4   |       |        |     |
+|[Single.mTEC.Transcriptomes](problems.md#singlemtectranscriptomes)|1.42.0  |       |        |1    |
+|SingleCellSignalR               |?       |       |        |     |
+|[SingleCellStat](problems.md#singlecellstat)|0.3.1   |       |        |1    |
+|singleCellTK                    |2.24.0  |       |        |     |
+|[singscore](problems.md#singscore)|1.34.0  |       |        |1    |
+|sizeMat                         |1.2.0   |       |        |     |
+|slasso                          |1.0.1   |       |        |     |
+|[slingshot](problems.md#slingshot)|2.22.0  |       |        |1    |
+|soilcnn                         |0.1.0   |       |        |     |
+|[SpaceMarkers](problems.md#spacemarkers)|2.4.0   |       |        |2    |
+|spaMM                           |4.7.17  |       |        |     |
+|[spammR](problems.md#spammr)    |1.0.0   |       |        |3    |
+|[SpaNorm](failures.md#spanorm)  |1.8.0   |1      |        |     |
+|SPARRAfairness                  |0.1.0.0 |       |        |     |
+|[SparseArray](problems.md#sparsearray)|1.13.5  |       |        |1    |
+|[sparseMatrixStats](problems.md#sparsematrixstats)|1.26.0  |       |        |2    |
+|SpatMix                         |0.1.0   |       |        |     |
+|spdesign                        |0.0.8   |       |        |     |
+|splatter                        |1.38.0  |       |        |     |
+|[SpliceWiz](problems.md#splicewiz)|1.16.0  |       |        |3    |
+|[spqn](problems.md#spqn)        |1.26.0  |       |        |1    |
+|SQI                             |0.1.0   |       |        |     |
+|SQIpro                          |0.1.0   |       |        |     |
+|stabiliser                      |1.0.7   |       |        |     |
+|stagedtrees                     |2.3.0   |       |        |     |
+|stapler                         |0.8.0   |       |        |     |
+|staRdom                         |1.1.32  |       |        |     |
+|statar                          |0.7.7   |       |        |     |
+|[StatescopeR](failures.md#statescoper)|1.2.0   |__+1__ |        |1    |
+|stm                             |1.3.10  |       |        |     |
+|stoppingrule                    |0.6     |       |        |     |
+|sts                             |1.6     |       |        |     |
+|[summarytools](problems.md#summarytools)|1.1.5   |       |1       |     |
+|sumup                           |1.0.3   |       |        |     |
+|SuperCell                       |1.2     |       |        |     |
+|surveyPrev                      |2.0.0   |       |        |     |
+|[susieR](problems.md#susier)    |0.14.2  |       |1       |     |
+|[sva](problems.md#sva)          |3.60.0  |1      |        |     |
+|target                          |1.28.0  |       |        |     |
+|TaxaNorm                        |2.4     |       |        |     |
+|[TCA](problems.md#tca)          |1.2.1   |       |        |2    |
+|templateICAr                    |0.11.3  |       |        |     |
+|tenXplore                       |1.36.0  |       |        |     |
+|tepr                            |1.1.17  |       |        |     |
+|TestNet                         |1.0     |       |        |     |
+|ThurMod                         |1.1.20  |       |        |     |
+|[tidybulk](problems.md#tidybulk)|2.4.0   |       |        |4    |
+|[tidyexposomics](problems.md#tidyexposomics)|1.2.0   |       |        |1    |
+|TOAST                           |1.28.0  |       |        |     |
+|TopDom                          |0.10.2  |       |        |     |
+|[topGO](problems.md#topgo)      |2.66.0  |       |        |2    |
+|[tradeSeq](problems.md#tradeseq)|1.28.0  |       |        |3    |
+|[TraianProt](problems.md#traianprot)|1.0.0   |1      |        |     |
+|transmogR                       |1.10.0  |       |        |     |
+|[TRESS](problems.md#tress)      |1.20.0  |       |        |2    |
+|[TSENAT](problems.md#tsenat)    |1.0.0   |       |        |1    |
+|tTEscanR                        |1.0.0   |       |        |     |
+|tximport                        |1.42.0  |       |        |     |
+|UBayFS                          |1.0     |       |        |     |
+|Unico                           |0.1.0   |       |        |     |
+|UPG                             |0.3.5   |       |        |     |
+|[VanillaICE](problems.md#vanillaice)|1.76.0  |       |        |4    |
+|variancePartition               |?       |       |        |     |
+|VaSP                            |1.26.0  |       |        |     |
+|VICatMix                        |1.0     |       |        |     |
+|[VISTA](problems.md#vista)      |1.2.0   |       |        |1    |
+|[Voyager](problems.md#voyager)  |1.16.0  |       |        |1    |
+|[vsclust](problems.md#vsclust)  |1.16.0  |1      |1       |3    |
+|walking                         |0.9.0   |       |        |     |
+|[wateRmelon](problems.md#watermelon)|2.20.0  |       |5       |4    |
+|WaverideR                       |0.5.1   |       |        |     |
+|wavFeatExt                      |1.2.0   |       |        |     |
+|weakARMA                        |1.0.3   |       |        |     |
+|WeMix                           |?       |       |        |     |
+|WGCNA                           |1.74    |       |        |     |
+|winputall                       |1.0.1   |       |        |     |
+|WQM                             |0.1.4   |       |        |     |
+|Wrench                          |1.32.0  |       |        |     |
+|yaap                            |1.0.0   |       |        |     |
+|yarn                            |1.40.0  |       |        |     |
+|[ZIHINAR1](problems.md#zihinar1)|0.3.1   |       |        |1    |
+|[zinbwave](problems.md#zinbwave)|1.36.0  |       |        |1    |
+|[zitools](problems.md#zitools)  |1.8.0   |       |1       |2    |
 
