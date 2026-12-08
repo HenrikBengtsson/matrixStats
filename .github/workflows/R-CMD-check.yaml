@@ -29,8 +29,9 @@ jobs:
           - {os: ubuntu-latest,  r: 'oldrel-2' }
           ## R 4.0 fails to set up package dependencies on
           ## ubuntu-26.04 (= ubuntu-latest since 2026-11-16)
-          ## ggplot2 (>= 4.0.0) requires R (>= 4.1.0)
-          - {os: ubuntu-24.04,   r: '4.0'      , extra-packages: 'ggplot2@3.5.2' }
+          ## ggplot2 and many of its dependencies require R (>= 4.1.0),
+          ## so skip it (optional; only used for benchmark reports)
+          - {os: ubuntu-24.04,   r: '4.0'      , extra-packages: 'ggplot2=?ignore', force-suggests: 'false' }
           - {os: ubuntu-latest,  r: 'release'  , language: ko,    label: ko    }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_CN, label: zh_CN }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_TW, label: zh_TW }
@@ -45,6 +46,7 @@ jobs:
       _R_COMPARE_LANG_OBJECTS: eqonly
       ## R CMD check
       _R_CHECK_CRAN_INCOMING_: false
+      _R_CHECK_FORCE_SUGGESTS_: ${{ matrix.config.force-suggests || 'true' }}
       _R_CHECK_CODOC_FUNCTIONS_MISSING_FROM_USAGES_: true
       _R_CHECK_MATRIX_DATA_: true
       _R_CHECK_SUGGESTS_ONLY_: true
