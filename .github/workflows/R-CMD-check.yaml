@@ -29,7 +29,8 @@ jobs:
           - {os: ubuntu-latest,  r: 'oldrel-2' }
           ## R 4.0 fails to set up package dependencies on
           ## ubuntu-26.04 (= ubuntu-latest since 2026-11-16)
-          - {os: ubuntu-24.04,   r: '4.0'      }
+          ## ggplot2 (>= 4.0.0) requires R (>= 4.1.0)
+          - {os: ubuntu-24.04,   r: '4.0'      , extra-packages: 'ggplot2@3.5.2' }
           - {os: ubuntu-latest,  r: 'release'  , language: ko,    label: ko    }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_CN, label: zh_CN }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_TW, label: zh_TW }
@@ -67,7 +68,9 @@ jobs:
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::rcmdcheck
+          extra-packages: |
+            any::rcmdcheck
+            ${{ matrix.config.extra-packages }}
           needs: check
 
       - name: Session info
