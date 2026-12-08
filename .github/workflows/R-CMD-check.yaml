@@ -4,7 +4,7 @@ name: R-CMD-check
 
 jobs:
   R-CMD-check:
-    if: "! contains(github.event.head_commit.message, '[ci skip]')"    
+    if: "! contains(github.event.head_commit.message, '[ci skip]')"
 
     timeout-minutes: 30
 
@@ -21,32 +21,41 @@ jobs:
           - {os: windows-latest, r: 'oldrel'   }
 #          - {os: macOS-latest,   r: 'devel'    } ## PNG device is not available
           - {os: macOS-latest,   r: 'release'  }
-#         - {os: macOS-latest,   r: 'oldrel'   }  ## produces one NOTE, so skip for simplicity
+#          - {os: macOS-latest,   r: 'oldrel'   } ## produces one NOTE, so skip for simplicity
           - {os: ubuntu-latest,  r: 'devel'    }
           - {os: ubuntu-latest,  r: 'release'  }
           - {os: ubuntu-latest,  r: 'oldrel'   }
           - {os: ubuntu-latest,  r: 'oldrel-1' }
           - {os: ubuntu-latest,  r: 'oldrel-2' }
-          - {os: ubuntu-latest,  r: '4.0'      }
+          ## R 4.0 fails to set up package dependencies on
+          ## ubuntu-26.04 (= ubuntu-latest since 2026-11-16)
+          - {os: ubuntu-24.04,   r: '4.0'      }
           - {os: ubuntu-latest,  r: 'release'  , language: ko,    label: ko    }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_CN, label: zh_CN }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_TW, label: zh_TW }
+
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       R_KEEP_PKG_SOURCE: yes
       R_REMOTES_NO_ERRORS_FROM_WARNINGS: true
       ## Test in other locale (optional)
       LANGUAGE: ${{ matrix.config.language }}
+      ## R (>= 4.4.0) Note, no trailing underscore (sic!)
+      _R_COMPARE_LANG_OBJECTS: eqonly
       ## R CMD check
       _R_CHECK_CRAN_INCOMING_: false
+      _R_CHECK_CODOC_FUNCTIONS_MISSING_FROM_USAGES_: true
       _R_CHECK_MATRIX_DATA_: true
       _R_CHECK_SUGGESTS_ONLY_: true
       _R_CHECK_THINGS_IN_TEMP_DIR_: true
+      _R_CHECK_TESTS_NLINES_: 300
       _R_CHECK_S3_METHODS_SHOW_POSSIBLE_ISSUES_: true
       _R_USE_STRICT_R_HEADERS_: true
-      
+      ## Specific to 'rcmdcheck'
+      RCMDCHECK_ERROR_ON: note
+
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: r-lib/actions/setup-pandoc@v2
 
@@ -73,9 +82,18 @@ jobs:
           tryCatch(log("a"), error = conditionMessage)
         shell: Rscript {0}
 
-      - uses: r-lib/actions/check-r-package@v2
+      - name: Check
+        run: |
+          rcmdcheck::rcmdcheck(
+            args = c("--no-manual", "--as-cran",
+                     if (.Platform$OS.type == "windows" && getRversion() >= "4.2.0") "--no-multiarch"),
+            check_dir = "check"
+          )
+        shell: Rscript {0}
+
+      - name: Upload check results
+        if: failure()
+        uses: actions/upload-artifact@v7
         with:
-          args: 'c("--no-manual", "--as-cran")'
-          error-on: '"note"'
-          check-dir: '"check"'
-          upload-snapshots: true
+          name: ${{ runner.os }}-r${{ matrix.config.r }}-${{ matrix.config.label }}-results
+          path: check
