@@ -1,11 +1,12 @@
-on: workflow_dispatch
+on:
+  workflow_dispatch:  # Enables manual triggering
 
 name: R-CMD-check-with-valgrind
 
 jobs:
   R-CMD-check-with-valgrind:
     timeout-minutes: 90
-    
+
     runs-on: ubuntu-latest
 
     name: ubuntu-latest (release) w/ valgrind
@@ -23,7 +24,7 @@ jobs:
       _R_CHECK_USE_VALGRIND_: true
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: r-lib/actions/setup-pandoc@v2
 
@@ -63,10 +64,10 @@ jobs:
             check_dir = "check"
           )
         shell: Rscript {0}
-        
+
       - name: Upload check results
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ runner.os }}-rrelease-results
           path: check
