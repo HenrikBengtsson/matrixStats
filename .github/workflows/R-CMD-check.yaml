@@ -30,8 +30,9 @@ jobs:
           ## R 4.0 fails to set up package dependencies on
           ## ubuntu-26.04 (= ubuntu-latest since 2026-11-16)
           ## ggplot2 and many of its dependencies require R (>= 4.1.0),
-          ## so skip it (optional; only used for benchmark reports)
-          - {os: ubuntu-24.04,   r: '4.0'      , extra-packages: 'ggplot2=?ignore', force-suggests: 'false' }
+          ## so skip it (optional; only used for benchmark reports), which
+          ## gives a 'suggested but not available' NOTE
+          - {os: ubuntu-24.04,   r: '4.0'      , extra-packages: 'ggplot2=?ignore', force-suggests: 'false', error-on: 'warning' }
           - {os: ubuntu-latest,  r: 'release'  , language: ko,    label: ko    }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_CN, label: zh_CN }
           - {os: ubuntu-latest,  r: 'release'  , language: zh_TW, label: zh_TW }
@@ -55,7 +56,7 @@ jobs:
       _R_CHECK_S3_METHODS_SHOW_POSSIBLE_ISSUES_: true
       _R_USE_STRICT_R_HEADERS_: true
       ## Specific to 'rcmdcheck'
-      RCMDCHECK_ERROR_ON: note
+      RCMDCHECK_ERROR_ON: ${{ matrix.config.error-on || 'note' }}
 
     steps:
       - uses: actions/checkout@v7
