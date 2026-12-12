@@ -2,6 +2,10 @@
 
 ## Bug fixes
 
+* `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect results
+when `x` and `y` had different storage modes, e.g. non-integer values were
+truncated and, on some platforms, missing values were dropped.
+
 * It turns out that `long double` was never actually used as the internal 
   accumulator type in the C-level code of functions such as `rowSums2()` as
   was discovered in Issue #278. Here, we clarify that the 64-bit `double` type

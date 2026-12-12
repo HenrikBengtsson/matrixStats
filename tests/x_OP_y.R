@@ -164,3 +164,27 @@ for (x in xs) {
     } # for (mode ...)
   } # for (y ...)
 } # for (x ...)
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Non-integer doubles combined with integers
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+xd <- matrix(c(1.5, 2.5, NA_real_, 4.5), nrow = 2L)
+xi <- matrix(c(1L, 2L, NA_real_, 4L), nrow = 2L)
+for (args in list(list(x = xd, y = 1:2), list(x = xi, y = c(1.5, NA_real_)))) {
+  x <- args$x
+  y <- args$y
+  for (OP in c("+", "-", "*", "/")) {
+    for (commute in c(FALSE, TRUE)) for (na.rm in c(FALSE, TRUE)) {
+      cat(sprintf("mode = '%s', OP = '%s', commute = %s, na.rm = %s\n",
+                  storage.mode(x), OP, commute, na.rm))
+      a0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      a1 <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      stopifnot(all.equal(a1, a0))
+
+      b0 <- t_tx_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      b1 <- t_tx_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      stopifnot(all.equal(b1, b0))
+    }
+  }
+}
