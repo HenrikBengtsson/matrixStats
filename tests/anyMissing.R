@@ -108,3 +108,15 @@ stopifnot(
   identical(rowAnyNAs(x), rowAnyMissings(x)),
   identical(colAnyNAs(x), colAnyMissings(x))
 )
+
+
+## Subsetting without and with missing indices
+for (x in list(c(TRUE, FALSE, NA), c(1i, 2i, NA), c("a", "b", NA))) {
+  for (idxs in list(1:2, 2:3, c(1L, NA))) {
+    stopifnot(identical(anyMissing(x, idxs = idxs), anyNA(x[idxs])))
+  }
+}
+stopifnot(!anyMissing(as.raw(1:3)))
+
+
+stopifnot(!anyMissing(NULL))
