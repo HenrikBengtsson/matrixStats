@@ -89,3 +89,8 @@ for (na.rm in c(FALSE, TRUE)) {
   n1 <- count(x, value = NA, na.rm = na.rm)
   stopifnot(identical(n1, n0))
 }
+
+
+## Character input with subsetting
+xc <- c("a", "b", "a")
+stopifnot(count(xc, idxs = 2:3, value = "a") == sum(xc[2:3] == "a"))

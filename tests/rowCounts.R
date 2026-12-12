@@ -185,3 +185,13 @@ for (setDimnames in c(TRUE, FALSE)) {
     stopifnot(identical(r0, r1))
   }
 }
+
+
+## Character vector input with 'dim.'
+xc <- c("a", "b", "a", "a", "c", "a")
+dimc <- c(2L, 3L)
+C <- matrix(xc, nrow = dimc[1], ncol = dimc[2])
+stopifnot(
+  identical(rowCounts(xc, value = "a", dim. = dimc), as.integer(rowSums(C == "a"))),
+  identical(colCounts(xc, value = "a", dim. = dimc), as.integer(colSums(C == "a")))
+)
