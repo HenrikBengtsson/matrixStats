@@ -91,3 +91,8 @@ for (setDimnames in c(TRUE, FALSE)) {
     stopifnot(identical(y2, y))
   }
 }
+
+
+## colCollapse() on a vector with 'dim.'
+x <- matrix(1:6, nrow = 2L)
+stopifnot(identical(colCollapse(as.vector(x), idxs = 2L, dim. = dim(x)), x[2L, ]))
