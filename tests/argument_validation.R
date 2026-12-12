@@ -270,6 +270,15 @@ message("*** rowAvgsPerColSet() with a bad 'FUN' ... done")
 message("*** stopf() ...")
 err <- assert_error(matrixStats:::stopf("boom %d", 1L, call. = quote(f())), "boom 1")
 stopifnot(identical(conditionCall(err), quote(f())))
+
+## No call by default
+g <- function(...) matrixStats:::stopf("boom", ...)
+err <- assert_error(g(), "boom")
+stopifnot(is.null(conditionCall(err)))
+
+## The caller's call, if requested
+err <- assert_error(g(call. = TRUE), "boom")
+stopifnot(identical(conditionCall(err), quote(g(call. = TRUE))))
 message("*** stopf() ... done")
 
 

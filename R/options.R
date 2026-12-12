@@ -93,12 +93,12 @@ commaq <- function(x, sep = ", ") {
   paste(sQuote(x), collapse = sep)
 }
 
-stopf <- function(fmt, ..., call. = TRUE, domain = NULL) {
+stopf <- function(fmt, ..., call. = FALSE, domain = NULL) {
   msg <- sprintf(fmt, ...)
   msg <- .makeMessage(msg, domain = domain)
   if (is.call(call.)) {
     call <- call.
-  } else if (isTRUE(call)) {
+  } else if (isTRUE(call.)) {
     call <- sys.call(which = -1L)
   } else {
     call <- NULL
