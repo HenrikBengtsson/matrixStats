@@ -65,37 +65,39 @@ for (OP in c("+", "-", "*", "/")) {
         if (is.null(xcols)) xcols <- seq_len(ncol(x))
 
         for (yidxs in list(xrows, xcols)) {
-          for (commute in c(FALSE, TRUE)) for (na.rm in c(TRUE, FALSE)) {
+          for (commute in c(FALSE, TRUE)) {
+            for (na.rm in c(TRUE, FALSE)) {
 
-            suppressWarnings({
-              actual <- tryCatch(
-                x_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
-                       commute = commute, na.rm = na.rm),
-                error = function(c) "error"
-              )
-
-              expect <- tryCatch(
-                x_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
+              suppressWarnings({
+                actual <- tryCatch(
+                  x_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
                          commute = commute, na.rm = na.rm),
-                error = function(c) "error"
-              )
-            })
-            stopifnot(all.equal(as.vector(actual), as.vector(expect)))
+                  error = function(c) "error"
+                )
 
-            suppressWarnings({
-              actual <- tryCatch(
-                t_tx_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
-                          commute = commute, na.rm = na.rm),
-                error = function(c) "error"
-              )
+                expect <- tryCatch(
+                  x_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
+                           commute = commute, na.rm = na.rm),
+                  error = function(c) "error"
+                )
+              })
+              stopifnot(all.equal(as.vector(actual), as.vector(expect)))
 
-              expect <- tryCatch(
-                t_tx_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
+              suppressWarnings({
+                actual <- tryCatch(
+                  t_tx_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
                             commute = commute, na.rm = na.rm),
-                error = function(c) "error"
-              )
-            })
-            stopifnot(all.equal(as.vector(actual), as.vector(expect)))
+                  error = function(c) "error"
+                )
+
+                expect <- tryCatch(
+                  t_tx_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
+                              commute = commute, na.rm = na.rm),
+                  error = function(c) "error"
+                )
+              })
+              stopifnot(all.equal(as.vector(actual), as.vector(expect)))
+            }
           }
         }
       }

@@ -180,7 +180,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
             
             value = FUN_narm_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -240,7 +240,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_no_NA_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -302,7 +302,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_narm(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -362,7 +362,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
 
             value = FUN_no_NA(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -424,7 +424,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_narm_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -480,7 +480,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               }
             value = FUN_no_NA_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -539,7 +539,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_narm(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -596,7 +596,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
 
             value = FUN_no_NA(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }

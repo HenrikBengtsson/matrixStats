@@ -15,13 +15,17 @@
    behavior to use `long double` meaning 80-bit floating point numbers
    are used for platforms where the feature is available.
  
+ * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
+   when `S` had no columns, i.e. there were no sets.
+ 
  * `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect
    results when `x` and `y` had different storage modes,
    e.g. non-integer values were truncated and, on some platforms,
    missing values were dropped.
  
- * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
-   when `S` had no columns, i.e. there were no sets.
+ * `x_OP_y()` and `t_tx_OP_y()` on integers only set the first element
+   that overflowed to missing. On some platforms, any further
+   overflowing elements got incorrect values instead of `NA`.
 
 ## Performance
 
