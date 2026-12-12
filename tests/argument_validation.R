@@ -248,3 +248,26 @@ Z0 <- t(sapply(seq_len(ncol(S2)), FUN = function(k) {
 }))
 stopifnot(all.equal(unname(Z), Z0))
 message("*** rowAvgsPerColSet() and colAvgsPerRowSet() ... done")
+
+
+message("*** rowProds() and colProds() ...")
+assert_error(rowProds(x, method = "bogus"), "Unknown value")
+assert_error(colProds(x, method = "bogus"), "Unknown value")
+message("*** rowProds() and colProds() ... done")
+
+
+message("*** colQuantiles() ...")
+assert_error(colQuantiles(x, probs = c(0.1, NA)), "missing values")
+assert_error(colQuantiles(x, probs = 1.5), "out of range")
+message("*** colQuantiles() ... done")
+
+
+message("*** rowAvgsPerColSet() with a bad 'FUN' ...")
+assert_error(rowAvgsPerColSet(X = X, S = S, FUN = function(x, ...) 1))
+message("*** rowAvgsPerColSet() with a bad 'FUN' ... done")
+
+
+message("*** stopf() ...")
+err <- assert_error(matrixStats:::stopf("boom %d", 1L, call. = quote(f())), "boom 1")
+stopifnot(identical(conditionCall(err), quote(f())))
+message("*** stopf() ... done")
