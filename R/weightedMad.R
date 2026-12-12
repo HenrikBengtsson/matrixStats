@@ -37,6 +37,8 @@ weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
                         constant = 1.4826, center = NULL, ...) {
   # No weights? Fall back to non-weighted method.
   if (is.null(w)) {
+    # Apply subset on x
+    if (!is.null(idxs)) x <- x[idxs]
     if (is.null(center)) center <- median(x, na.rm = na.rm)
     return(mad(x, center = center, constant = constant, na.rm = na.rm, ...))
   }

@@ -18,6 +18,8 @@
  * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
    when `S` had no columns, i.e. there were no sets.
  
+ * `weightedMad()` ignored argument `idxs` when `w = NULL`.
+ 
  * `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect
    results when `x` and `y` had different storage modes,
    e.g. non-integer values were truncated and, on some platforms,
