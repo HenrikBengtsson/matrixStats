@@ -328,3 +328,11 @@ assert_error(psortKM(c(1, 2, 3), k = 9L), "not be greater")
 assert_error(psortKM(c(1, 2, 3), k = 1L, m = 0L), "positive integer")
 assert_error(psortKM(c(1, 2, 3), k = 1L, m = 2L), "not be greater")
 message("*** Arguments validated in native code ... done")
+
+
+message("*** weightedMad() without weights ...")
+assert_error(weightedMad(1:4, constant = 1:2), "not a scalar")
+assert_error(weightedMad(1:4, constant = "a"), "not numeric")
+assert_error(weightedMad(1:4, center = 1:2), "not a scalar or NULL")
+message("*** weightedMad() without weights ... done")
+
