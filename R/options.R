@@ -73,8 +73,8 @@
 #' R_MATRIXSTATS_VARS_FORMULA_FREQ
 #' matrixStats.vars.formula.onMistake
 #' R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE
-#' matrixStats.vars.center.onUse
-#' R_MATRIXSTATS_VARS_CENTER_ONUSE
+#' matrixStats.center.onUse
+#' R_MATRIXSTATS_CENTER_ONUSE
 #' matrixStats.center.onScalar
 #' R_MATRIXSTATS_CENTER_ONSCALAR
 #' matrixStats.ties.method.missing
@@ -196,7 +196,7 @@ update_package_options <- function() {
   
   update_package_option("matrixStats.vars.formula.freq", mode = "numeric", default = "50")
   
-  update_package_option("matrixStats.vars.center.onUse", default = "ignore", choices = c("deprecated", "defunct", "ignore"))
+  update_package_option("matrixStats.center.onUse", default = "ignore", choices = c("deprecated", "defunct", "ignore"))
   
   update_package_option("matrixStats.center.onScalar", default = "defunct", choices = c("deprecated", "defunct"))
   

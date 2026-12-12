@@ -6,8 +6,8 @@
 \alias{R_MATRIXSTATS_VARS_FORMULA_FREQ}
 \alias{matrixStats.vars.formula.onMistake}
 \alias{R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE}
-\alias{matrixStats.vars.center.onUse}
-\alias{R_MATRIXSTATS_VARS_CENTER_ONUSE}
+\alias{matrixStats.center.onUse}
+\alias{R_MATRIXSTATS_CENTER_ONUSE}
 \alias{matrixStats.center.onScalar}
 \alias{R_MATRIXSTATS_CENTER_ONSCALAR}
 \alias{matrixStats.ties.method.missing}
