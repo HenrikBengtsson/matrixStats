@@ -189,7 +189,7 @@ update_package_options <- function() {
   if (!is.null(v)) {
     ns <- getNamespace(.packageName)
     pkgV <- ns[[".__NAMESPACE__."]][["spec"]][["version"]]
-    if (pkgV < v) return()
+    if (package_version(pkgV) < v) return()
   }
 
   update_package_option("matrixStats.vars.formula.onMistake", default = "defunct", choices = c("deprecated", "defunct"))
