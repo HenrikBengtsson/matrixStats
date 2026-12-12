@@ -1,52 +1,57 @@
-# Version 1.6.0 (development version)
+# Version (development version)
+
+## New Features
+
+  * `rowRanges()` and `colRanges()` now accept logical matrices
+    (although this is not very useful).
 
 ## Bug fixes
 
-* `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect results
-when `x` and `y` had different storage modes, e.g. non-integer values were
-truncated and, on some platforms, missing values were dropped.
-
-* It turns out that `long double` was never actually used as the internal 
-  accumulator type in the C-level code of functions such as `rowSums2()` as
-  was discovered in Issue #278. Here, we clarify that the 64-bit `double` type
-  is used unconditionally which keeps current observed behavior.
-  In future releases, we may change this behavior to use `long double` meaning
-  80-bit floating point numbers are used for
-  platforms where the feature is available.
+ * It turns out that `long double` was never actually used as the
+   internal accumulator type in the C-level code of functions such as
+   `rowSums2()` as was discovered in Issue #278. Here, we clarify that
+   the 64-bit `double` type is used unconditionally which keeps
+   current observed behavior.  In future releases, we may change this
+   behavior to use `long double` meaning 80-bit floating point numbers
+   are used for platforms where the feature is available.
+ 
+ * `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect
+   results when `x` and `y` had different storage modes,
+   e.g. non-integer values were truncated and, on some platforms,
+   missing values were dropped.
  
 ## Performance
 
-`rowTabulates()` and `colTabulates()` can now tabulate a matrix in one pass
-through a binning process implemented in low-level code.
+  * `rowTabulates()` and `colTabulates()` can now tabulate a matrix in
+    one pass through a binning process implemented in low-level code.
 
 ## Bug fixes
 
-* Resolves an 'rchk' check failure in `rowRanksWithTies()`.
-
-* Fixes a bug where `rowCumsums()` with `double` matrices would segfault if `NA`
-`cols` were provided.
-
-* `colAvgsPerRowSet()` now correctly handles the weight matrix `W`.
-
-* Resolves a bug where the internal function `allocMatrix2()` did not check
-whether the argument `ncol` had negative length.
-
-* `rowAvgsPerColSet()` now correctly supports weights.
-
-* `diff2()` sometimes threw segfaults due to faulty GC protection. We have now
-resolved this issue.
+  * Resolves an 'rchk' check failure in `rowRanksWithTies()`.
+  
+  * Fixes a bug where `rowCumsums()` with `double` matrices would
+    segfault if `NA` `cols` were provided.
+  
+  * `colAvgsPerRowSet()` now correctly handles the weight matrix `W`.
+  
+  * Resolves a bug where the internal function `allocMatrix2()` did
+    not check whether the argument `ncol` had negative length.
+  
+  * `rowAvgsPerColSet()` now correctly supports weights.
+  
+  * `diff2()` sometimes threw segfaults due to faulty GC
+    protection. We have now resolved this issue.
 
 ## Miscellaneous
 
-* Adds tests for `diff2()`, `rowDiffs()`, and `colDiffs()` in order to catch
-memory bugs related to extreme values of `lag` and `differences`. Currently,
-these functions use floating point arithmetic for some of the index
-computations. There has been some discussion on replacing these operations with
-pure integer operations, but this has shown to cause trouble on 32-bit
-platforms.
+  * Adds tests for `diff2()`, `rowDiffs()`, and `colDiffs()` in order
+    to catch memory bugs related to extreme values of `lag` and
+    `differences`. Currently, these functions use floating point
+    arithmetic for some of the index computations. There has been some
+    discussion on replacing these operations with pure integer
+    operations, but this has shown to cause trouble on 32-bit
+    platforms.
 
-* `rowRanges()` and `colRanges()` now accept logical matrices 
-(although this is not very useful).
 
 # Version 1.5.0 [2025-01-07]
 
