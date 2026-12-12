@@ -44,6 +44,10 @@ weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
   # Argument 'center':
   if (!is.null(center) && length(center) != 1L)
     stop(sprintf("Argument '%s' is not a scalar or NULL: %.0f", "center", length(center)))
+  if (!is.null(center)) {
+    ## https://github.com/HenrikBengtsson/matrixStats/issues/187
+    centerOnUse("weightedMad")
+  }
 
 
   # No weights? Fall back to non-weighted method.
@@ -126,9 +130,6 @@ weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
   # Estimate the mean?
   if (is.null(center)) {
     center <- weightedMedian(x, w = w, na.rm = NA)
-  } else {
-    ## https://github.com/HenrikBengtsson/matrixStats/issues/187
-    centerOnUse("weightedMad")
   }
 
   # Estimate the standard deviation

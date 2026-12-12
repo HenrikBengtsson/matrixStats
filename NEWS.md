@@ -38,6 +38,9 @@
  * `weightedMad()` did not validate arguments `constant` and `center`
    when `w = NULL`.
  
+ * `weightedMad()` skipped R option `matrixStats.center.onUse` checks
+   when `w = NULL`.
+
  * `x_OP_y()` and `t_tx_OP_y()` with `commute = TRUE` gave incorrect
    results when `x` and `y` had different storage modes,
    e.g. non-integer values were truncated and, on some platforms,

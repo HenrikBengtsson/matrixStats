@@ -98,10 +98,12 @@ center_calls <- list(
   rowMads   = function() rowMads(x, center = rowMedians(x)),
   colMads   = function() colMads(x, center = colMedians(x)),
   weightedVar = function() weightedVar(x[, 1], center = mean(x[, 1])),
-  weightedMad = function() weightedMad(x[, 1], w = rep(1, nrow(x)), center = median(x[, 1]))
+  weightedMad = function() weightedMad(x[, 1], w = rep(1, nrow(x)), center = median(x[, 1])),
+  weightedMad = function() weightedMad(x[, 1], center = median(x[, 1]))
 )
-for (name in names(center_calls)) {
-  fcn <- center_calls[[name]]
+for (kk in seq_along(center_calls)) {
+  name <- names(center_calls)[kk]
+  fcn <- center_calls[[kk]]
   options(matrixStats.center.onUse = "ignore")
   assert_silent(fcn())
   options(matrixStats.center.onUse = "deprecated")
