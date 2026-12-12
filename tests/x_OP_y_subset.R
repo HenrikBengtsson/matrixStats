@@ -1,6 +1,6 @@
 library("matrixStats")
 
-x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
+x_OP_y_R <- function(x, y, OP, commute = FALSE, na.rm = FALSE) {
   if (na.rm) {
     xnok <- is.na(x)
     ynok <- is.na(y)
@@ -16,13 +16,23 @@ x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
     y[ynok] <- unit
   }
 
-  ans <- switch(OP,
-    "+" = x + y,
-    "-" = x - y,
-    "*" = x * y,
-    "/" = x / y,
-    stop("Unknown 'OP' operator: ", OP)
-  )
+  if (commute) {
+    ans <- switch(OP,
+      "+" = y + x,
+      "-" = y - x,
+      "*" = y * x,
+      "/" = y / x,
+      stop("Unknown 'OP' operator: ", OP)
+    )
+  } else {
+    ans <- switch(OP,
+      "+" = x + y,
+      "-" = x - y,
+      "*" = x * y,
+      "/" = x / y,
+      stop("Unknown 'OP' operator: ", OP)
+    )
+  }
 
   if (na.rm) {
     ans[anok] <- NA_real_
@@ -32,8 +42,8 @@ x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
 } # x_OP_y_R()
 
 
-t_tx_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
-  t(x_OP_y_R(x = t(x), y = y, OP = OP, na.rm = na.rm))
+t_tx_OP_y_R <- function(x, y, OP, commute = FALSE, na.rm = FALSE) {
+  t(x_OP_y_R(x = t(x), y = y, OP = OP, commute = commute, na.rm = na.rm))
 }
 
 
@@ -55,18 +65,18 @@ for (OP in c("+", "-", "*", "/")) {
         if (is.null(xcols)) xcols <- seq_len(ncol(x))
 
         for (yidxs in list(xrows, xcols)) {
-          for (na.rm in c(TRUE, FALSE)) {
+          for (commute in c(FALSE, TRUE)) for (na.rm in c(TRUE, FALSE)) {
 
             suppressWarnings({
               actual <- tryCatch(
                 x_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
-                       na.rm = na.rm),
+                       commute = commute, na.rm = na.rm),
                 error = function(c) "error"
               )
 
               expect <- tryCatch(
                 x_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
-                         na.rm = na.rm),
+                         commute = commute, na.rm = na.rm),
                 error = function(c) "error"
               )
             })
@@ -75,13 +85,13 @@ for (OP in c("+", "-", "*", "/")) {
             suppressWarnings({
               actual <- tryCatch(
                 t_tx_OP_y(x, y, OP, xrows = xrows, xcols = xcols, yidxs = yidxs,
-                          na.rm = na.rm),
+                          commute = commute, na.rm = na.rm),
                 error = function(c) "error"
               )
 
               expect <- tryCatch(
                 t_tx_OP_y_R(x[xrows, xcols, drop = FALSE], y[yidxs], OP,
-                            na.rm = na.rm),
+                            commute = commute, na.rm = na.rm),
                 error = function(c) "error"
               )
             })
