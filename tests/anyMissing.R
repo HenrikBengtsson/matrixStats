@@ -96,3 +96,15 @@ for (mode in modes) {
   stopifnot(identical(anyMissing(x), TRUE))
 } # for (mode ...)
 cat("list...done\n")
+
+
+## colAnyMissings() and rowAnyMissings()
+x <- matrix(c(1, NA, 3, 4, 5, 6), nrow = 2L, dimnames = list(c("a", "b"), NULL))
+stopifnot(
+  identical(rowAnyMissings(x), apply(is.na(x), MARGIN = 1L, FUN = any)),
+  identical(colAnyMissings(x), apply(is.na(x), MARGIN = 2L, FUN = any))
+)
+stopifnot(
+  identical(rowAnyNAs(x), rowAnyMissings(x)),
+  identical(colAnyNAs(x), colAnyMissings(x))
+)
