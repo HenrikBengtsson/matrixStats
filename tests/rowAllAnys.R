@@ -6,13 +6,6 @@ rowAlls_R <- function(x, value = TRUE, na.rm = FALSE, ..., useNames = TRUE) {
   } else {
     y <- x == value
     
-    # Preserve dimnames attribute
-    dim <- dim(x) # for 0xN and Mx0 cases; needed in R (< 3.4.0)
-    if (!isTRUE(all.equal(dim(y), dim))) {
-      dim(y) <- dim
-      dimnames(y) <- dimnames(x)
-    }
-    
     res <- apply(y, MARGIN = 1L, FUN = all, na.rm = na.rm)
   }
   if (!useNames) names(res) <- NULL
@@ -24,13 +17,6 @@ rowAnys_R <- function(x, value = TRUE, na.rm = FALSE, ..., useNames = TRUE) {
     res <- apply(is.na(x), MARGIN = 1L, FUN = any, na.rm = na.rm)
   } else {
     y <- x == value
-    
-    # Preserve dimnames attribute
-    dim <- dim(x) # for 0xN and Mx0 cases; needed in R (< 3.4.0)
-    if (!isTRUE(all.equal(dim(y), dim))) {
-      dim(y) <- dim
-      dimnames(y) <- dimnames(x)
-    }
     
     res <- apply(y, MARGIN = 1L, FUN = any, na.rm = na.rm)
   }
@@ -308,4 +294,24 @@ for (setDimnames in c(TRUE, FALSE)) {
     r1 <- rowAnys(x, value = 0, useNames = useNames)
     stopifnot(identical(r0, r1))
   }
+}
+
+
+## Character vector input with 'dim.'
+xc <- c("a", "b", "a", "a", "c", "a")
+dimc <- c(2L, 3L)
+C <- matrix(xc, nrow = dimc[1], ncol = dimc[2])
+stopifnot(
+  identical(rowAlls(xc, value = "a", dim. = dimc), apply(C == "a", MARGIN = 1L, FUN = all)),
+  identical(colAlls(xc, value = "a", dim. = dimc), apply(C == "a", MARGIN = 2L, FUN = all)),
+  identical(rowAnys(xc, value = "c", dim. = dimc), apply(C == "c", MARGIN = 1L, FUN = any)),
+  identical(colAnys(xc, value = "c", dim. = dimc), apply(C == "c", MARGIN = 2L, FUN = any))
+)
+
+## anyValue() with numeric 'x' and logical 'value'
+for (xd in list(c(0, 1, 2), c(0, 0), c(1, 2))) {
+  stopifnot(
+    identical(anyValue(xd, value = TRUE), any(as.logical(xd))),
+    identical(anyValue(xd, value = FALSE), any(!as.logical(xd)))
+  )
 }

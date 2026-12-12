@@ -322,3 +322,18 @@ for (kk in seq_len(n_sims)) {
     stopifnot(all.equal(y2, y0))
   }
 } # for (kk ...)
+
+
+## Subsetting of doubles, without and with missing indices
+x <- matrix(c(1.5, 2, 3, 4.5, 5, 6), nrow = 2L)
+for (rows in list(NULL, 2:1, c(2L, NA))) {
+  for (cols in list(NULL, 2:3, c(1L, NA))) {
+    xs <- x
+    if (!is.null(rows)) xs <- xs[rows, , drop = FALSE]
+    if (!is.null(cols)) xs <- xs[, cols, drop = FALSE]
+    stopifnot(
+      all.equal(rowMeans2(x, rows = rows, cols = cols), rowMeans(xs)),
+      all.equal(colMeans2(x, rows = rows, cols = cols), colMeans(xs))
+    )
+  }
+}

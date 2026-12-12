@@ -26,6 +26,8 @@
       return (double)x + (double)y;
     }
   }
+  #define FUN_no_NA_commute FUN_no_NA
+  #define FUN_narm_commute FUN_narm
 #elif OP == '-'
   #define FUN_no_NA CONCAT_MACROS(FUN_no_NA, METHOD_NAME)
   static R_INLINE double FUN_no_NA(X_C_TYPE x, Y_C_TYPE y) {
@@ -38,6 +40,17 @@
     return (double)x - (double)y;
   }
   #define FUN_narm FUN_no_NA
+  #define FUN_no_NA_commute CONCAT_MACROS(FUN_no_NA_commute, METHOD_NAME)
+  static R_INLINE double FUN_no_NA_commute(X_C_TYPE x, Y_C_TYPE y) {
+#if X_TYPE == 'i'
+    if (X_ISNAN(x)) return NA_REAL;
+#endif
+#if Y_TYPE == 'i'
+    if (Y_ISNAN(y)) return NA_REAL;
+#endif
+    return (double)y - (double)x;
+  }
+  #define FUN_narm_commute FUN_no_NA_commute
 #elif OP == '*'
   #define FUN_no_NA CONCAT_MACROS(FUN_no_NA, METHOD_NAME)
   static R_INLINE double FUN_no_NA(X_C_TYPE x, Y_C_TYPE y) {
@@ -59,6 +72,8 @@
       return (double)x * (double)y;
     }
   }
+  #define FUN_no_NA_commute FUN_no_NA
+  #define FUN_narm_commute FUN_narm
 #elif OP == '/'
   #define FUN_no_NA CONCAT_MACROS(FUN_no_NA, METHOD_NAME)
   static R_INLINE double FUN_no_NA(X_C_TYPE x, Y_C_TYPE y) {
@@ -71,6 +86,17 @@
     return (double)x / (double)y;
   }
   #define FUN_narm FUN_no_NA
+  #define FUN_no_NA_commute CONCAT_MACROS(FUN_no_NA_commute, METHOD_NAME)
+  static R_INLINE double FUN_no_NA_commute(X_C_TYPE x, Y_C_TYPE y) {
+#if X_TYPE == 'i'
+    if (X_ISNAN(x)) return NA_REAL;
+#endif
+#if Y_TYPE == 'i'
+    if (Y_ISNAN(y)) return NA_REAL;
+#endif
+    return (double)y / (double)x;
+  }
+  #define FUN_narm_commute FUN_no_NA_commute
 #else
   #error "INTERNAL ERROR: Failed to set C inline function FUN(x, y): Unknown OP"
 #endif
@@ -152,9 +178,9 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
                 }
             }
             
-            value = FUN_narm(yvalue, xvalue);
+            value = FUN_narm_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -212,9 +238,9 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
                   }
               }
               
-            value = FUN_no_NA(yvalue, xvalue);
+            value = FUN_no_NA_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -276,7 +302,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_narm(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -336,7 +362,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
 
             value = FUN_no_NA(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -396,9 +422,9 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
                   yvalue = R_INDEX_GET(y, idx, Y_NA, 1);
               }
               
-            value = FUN_narm(yvalue, xvalue);
+            value = FUN_narm_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -452,9 +478,9 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
                   idx = yidxs[yi];
                   yvalue = R_INDEX_GET(y, idx, Y_NA, 1);
               }
-            value = FUN_no_NA(yvalue, xvalue);
+            value = FUN_no_NA_commute(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -513,7 +539,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
               
             value = FUN_narm(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -570,7 +596,7 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
 
             value = FUN_no_NA(xvalue, yvalue);
 #if ANS_TYPE == 'i'
-            if (ok && (value < R_INT_MIN_d || value > R_INT_MAX_d)) {
+            if (value < R_INT_MIN_d || value > R_INT_MAX_d) {
               ok = 0;
               value = NA_REAL;
             }
@@ -597,3 +623,5 @@ void METHOD_NAME(X_C_TYPE *x, R_xlen_t nrow, R_xlen_t ncol,
 
 #undef FUN
 #undef FUN_narm
+#undef FUN_no_NA_commute
+#undef FUN_narm_commute

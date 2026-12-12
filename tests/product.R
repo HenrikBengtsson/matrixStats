@@ -57,3 +57,10 @@ print(y)
 z <- product(x, na.rm = FALSE)
 print(z)
 stopifnot(identical(z, y))
+
+
+## Overflow to infinity
+stopifnot(
+  identical(product(c(1e200, 1e200)), Inf),
+  identical(product(c(-1e200, 1e200)), -Inf)
+)

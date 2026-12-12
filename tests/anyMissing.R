@@ -96,3 +96,27 @@ for (mode in modes) {
   stopifnot(identical(anyMissing(x), TRUE))
 } # for (mode ...)
 cat("list...done\n")
+
+
+## colAnyMissings() and rowAnyMissings()
+x <- matrix(c(1, NA, 3, 4, 5, 6), nrow = 2L, dimnames = list(c("a", "b"), NULL))
+stopifnot(
+  identical(rowAnyMissings(x), apply(is.na(x), MARGIN = 1L, FUN = any)),
+  identical(colAnyMissings(x), apply(is.na(x), MARGIN = 2L, FUN = any))
+)
+stopifnot(
+  identical(rowAnyNAs(x), rowAnyMissings(x)),
+  identical(colAnyNAs(x), colAnyMissings(x))
+)
+
+
+## Subsetting without and with missing indices
+for (x in list(c(TRUE, FALSE, NA), c(1i, 2i, NA), c("a", "b", NA))) {
+  for (idxs in list(1:2, 2:3, c(1L, NA))) {
+    stopifnot(identical(anyMissing(x, idxs = idxs), anyNA(x[idxs])))
+  }
+}
+stopifnot(!anyMissing(as.raw(1:3)))
+
+
+stopifnot(!anyMissing(NULL))

@@ -73,7 +73,7 @@ centerOnUse <- function(fcnname, calls = sys.calls(), msg = NULL) {
   )
 
   if (is.null(action)) {
-    stop(sprintf("R option 'matrixStats.center.onScalar' must not be \"%s\"; the only valid values are \"defunct\", \"deprecated\", and \"ignore\"", value))
+    stop(sprintf("R option 'matrixStats.center.onUse' must not be \"%s\"; the only valid values are \"defunct\", \"deprecated\", and \"ignore\"", value))
   }
 
   if (is.null(msg)) {
@@ -91,7 +91,7 @@ validateTiesMethodMissing <- local({
   always <- structure(TRUE, when = "each time this function is called")
   
   function() {
-    freq <- getOption("matrixStats.ties.method.freq", 10L)
+    freq <- getOption("matrixStats.ties.method.freq", 5L)
     
     ## Nothing to do?
     if (is.null(freq)) return(FALSE)

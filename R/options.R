@@ -53,7 +53,7 @@
 #' \describe{
 #'  \item{\option{matrixStats.ties.method.freq}:}{(numeric)
 #'    Controls how often the above validation is checked.
-#'    (Default: \code{10} - every 10:th call starting with the first)}
+#'    (Default: \code{5} - every 5:th call starting with the first)}
 #' }
 #'
 #' @section Environment variables that set R options:
@@ -73,8 +73,8 @@
 #' R_MATRIXSTATS_VARS_FORMULA_FREQ
 #' matrixStats.vars.formula.onMistake
 #' R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE
-#' matrixStats.vars.center.onUse
-#' R_MATRIXSTATS_VARS_CENTER_ONUSE
+#' matrixStats.center.onUse
+#' R_MATRIXSTATS_CENTER_ONUSE
 #' matrixStats.center.onScalar
 #' R_MATRIXSTATS_CENTER_ONSCALAR
 #' matrixStats.ties.method.missing
@@ -93,12 +93,12 @@ commaq <- function(x, sep = ", ") {
   paste(sQuote(x), collapse = sep)
 }
 
-stopf <- function(fmt, ..., call. = TRUE, domain = NULL) {
+stopf <- function(fmt, ..., call. = FALSE, domain = NULL) {
   msg <- sprintf(fmt, ...)
   msg <- .makeMessage(msg, domain = domain)
   if (is.call(call.)) {
     call <- call.
-  } else if (isTRUE(call)) {
+  } else if (isTRUE(call.)) {
     call <- sys.call(which = -1L)
   } else {
     call <- NULL
@@ -189,18 +189,18 @@ update_package_options <- function() {
   if (!is.null(v)) {
     ns <- getNamespace(.packageName)
     pkgV <- ns[[".__NAMESPACE__."]][["spec"]][["version"]]
-    if (pkgV < v) return()
+    if (package_version(pkgV) < v) return()
   }
 
   update_package_option("matrixStats.vars.formula.onMistake", default = "defunct", choices = c("deprecated", "defunct"))
   
   update_package_option("matrixStats.vars.formula.freq", mode = "numeric", default = "50")
   
-  update_package_option("matrixStats.vars.center.onUse", default = "ignore", choices = c("deprecated", "defunct", "ignore"))
+  update_package_option("matrixStats.center.onUse", default = "ignore", choices = c("deprecated", "defunct", "ignore"))
   
   update_package_option("matrixStats.center.onScalar", default = "defunct", choices = c("deprecated", "defunct"))
   
   update_package_option("matrixStats.ties.method.missing", default = if (getRversion() >= "4.4.0") "deprecated" else "ignore", choices = c("deprecated", "defunct", "ignore"))
 
-  update_package_option("matrixStats.ties.method.freq", mode = "numeric", default = "10")
+  update_package_option("matrixStats.ties.method.freq", mode = "numeric", default = "5")
 }

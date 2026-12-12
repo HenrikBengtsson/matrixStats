@@ -6,8 +6,8 @@
 \alias{R_MATRIXSTATS_VARS_FORMULA_FREQ}
 \alias{matrixStats.vars.formula.onMistake}
 \alias{R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE}
-\alias{matrixStats.vars.center.onUse}
-\alias{R_MATRIXSTATS_VARS_CENTER_ONUSE}
+\alias{matrixStats.center.onUse}
+\alias{R_MATRIXSTATS_CENTER_ONUSE}
 \alias{matrixStats.center.onScalar}
 \alias{R_MATRIXSTATS_CENTER_ONSCALAR}
 \alias{matrixStats.ties.method.missing}
@@ -72,7 +72,7 @@ Below are the \R options and environment variables that are used by the
 \describe{
  \item{\option{matrixStats.ties.method.freq}:}{(numeric)
    Controls how often the above validation is checked.
-   (Default: \code{10} - every 10:th call starting with the first)}
+   (Default: \code{5} - every 5:th call starting with the first)}
 }
 }
 

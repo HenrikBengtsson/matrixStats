@@ -317,3 +317,23 @@ for (kk in seq_len(n_sims)) {
     stopifnot(all.equal(y2, y0))
   }
 } # for (kk ...)
+
+
+## Empty subset
+x <- matrix(1:6 + 0, nrow = 2L)
+stopifnot(
+  identical(rowSums2(x, rows = integer(0)), double(0)),
+  identical(colSums2(x, cols = integer(0)), double(0))
+)
+
+
+## Named but empty 'dimnames' are dropped, as in base R
+dimnames(x) <- list(a = NULL, b = NULL)
+stopifnot(
+  identical(rowSums2(x), rowSums(x)),
+  identical(colSums2(x), colSums(x)),
+  is.null(dimnames(rowCumsums(x))),
+  is.null(dimnames(rowDiffs(x))),
+  is.null(dimnames(rowRanks(x, ties.method = "max"))),
+  is.null(names(rowRanges(x)[, 1L]))
+)

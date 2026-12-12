@@ -102,7 +102,9 @@ export(weightedMedian)
 export(weightedSd)
 export(weightedVar)
 export(x_OP_y)
-importFrom(stats,mad)
-importFrom(stats,median)
-importFrom(stats,quantile)
+importFrom(stats,
+  mad,
+  median,
+  quantile
+)
 useDynLib("matrixStats", .registration = TRUE, .fixes = "C_")
