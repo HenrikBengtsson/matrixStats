@@ -91,7 +91,7 @@ validateTiesMethodMissing <- local({
   always <- structure(TRUE, when = "each time this function is called")
   
   function() {
-    freq <- getOption("matrixStats.ties.method.freq", 10L)
+    freq <- getOption("matrixStats.ties.method.freq", 5L)
     
     ## Nothing to do?
     if (is.null(freq)) return(FALSE)

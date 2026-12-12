@@ -72,7 +72,7 @@ Below are the \R options and environment variables that are used by the
 \describe{
  \item{\option{matrixStats.ties.method.freq}:}{(numeric)
    Controls how often the above validation is checked.
-   (Default: \code{10} - every 10:th call starting with the first)}
+   (Default: \code{5} - every 5:th call starting with the first)}
 }
 }
 

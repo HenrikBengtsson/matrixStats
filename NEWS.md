@@ -54,18 +54,16 @@
     not check whether the argument `ncol` had negative length.
     
   * Resolves an 'rchk' check failure in `rowRanksWithTies()`.
-  
-## Miscellaneous
 
-  * Adds tests for `diff2()`, `rowDiffs()`, and `colDiffs()` in order
-    to catch memory bugs related to extreme values of `lag` and
-    `differences`. Currently, these functions use floating point
-    arithmetic for some of the index computations. There has been some
-    discussion on replacing these operations with pure integer
-    operations, but this has shown to cause trouble on 32-bit
-    platforms.
+## Deprecated and Defunct
 
+ * Calling `colRanks()` and `rowRanks()` without explicitly specifying
+   argument `ties.method` is deprecated since version 1.3.0
+   [2024-04-10]. If not explicitly specified, a deprecation warning is
+   now produced every 5:th call not specifying the `ties.method`
+   argument.
 
+ 
 # Version 1.5.0 [2025-01-07]
 
 ## Significant Changes
