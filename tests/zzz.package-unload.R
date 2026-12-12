@@ -1,8 +1,22 @@
 ## These tests need to be last of all tests, otherwise
 ## covr::package_coverage() gives an error.
 cat("1. Loading package\n")
+## .onLoad() sets R options from environment variables
+stopifnot(!"matrixStats" %in% loadedNamespaces())
+options(matrixStats.ties.method.freq = NULL)
+Sys.setenv(R_MATRIXSTATS_TIES_METHOD_FREQ = "3")
 loadNamespace("matrixStats")
-stopifnot("matrixStats" %in% loadedNamespaces())
+stopifnot(
+  "matrixStats" %in% loadedNamespaces(),
+  identical(getOption("matrixStats.ties.method.freq"), 3)
+)
+
+## Call it directly too, because 'covr' cannot track the call made while loading
+options(matrixStats.ties.method.freq = NULL)
+Sys.setenv(R_MATRIXSTATS_TIES_METHOD_FREQ = "4")
+matrixStats:::.onLoad(libname = NULL, pkgname = "matrixStats")
+stopifnot(identical(getOption("matrixStats.ties.method.freq"), 4))
+Sys.unsetenv("R_MATRIXSTATS_TIES_METHOD_FREQ")
 
 cat("2. Unloading package\n")
 unloadNamespace("matrixStats")
