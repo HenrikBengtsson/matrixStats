@@ -86,3 +86,7 @@ for (x in xs) {
     }
   }
 }
+
+
+## Zero weights with extra precision
+stopifnot(identical(weightedMean(c(1, 2, 3), w = c(1, 0, 1), refine = TRUE), 2))
