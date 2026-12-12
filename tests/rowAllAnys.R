@@ -6,13 +6,6 @@ rowAlls_R <- function(x, value = TRUE, na.rm = FALSE, ..., useNames = TRUE) {
   } else {
     y <- x == value
     
-    # Preserve dimnames attribute
-    dim <- dim(x) # for 0xN and Mx0 cases; needed in R (< 3.4.0)
-    if (!isTRUE(all.equal(dim(y), dim))) {
-      dim(y) <- dim
-      dimnames(y) <- dimnames(x)
-    }
-    
     res <- apply(y, MARGIN = 1L, FUN = all, na.rm = na.rm)
   }
   if (!useNames) names(res) <- NULL
@@ -24,13 +17,6 @@ rowAnys_R <- function(x, value = TRUE, na.rm = FALSE, ..., useNames = TRUE) {
     res <- apply(is.na(x), MARGIN = 1L, FUN = any, na.rm = na.rm)
   } else {
     y <- x == value
-    
-    # Preserve dimnames attribute
-    dim <- dim(x) # for 0xN and Mx0 cases; needed in R (< 3.4.0)
-    if (!isTRUE(all.equal(dim(y), dim))) {
-      dim(y) <- dim
-      dimnames(y) <- dimnames(x)
-    }
     
     res <- apply(y, MARGIN = 1L, FUN = any, na.rm = na.rm)
   }
