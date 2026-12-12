@@ -20,6 +20,9 @@
    e.g. non-integer values were truncated and, on some platforms,
    missing values were dropped.
  
+ * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
+   when `S` had no columns, i.e. there were no sets.
+
 ## Performance
 
   * `rowTabulates()` and `colTabulates()` can now tabulate a matrix in

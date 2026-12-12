@@ -132,9 +132,9 @@ rowAvgsPerColSet <- function(X, W = NULL, rows = NULL, S,
   })
 
   # apply() drops 2nd dimension if nrow(X) <= 1 (and FUN returns a vector of
-  # length nrow(X) as it should), cf. ?apply
+  # length nrow(X) as it should), or if there are no sets, cf. ?apply
   if (!is.matrix(Z)) {
-    if (dimX[1] > 1L) stop("Internal error: dimX[1] > 1L")
+    if (dimX[1] > 1L && nbrOfSets > 0L) stop("Internal error: dimX[1] > 1L")
     dim(Z) <- c(dimX[1L], nbrOfSets)
   }
 
