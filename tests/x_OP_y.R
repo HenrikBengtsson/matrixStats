@@ -188,3 +188,17 @@ for (args in list(list(x = xd, y = 1:2), list(x = xi, y = c(1.5, NA_real_)))) {
     }
   }
 }
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Operator specified as an integer
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+x <- matrix(c(1.5, 2.5, 3.5, 4.5), nrow = 2L)
+y <- c(2, 3)
+OPs <- c("+", "-", "*", "/")
+for (op in seq_along(OPs)) {
+  stopifnot(
+    identical(x_OP_y(x, y, OP = op), x_OP_y(x, y, OP = OPs[op])),
+    identical(t_tx_OP_y(x, y, OP = op), t_tx_OP_y(x, y, OP = OPs[op]))
+  )
+}
