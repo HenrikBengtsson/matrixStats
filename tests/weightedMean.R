@@ -91,7 +91,7 @@ for (x in xs) {
 ## Sum overflow
 stopifnot(
   identical(weightedMean(c(1e308, 1e308), w = c(1, 1)), Inf),
-  identical(weightedMean(c(-1e308, -1e308), w = c(1, 1)), -Inf),
+  identical(weightedMean(c(-1e308, -1e308), w = c(1, 1)), -Inf)
 )
 
 
