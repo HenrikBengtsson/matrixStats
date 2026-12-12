@@ -271,3 +271,51 @@ message("*** stopf() ...")
 err <- assert_error(matrixStats:::stopf("boom %d", 1L, call. = quote(f())), "boom 1")
 stopifnot(identical(conditionCall(err), quote(f())))
 message("*** stopf() ... done")
+
+
+message("*** Arguments validated in native code ...")
+y <- matrix(1:6 + 0, nrow = 2L)
+
+assert_error(x_OP_y(y, 1, OP = 5L), "Unknown value")
+
+## Order statistics
+for (fcn in list(rowOrderStats, colOrderStats)) {
+  assert_error(fcn(y, rows = c(1L, NA), which = 1L), "missing value")
+  assert_error(fcn(y, cols = c(1L, NA), which = 1L), "missing value")
+  assert_error(fcn(y, which = 1:2), "single number")
+  assert_error(fcn(y, which = "a"), "numeric number")
+  assert_error(fcn(y, which = 0L), "out of range")
+}
+
+## Argument 'x', 'dim.', 'na.rm', and indices
+assert_error(rowSums2(matrix("a")), "must be of type")
+assert_error(rowSums2(list(1, 2), dim. = c(1L, 2L)), "matrix or a vector")
+assert_error(rowSums2(1:6, dim. = 1:3), "length two")
+assert_error(rowSums2(1:6, dim. = c(-2L, -3L)), "negative number of rows")
+assert_error(rowSums2(1:6, dim. = c(2L, -3L)), "negative number of columns")
+assert_error(rowSums2(1:6, dim. = c(4L, 4L)), "does not match")
+assert_error(rowSums2(y, na.rm = NA), "either TRUE or FALSE")
+assert_error(rowSums2(y, na.rm = "a"), "must be a logical")
+assert_error(rowSums2(y, na.rm = c(TRUE, FALSE)), "single value")
+assert_error(rowSums2(y, rows = "a"), "integer, numeric, or logical")
+
+## diff2() and rowDiffs()
+for (fcn in list(diff2, rowDiffs, colDiffs)) {
+  x0 <- if (identical(fcn, diff2)) 1:5 else y
+  assert_error(fcn(x0, lag = 0L), "'lag' must be a positive integer")
+  assert_error(fcn(x0, differences = 0L), "'differences' must be a positive integer")
+}
+
+## indexByRow()
+assert_error(indexByRow(c(2L, 2L), idxs = 9L), "larger than")
+assert_error(indexByRow(1:3), "length two")
+assert_error(indexByRow(c(-1L, 2L)), "negative value")
+
+## .psortKM()
+psortKM <- matrixStats:::.psortKM
+assert_error(psortKM(numeric(0), k = 1L), "must not be empty")
+assert_error(psortKM(c(1, 2, 3), k = 0L), "positive integer")
+assert_error(psortKM(c(1, 2, 3), k = 9L), "not be greater")
+assert_error(psortKM(c(1, 2, 3), k = 1L, m = 0L), "positive integer")
+assert_error(psortKM(c(1, 2, 3), k = 1L, m = 2L), "not be greater")
+message("*** Arguments validated in native code ... done")

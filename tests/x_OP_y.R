@@ -202,3 +202,19 @@ for (op in seq_along(OPs)) {
     identical(t_tx_OP_y(x, y, OP = op), t_tx_OP_y(x, y, OP = OPs[op]))
   )
 }
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Integer overflow
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+x <- matrix(c(.Machine$integer.max, .Machine$integer.max, 1L, 1L), nrow = 2L)
+expected <- suppressWarnings(x + 1L)
+for (fcn in list(x_OP_y, t_tx_OP_y)) {
+  for (commute in c(FALSE, TRUE)) for (na.rm in c(FALSE, TRUE)) {
+    res <- tryCatch(fcn(x, 1L, OP = "+", commute = commute, na.rm = na.rm),
+                    warning = identity)
+    stopifnot(inherits(res, "warning"))
+    z <- suppressWarnings(fcn(x, 1L, OP = "+", commute = commute, na.rm = na.rm))
+    stopifnot(identical(z, expected))
+  }
+}

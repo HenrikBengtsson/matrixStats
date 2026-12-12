@@ -134,3 +134,16 @@ stopifnot(all.equal(weightedMedian(x > 0, w),
                     weightedMedian(as.integer(x > 0), w)))
 
 
+## Missing weights and no interpolation
+stopifnot(
+  identical(weightedMedian(c(1, 2, 3), w = c(1, NA, 1)), NA_real_),
+  identical(weightedMedian(c(1, 2, 3), interpolate = FALSE), 2),
+  identical(weightedMedian(1:3, interpolate = FALSE), 2)
+)
+
+
+## Infinite weights
+stopifnot(
+  identical(weightedMedian(c(1, 2, 3), w = c(Inf, 1, 1)), 1),
+  identical(weightedMedian(c(NA, 2, 3), w = c(Inf, 1, 1)), NA_real_)
+)

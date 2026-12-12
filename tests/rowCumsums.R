@@ -165,3 +165,14 @@ for (mode in c("logical", "integer", "double")) {
     } # for (useNames ...)
   } # for (setDimnames ...)
 } # for (mode ...)
+
+
+## Integer overflow
+x <- matrix(c(.Machine$integer.max, 1L, 1L, 1L), nrow = 2L)
+y0 <- suppressWarnings(t(apply(x, MARGIN = 1L, FUN = cumsum)))
+res <- tryCatch(rowCumsums(x), warning = identity)
+stopifnot(inherits(res, "warning"))
+y <- suppressWarnings(rowCumsums(x))
+stopifnot(identical(y, y0))
+y <- suppressWarnings(colCumsums(t(x)))
+stopifnot(identical(y, t(y0)))

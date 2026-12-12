@@ -192,3 +192,14 @@ for (mode in c("logical", "integer", "double")) {
     } # for (useNames ...)
   } # for (setDimnames ...)
 } # for (mode ...)
+
+
+## Integer overflow
+x <- matrix(c(.Machine$integer.max, 1L, 2L, 3L), nrow = 2L)
+y0 <- matrix(c(.Machine$integer.max, 1L, NA, 3L), nrow = 2L)
+res <- tryCatch(rowCumprods(x), warning = identity)
+stopifnot(inherits(res, "warning"))
+y <- suppressWarnings(rowCumprods(x))
+stopifnot(identical(y, y0))
+y <- suppressWarnings(colCumprods(t(x)))
+stopifnot(identical(y, t(y0)))
