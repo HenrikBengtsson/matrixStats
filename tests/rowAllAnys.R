@@ -309,3 +309,23 @@ for (setDimnames in c(TRUE, FALSE)) {
     stopifnot(identical(r0, r1))
   }
 }
+
+
+## Character vector input with 'dim.'
+xc <- c("a", "b", "a", "a", "c", "a")
+dimc <- c(2L, 3L)
+C <- matrix(xc, nrow = dimc[1], ncol = dimc[2])
+stopifnot(
+  identical(rowAlls(xc, value = "a", dim. = dimc), apply(C == "a", MARGIN = 1L, FUN = all)),
+  identical(colAlls(xc, value = "a", dim. = dimc), apply(C == "a", MARGIN = 2L, FUN = all)),
+  identical(rowAnys(xc, value = "c", dim. = dimc), apply(C == "c", MARGIN = 1L, FUN = any)),
+  identical(colAnys(xc, value = "c", dim. = dimc), apply(C == "c", MARGIN = 2L, FUN = any))
+)
+
+## anyValue() with numeric 'x' and logical 'value'
+for (xd in list(c(0, 1, 2), c(0, 0), c(1, 2))) {
+  stopifnot(
+    identical(anyValue(xd, value = TRUE), any(as.logical(xd))),
+    identical(anyValue(xd, value = FALSE), any(!as.logical(xd)))
+  )
+}
