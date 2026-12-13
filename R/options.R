@@ -68,21 +68,20 @@
 #' options(matrixStats.ties.method.freq = 10L)
 #' }
 #'
-#' @aliases
-#' matrixStats.vars.formula.freq
-#' R_MATRIXSTATS_VARS_FORMULA_FREQ
-#' matrixStats.vars.formula.onMistake
-#' R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE
-#' matrixStats.center.onUse
-#' R_MATRIXSTATS_CENTER_ONUSE
-#' matrixStats.center.onScalar
-#' R_MATRIXSTATS_CENTER_ONSCALAR
-#' matrixStats.ties.method.missing
-#' R_MATRIXSTATS_TIES_METHOD_MISSING
-#' matrixStats.ties.method.freq
-#' R_MATRIXSTATS_TIES_METHOD_FREQ
-#' matrixStats.envs.min.version
-#' R_MATRIXSTATS_ENVS_MIN_VERSION
+#' @aliases matrixStats.vars.formula.freq
+#' @aliases R_MATRIXSTATS_VARS_FORMULA_FREQ
+#' @aliases matrixStats.vars.formula.onMistake
+#' @aliases R_MATRIXSTATS_VARS_FORMULA_ONMISTAKE
+#' @aliases matrixStats.center.onUse
+#' @aliases R_MATRIXSTATS_CENTER_ONUSE
+#' @aliases matrixStats.center.onScalar
+#' @aliases R_MATRIXSTATS_CENTER_ONSCALAR
+#' @aliases matrixStats.ties.method.missing
+#' @aliases R_MATRIXSTATS_TIES_METHOD_MISSING
+#' @aliases matrixStats.ties.method.freq
+#' @aliases R_MATRIXSTATS_TIES_METHOD_FREQ
+#' @aliases matrixStats.envs.min.version
+#' @aliases R_MATRIXSTATS_ENVS_MIN_VERSION
 #'
 #' @keywords internal
 #' @name matrixStats.options
