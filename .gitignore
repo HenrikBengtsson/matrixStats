@@ -19,6 +19,7 @@ revdep/data.sqlite
 revdep/cache
 revdep/checks
 revdep/library
+revdep/lib_patched
 docs
 .Rproj.user
 scratch.R

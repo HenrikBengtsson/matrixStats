@@ -219,24 +219,6 @@ Run `revdepcheck::revdep_details(, "AMARETTO")` for more info
        ‘Downloads’
      ```
 
-# amplican (1.35.6)
-
-* GitHub: <https://github.com/valenlab/amplican>
-* Email: <mailto:eivind.valen@gmail.com>
-
-Run `revdepcheck::revdep_details(, "amplican")` for more info
-
-## In both
-
-*   checking for portable file names ... WARNING
-     ```
-     Found the following files with non-portable file names:
-       vignettes/figures/amplican event level resolution.png
-       vignettes/figures/amplican event level resolution.svg
-     These are not fully portable file names.
-     See section ‘Package structure’ in the ‘Writing R Extensions’ manual.
-     ```
-
 # anglemania (1.4.0)
 
 * GitHub: <https://github.com/BIMSBbioinfo/anglemania>
@@ -394,6 +376,36 @@ Run `revdepcheck::revdep_details(, "betterChromVAR")` for more info
 
 ## In both
 
+*   checking tests ...
+     ```
+     ...
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Failure ('test-motifInteractions.R:181:5'): motifCoOccurence distances and regions are right ──
+       Expected `unname(attr(q, "breaks")[[1]])` to equal `c(8, 125, 300)`.
+       Differences:
+         `actual`: 5.0 122.0 297.0
+       `expected`: 8.0 125.0 300.0
+       
+       ── Failure ('test-motifInteractions.R:187:5'): motifCoOccurence distances and regions are right ──
+       Expected `attr(q, "breaks")[[1]]` to equal `c(50, 200, 300)`.
+       Differences:
+         `actual`: 47.0 197.0 297.0
+       `expected`: 50.0 200.0 300.0
+       
+       ── Failure ('test-motifInteractions.R:192:5'): motifCoOccurence distances and regions are right ──
+       Expected `attr(q, "breaks")[[1]]` to equal `c(8, 50, 200)`.
+       Differences:
+         `actual`: 5.0 50.0 198.0
+       `expected`: 8.0 50.0 200.0
+       
+       
+       [ FAIL 3 | WARN 0 | SKIP 0 | PASS 328 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
 *   checking R code for possible problems ... NOTE
      ```
      .corDesign: no visible global function definition for ‘lm.fit’
@@ -471,6 +483,57 @@ Run `revdepcheck::revdep_details(, "bnem")` for more info
      ```
      Namespace in Imports field not imported from: ‘rmarkdown’
        All declared Imports should be used.
+     ```
+
+# BSgenome (1.82.0)
+
+* GitHub: <https://github.com/Bioconductor/BSgenome>
+* Email: <mailto:hpages.on.github@gmail.com>
+
+Run `revdepcheck::revdep_details(, "BSgenome")` for more info
+
+## In both
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     ...
+       generic 'breakpoints' and siglist 'OnDiskLongTable'
+       generic 'breakpoints' and siglist 'OnDiskLongTable_old'
+       generic 'coerce' and siglist 'RdsCollection,RdsNamedSequences'
+       generic 'dim' and siglist 'OnDiskLongTable'
+       generic 'dim' and siglist 'OnDiskLongTable_old'
+       generic 'dimnames' and siglist 'OnDiskLongTable'
+       generic 'dimnames' and siglist 'OnDiskLongTable_old'
+       generic 'dimnames' and siglist 'XtraSNPlocs'
+       generic 'extractAt' and siglist 'BSgenome'
+       generic 'length' and siglist 'OnDiskNamedSequences'
+       generic 'names' and siglist 'FastaNamedSequences'
+       generic 'names' and siglist 'TwobitNamedSequences'
+       generic 'seqinfo' and siglist 'FastaNamedSequences'
+       generic 'seqinfo' and siglist 'RdaNamedSequences'
+       generic 'seqinfo' and siglist 'RdsNamedSequences'
+       generic 'seqinfo' and siglist 'TwobitNamedSequences'
+       generic 'seqnames' and siglist 'OnDiskNamedSequences'
+       generic 'show' and siglist 'OnDiskLongTable'
+       generic 'show' and siglist 'OnDiskLongTable_old'
+       generic 'show' and siglist 'OnDiskNamedSequences'
+       generic 'spatialIndex' and siglist 'OnDiskLongTable'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     ':::' calls which should be '::':
+       ‘S4Vectors:::makeClassinfoRowForCompactPrinting’
+       ‘S4Vectors:::makePrettyMatrixForCompactPrinting’
+       See the note in ?`:::` about the use of this operator.
+     Unexported objects imported by ':::' calls:
+       ‘rtracklayer:::.DNAString_to_twoBit’ ‘rtracklayer:::.TwoBits_export’
+       ‘rtracklayer:::checkArgFormat’ ‘rtracklayer:::twoBitPath’
+       See the note in ?`:::` about the use of this operator.
      ```
 
 # BulkSignalR (1.6.0)
@@ -738,6 +801,45 @@ Run `revdepcheck::revdep_details(, "ChIPpeakAnno")` for more info
        ‘testseq.fasta’
      ```
 
+# cifti (0.5.0)
+
+* Email: <mailto:muschellij2@gmail.com>
+* GitHub mirror: <https://github.com/cran/cifti>
+
+Run `revdepcheck::revdep_details(, "cifti")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     ---
+     Backtrace:
+          ▆
+       1. └─cifti::read_cifti(file.path(test_dir, "Conte69.MyelinAndCorrThickness.32k_fs_LR.dscalar.nii"))
+       2.   └─cifti::get_cifti_type(fname, verbose = verbose) at cifti/R/read_cifti.R:24:3
+       3.     └─base::lapply(...) at cifti/R/get_cifti_type.R:28:3
+       4.       └─cifti (local) FUN(X[[i]], ...)
+       5.         ├─base::do.call(run_func, args = args) at cifti/R/get_cifti_type.R:30:5
+       6.         └─cifti (local) `<fn>`(...)
+       7.           └─cifti::matrix_ind_map_nodes(fname) at cifti/R/parse_volume.R:67:3
+       8.             └─cifti::cifti_xml(fname) at cifti/R/matrix_ind_map_nodes.R:11:3
+       9.               └─cifti::cifti_xml_txt(...) at cifti/R/cifti_xml.R:53:3
+      10.                 └─cifti::nifti_2_hdr(fname = fname) at cifti/R/cifti_xml.R:13:5
+      11.                   └─base::file(fname, "rb") at cifti/R/nifti_2_hdr.R:15:3
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'test_dims_MSC.Rmd' failed with diagnostics:
+     cannot open the connection
+     --- failed re-building ‘test_dims_MSC.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘test_dims_MSC.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
 # cliqueMS (1.28.0)
 
 * GitHub: <https://github.com/osenan/cliqueMS>
@@ -835,45 +937,6 @@ Run `revdepcheck::revdep_details(, "cmapR")` for more info
      ```
      Found the following files/directories:
        ‘dataset_n272x978.gct’ ‘dataset_n272x978.gctx’
-     ```
-
-# coin (1.4-6)
-
-* Email: <mailto:Torsten.Hothorn@R-project.org>
-* GitHub mirror: <https://github.com/cran/coin>
-
-Run `revdepcheck::revdep_details(, "coin")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     ...
-     
-     ! Emergency stop.
-     <read *> 
-              
-     l.81 ^^M
-             
-     !  ==> Fatal error occurred, no output PDF file produced!
-     --- failed re-building ‘LegoCondInf.Rnw’
-     
-     --- re-building ‘MAXtest.Rnw’ using Sweave
-     Loading required package: survival
-     --- finished re-building ‘MAXtest.Rnw’
-     
-     --- re-building ‘coin.Rnw’ using Sweave
-     Loading required package: coin
-     Loading required package: survival
-     Warning in .local(object, ...) :
-       p-values may be incorrect due to violation of the subset pivotality condition
-     --- finished re-building ‘coin.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘LegoCondInf.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # COINr (1.1.14)
@@ -1243,7 +1306,7 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
        Error in crlmm(cels[c(1, 1, 2)]) : sample identifiers are not unique
        
        
-       RUNIT TEST PROTOCOL -- Mon Dec  7 10:08:14 2026 
+       RUNIT TEST PROTOCOL -- Sat Dec 12 09:59:42 2026 
        *********************************************** 
        Number of test functions: 3 
        Number of errors: 1 
@@ -1268,7 +1331,7 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
      ```
      ...
      LaTeX2e <2026-11-01>
-     L3 programming layer <2026-11-26>
+     L3 programming layer <2026-12-02>
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/article.cls
      Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/share/texmf/tex/latex/Sweave.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/fontenc.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
@@ -1497,6 +1560,45 @@ Run `revdepcheck::revdep_details(, "cytofQC")` for more info
      checkRd: (-1) initialGuess.Rd:33-34: Lost braces in \itemize; \value handles \item{}{} directly
      ```
 
+# cytomapper (1.26.0)
+
+* GitHub: <https://github.com/BodenmillerGroup/cytomapper>
+* Email: <mailto:lasse.meyer@dqbm.uzh.ch>
+
+Run `revdepcheck::revdep_details(, "cytomapper")` for more info
+
+## In both
+
+*   checking tests ...
+     ```
+     ...
+         'test_shiny_snapshots.R:35:1', 'test_shiny_snapshots.R:50:1',
+         'test_shiny_snapshots.R:64:1'
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Failure ('test_loadImages.R:81:3'): loadImages function reads in correct objects. ──
+       Expected `cur_files` to be identical to `cur_files_2`.
+       Differences:
+       Attributes: < Component "listData": Component "E34_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "G01_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "J02_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       ── Failure ('test_loadImages.R:82:3'): loadImages function reads in correct objects. ──
+       Expected `object.size(cur_files)` to equal `object.size(cur_files_2)`.
+       Differences:
+       Mean relative difference: 0.01648352
+       ── Failure ('test_loadImages.R:123:3'): loadImages function reads in correct objects. ──
+       Expected `cur_files_2` to be identical to `cur_files_3`.
+       Differences:
+       Attributes: < Component "listData": Component "E34_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "G01_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "J02_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       
+       [ FAIL 3 | WARN 0 | SKIP 10 | PASS 3036 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
 # cytoMEM (1.18.0)
 
 * GitHub: <https://github.com/cytolab/cytoMEM>
@@ -1535,7 +1637,7 @@ Run `revdepcheck::revdep_details(, "DaparToolshed")` for more info
 *   checking for detritus in the temp directory ... NOTE
      ```
      Found the following files/directories:
-       ‘tmpg9yickbe’ ‘tmpl9ue8tmb’
+       ‘tmpdmw65ldz’ ‘tmpxhvva36i’
      ```
 
 # DCATS (1.12.0)
@@ -1582,34 +1684,6 @@ Run `revdepcheck::revdep_details(, "dearseq")` for more info
 
 ## In both
 
-*   checking re-building of vignette outputs ... ERROR
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘dearseqUserguide.Rmd’ using rmarkdown
-     
-     Quitting from dearseqUserguide.Rmd:225-255 [baduel]
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     <error/rlang_error>
-     Error in `library()`:
-     ! there is no package called 'BiocSet'
-     ---
-     Backtrace:
-         ▆
-      1. └─base::library(BiocSet)
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     
-     Error: processing vignette 'dearseqUserguide.Rmd' failed with diagnostics:
-     there is no package called 'BiocSet'
-     --- failed re-building ‘dearseqUserguide.Rmd’
-     
-     SUMMARY: processing the following file failed:
-       ‘dearseqUserguide.Rmd’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 *   checking Rd files ... NOTE
      ```
      checkRd: (-1) plot.dearseq.Rd:12: Lost braces; missing escapes or markup?
@@ -1621,11 +1695,6 @@ Run `revdepcheck::revdep_details(, "dearseq")` for more info
      checkRd: (-1) summary.dearseq.Rd:15: Lost braces; missing escapes or markup?
          15 | \item{signif_threshold}{a value between \code{0} and {1} specifying the 
             |                                                      ^
-     ```
-
-*   checking Rd cross-references ... NOTE
-     ```
-     Unknown package ‘BiocSet’ in Rd xrefs
      ```
 
 # DelayedMatrixStats (1.36.0)
@@ -1751,6 +1820,36 @@ Run `revdepcheck::revdep_details(, "DepecheR")` for more info
 Run `revdepcheck::revdep_details(, "DEqMS")` for more info
 
 ## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/DEqMS/new/DEqMS.Rcheck/vign_test/DEqMS/vignettes/DEqMS-package-vignette_files/figure-html/plot-2.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/DEqMS/new/DEqMS.Rcheck/vign_test/DEqMS/vignettes/DEqMS-package-vignette_files/figure-html/volcanoplot1-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/DEqMS/new/DEqMS.Rcheck/vign_test/DEqMS/vignettes/DEqMS-package-vignette_files/figure-html/volcanoplot2-1.png" but not available.
+     trying URL 'https://ftp.ebi.ac.uk/pride-archive/2014/09/PXD000279/proteomebenchmark.zip'
+     
+     Quitting from DEqMS-package-vignette.Rmd:227-231 [DownloadLabelfreeData]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `download.file()`:
+     ! cannot open URL 'https://ftp.ebi.ac.uk/pride-archive/2014/09/PXD000279/proteomebenchmark.zip'
+     ---
+     Backtrace:
+         ▆
+      1. └─utils::download.file(url2, destfile = "./PXD000279.zip", method = "auto")
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'DEqMS-package-vignette.Rmd' failed with diagnostics:
+     cannot open URL 'https://ftp.ebi.ac.uk/pride-archive/2014/09/PXD000279/proteomebenchmark.zip'
+     --- failed re-building ‘DEqMS-package-vignette.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘DEqMS-package-vignette.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
 
 *   checking DESCRIPTION meta-information ... NOTE
      ```
@@ -1923,6 +2022,27 @@ Run `revdepcheck::revdep_details(, "dmrseq")` for more info
 Run `revdepcheck::revdep_details(, "Doscheda")` for more info
 
 ## In both
+
+*   checking examples ... ERROR
+     ```
+     Running examples in ‘Doscheda-Ex.R’ failed
+     The error most likely occurred in:
+     
+     > ### Name: corrPlot
+     > ### Title: Plot showing correlation between all channels across replicates
+     > ### Aliases: corrPlot corrPlot,ChemoProtSet-method corrPlot,ANY,ANY-method
+     > 
+     > ### ** Examples
+     > 
+     > 
+     > ex <- processedExample
+     > ex <- runNormalisation(ex)
+     Error in curl::curl_fetch_memory(url, handle = handle) : 
+       Timeout was reached [www.humanmine.org]:
+     Connection timed out after 10002 milliseconds
+     Calls: runNormalisation ... request_fetch.write_memory -> <Anonymous> -> raise_libcurl_error
+     Execution halted
+     ```
 
 *   checking Rd metadata ... NOTE
      ```
@@ -3046,17 +3166,6 @@ Run `revdepcheck::revdep_details(, "GGPA")` for more info
 
 ## In both
 
-*   checking re-building of vignette outputs ... WARNING
-     ```
-     Error(s) in re-building vignettes:
-     --- re-building ‘GGPA-example.Rnw’ using Sweave
-     Loading required package: GGally
-     Loading required package: ggplot2
-     Loading required package: network
-     
-     ‘network’ 1.20.0 (2026-02-06), part of the Statnet Project
-     ```
-
 *   checking dependencies in R code ... NOTE
      ```
      Packages in Depends field not imported from:
@@ -3190,6 +3299,78 @@ Run `revdepcheck::revdep_details(, "graper")` for more info
      checkRd: (-1) predict.graper.Rd:23-24: Lost braces in \itemize; meant \describe ?
      ```
 
+# GTEs (1.0.0)
+
+* GitHub: <https://github.com/yzhou1999/GTEs>
+* Email: <mailto:yangz@stu.hit.edu.cn>
+* GitHub mirror: <https://github.com/cran/GTEs>
+
+Run `revdepcheck::revdep_details(, "GTEs")` for more info
+
+## In both
+
+*   checking whether package ‘GTEs’ can be installed ... ERROR
+     ```
+     Installation failed.
+     See ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/new/GTEs.Rcheck/00install.out’ for details.
+     ```
+
+## Installation
+
+### Devel
+
+```
+* installing *source* package ‘GTEs’ ...
+** this is package ‘GTEs’ version ‘1.0.0’
+** package ‘GTEs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (GCC) 13.3.1 20240611 (Red Hat 13.3.1-2)’
+g++ -std=gnu++20 -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG  -I'/scratch/henrik/revdep/matrixStats/library/GTEs/Rcpp/include' -I'/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
+In file included from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Core:247,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Dense:1,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/RcppEigenForward.h:28,
+...
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:734:39:   required from ‘constexpr Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:529:17:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/Matrix.h:394:108:   required from ‘Eigen::Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Scalar_ = double; int Rows_ = -1; int Cols_ = -1; int Options_ = 0; int MaxRows_ = -1; int MaxCols_ = -1]’
+utils.cpp:36:53:   required from here
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+make: *** [/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/etc/Makeconf:199: utils.o] Error 1
+ERROR: compilation failed for package ‘GTEs’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/new/GTEs.Rcheck/GTEs’
+
+
+```
+### CRAN
+
+```
+* installing *source* package ‘GTEs’ ...
+** this is package ‘GTEs’ version ‘1.0.0’
+** package ‘GTEs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (GCC) 13.3.1 20240611 (Red Hat 13.3.1-2)’
+g++ -std=gnu++20 -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG  -I'/scratch/henrik/revdep/matrixStats/library/GTEs/Rcpp/include' -I'/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
+In file included from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Core:247,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Dense:1,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/RcppEigenForward.h:28,
+...
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:734:39:   required from ‘constexpr Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:529:17:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/Matrix.h:394:108:   required from ‘Eigen::Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Scalar_ = double; int Rows_ = -1; int Cols_ = -1; int Options_ = 0; int MaxRows_ = -1; int MaxCols_ = -1]’
+utils.cpp:36:53:   required from here
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+make: *** [/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/etc/Makeconf:199: utils.o] Error 1
+ERROR: compilation failed for package ‘GTEs’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/old/GTEs.Rcheck/GTEs’
+
+
+```
 # GUIDEseq (1.44.0)
 
 * Email: <mailto:julie.zhu@umassmed.edu>
@@ -3411,38 +3592,6 @@ Run `revdepcheck::revdep_details(, "hermes")` for more info
 
 Run `revdepcheck::revdep_details(, "hipathia")` for more info
 
-## Newly fixed
-
-*   checking re-building of vignette outputs ... ERROR
-     ```
-     ...
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     <error/rlang_error>
-     Error in `initialize()`:
-     ! Failed to create server
-     ---
-     Backtrace:
-         x
-      1. \-hipathia::visualize_report(report_colors)
-      2.   \-servr::httd(...) at hipathia/R/save.R:749:5
-      3.     \-servr::create_server(dir, ..., handler = serve_dir(dir, response))
-      4.       \-res$start_server(app)
-      5.         \-httpuv::startServer(host, port, app)
-      6.           \-WebServer$new(host, port, app, quiet)
-      7.             \-httpuv (local) initialize(...)
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     
-     Error: processing vignette 'hipathia-vignette.Rmd' failed with diagnostics:
-     Failed to create server
-     --- failed re-building ‘hipathia-vignette.Rmd’
-     
-     SUMMARY: processing the following file failed:
-       ‘hipathia-vignette.Rmd’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
-
 ## In both
 
 *   checking R code for possible problems ... NOTE
@@ -3581,10 +3730,10 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid353704: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid353704.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1392488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1392488: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1392488.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1392488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -3595,9 +3744,9 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid353704: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid353704.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid353704.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1392488: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1392488.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1392488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -3955,6 +4104,25 @@ Run `revdepcheck::revdep_details(, "magpie")` for more info
        ‘test_TRESS.xlsx’ ‘test_strata_TRESS.xlsx’
      ```
 
+# MatrixGenerics (1.26.0)
+
+* GitHub: <https://github.com/Bioconductor/MatrixGenerics>
+* Email: <mailto:peter.hickey@gmail.com>
+
+Run `revdepcheck::revdep_details(, "MatrixGenerics")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘methods:::fromNextMethod’ ‘methods:::getGenericFromCall’
+       See the note in ?`:::` about the use of this operator.
+     There are ::: calls to the package's namespace in its code. A package
+       almost never needs to use ::: for its own objects:
+       ‘.load_next_suggested_package_to_search’
+     ```
+
 # MEAL (1.43.0)
 
 * Email: <mailto:xavier.escriba@isglobal.org>
@@ -4204,16 +4372,6 @@ Run `revdepcheck::revdep_details(, "MetabolicSurv")` for more info
 
 Run `revdepcheck::revdep_details(, "methrix")` for more info
 
-## Newly fixed
-
-*   checking re-building of vignette outputs ...sh: line 1: 144829 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methrix/old/methrix.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/RtmpjOe6NN/file1eaba32cf5c2f'
-     ```
-      ERROR
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘methrix.Rmd’ using rmarkdown
-     ```
-
 ## In both
 
 *   checking R code for possible problems ... NOTE
@@ -4236,7 +4394,7 @@ Run `revdepcheck::revdep_details(, "methrix")` for more info
 
 Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
 
-## Newly broken
+## In both
 
 *   checking re-building of vignette outputs ... ERROR
      ```
@@ -4267,26 +4425,6 @@ Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
      Error: Vignette re-building failed.
      Execution halted
      ```
-
-## Newly fixed
-
-*   checking re-building of vignette outputs ...sh: line 1: 3479506 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/RtmpHr81DO/file347b0f7fc51fcf'
-     ```
-      ERROR
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘methylationArrayAnalysis.Rmd’ using rmarkdown
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure2-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure3-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure4-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure5-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure6-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure7-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure8-1.png" but not available.
-     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/old/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure9-1.png" but not available.
-     ```
-
-## In both
 
 *   checking whether package ‘methylationArrayAnalysis’ can be installed ... WARNING
      ```
@@ -5141,8 +5279,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking S3 generic/method consistency ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid635747.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid635747.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1829986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5153,9 +5291,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid635747: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid635747.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid635747.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829986: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1829986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1829986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5171,8 +5309,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking replacement functions ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid636379.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid636379.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1830346.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1830346.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5183,9 +5321,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid636379: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid636379.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid636379.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1830346: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1830346.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1830346.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5201,7 +5339,7 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking for missing documentation entries ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid639750.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831470.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5212,9 +5350,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid639750: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid639750.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid639750.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831470: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1831470.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1831470.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5231,10 +5369,10 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking for code/documentation mismatches ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid642148: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid642148.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831676.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831676: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1831676.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1831676.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5245,9 +5383,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid642148: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid642148.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid642148.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831676: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1831676.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1831676.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5261,7 +5399,7 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking whether startup messages can be suppressed ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid633975.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829129.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5272,9 +5410,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid633975: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid633975.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid633975.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829129: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1829129.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1829129.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5291,10 +5429,10 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid634511: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid634511.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829304.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829304: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1829304.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1829304.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5305,9 +5443,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid634511: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid634511.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid634511.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1829304: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1829304.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1829304.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5321,8 +5459,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking foreign function calls ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid636986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid636986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1830580.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1830580.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5333,9 +5471,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid636986: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid636986.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid636986.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1830580: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1830580.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1830580.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5361,9 +5499,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid643038: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid643038.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid643038.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1831724: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1831724.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1831724.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -6197,10 +6335,10 @@ Run `revdepcheck::revdep_details(, "redist")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid581685: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid581685.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2128548.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2128548: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2128548.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2128548.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -6211,9 +6349,9 @@ Run `revdepcheck::revdep_details(, "redist")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid581685: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid581685.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid581685.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2128548: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2128548.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2128548.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -6901,9 +7039,7 @@ Run `revdepcheck::revdep_details(, "SimBu")` for more info
 *   checking for detritus in the temp directory ... NOTE
      ```
      Found the following files/directories:
-       ‘python-build.20261201163202.2341666.log’ ‘python-patch.bowMAL’
-       ‘tmp4mr6h5yecacert.pem’ ‘tmp_mz4hf_icacert.pem’
-       ‘tmpkmk97hldcacert.pem’
+       ‘tmp0lmjyllbcacert.pem’
      ```
 
 # simona (1.12.0)
@@ -7111,7 +7247,67 @@ Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
 *   R CMD check timed out
 
 
-# SparseArray (1.13.5)
+# sparrow (1.20.0)
+
+* GitHub: <https://github.com/lianos/sparrow>
+* Email: <mailto:slianoglou@gmail.com>
+
+Run `revdepcheck::revdep_details(, "sparrow")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     melt:
+       function(data, ..., na.rm, value.name)
+     melt.gs.scores:
+       function(gdb, scores)
+     
+     subset:
+       function(x, ...)
+     subset.GeneSetDb:
+       function(x, keep)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     getMSigGeneSetDb: no visible binding for global variable ‘ncbi_gene’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:171)
+     getMSigGeneSetDb: no visible binding for global variable ‘gene_symbol’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:249-259)
+     getMSigGeneSetDb: no visible binding for global variable
+       ‘gs_collection_name’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:249-259)
+     getMSigGeneSetDb: no visible binding for global variable ‘gs_url’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:249-259)
+     getMSigGeneSetDb: no visible binding for global variable
+       ‘msigdb_collection’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:249-259)
+     getMSigGeneSetDb: no visible binding for global variable ‘db_species’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/get-msigdb.R:249-259)
+     convertIdentifiers,GeneSetDb: no visible binding for global variable
+       ‘.convert_ids_with_babelgene’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/convertIdentifiers.R:143)
+     convertIdentifiers,GeneSetDb: no visible global function definition for
+       ‘.map_ids_babelgene’
+       (/scratch/henrik/revdep/matrixStats/checks/sparrow/new/sparrow.Rcheck/00_pkg_src/sparrow/R/convertIdentifiers.R:144-145)
+     Undefined global functions or variables:
+       .convert_ids_with_babelgene .map_ids_babelgene db_species direction
+       gene_symbol gs_collection_name gs_url gspecies input_ensg input_id
+       last_col msigdb_collection ncbi_gene ortholog_ensg ortholog_gene
+       rm_na species starts_with symbol
+     ```
+
+# SparseArray (1.14.0)
 
 * GitHub: <https://github.com/Bioconductor/SparseArray>
 * Email: <mailto:hpages.on.github@gmail.com>
@@ -7227,44 +7423,6 @@ Run `revdepcheck::revdep_details(, "summarytools")` for more info
      Found the following significant warnings:
        Warning: no DISPLAY variable so Tk is not available
      See ‘/scratch/henrik/revdep/matrixStats/checks/summarytools/new/summarytools.Rcheck/00install.out’ for details.
-     ```
-
-# sva (3.60.0)
-
-* Email: <mailto:jtleek@gmail.com>
-
-Run `revdepcheck::revdep_details(, "sva")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-     ```
-     ...
-     
-         Vignettes contain introductory material; view with
-         'browseVignettes()'. To cite Bioconductor, see
-         'citation("Biobase")', and for packages 'citation("pkgname")'.
-     
-     
-     Attaching package: ‘limma’
-     
-     The following object is masked from ‘package:BiocGenerics’:
-     
-         plotMA
-     
-     
-     Error: processing vignette 'sva.Rnw' failed with diagnostics:
-      chunk 14 (label = input) 
-     Error in topTableF(eb, adjust = "BH") : 
-       could not find function "topTableF"
-     
-     --- failed re-building ‘sva.Rnw’
-     
-     SUMMARY: processing the following file failed:
-       ‘sva.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # TCA (1.2.1)
@@ -7559,6 +7717,44 @@ Run `revdepcheck::revdep_details(, "VanillaICE")` for more info
        ‘FinalReport6872_lrr.rds’
      ```
 
+# variancePartition (1.44.0)
+
+* GitHub: <https://github.com/DiseaseNeuroGenomics/variancePartition>
+* Email: <mailto:gabriel.hoffman@mssm.edu>
+
+Run `revdepcheck::revdep_details(, "variancePartition")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported object imported by a ':::' call: ‘lmerTest:::as_lmerModLT’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     S3 methods shown with full name in Rd file 'residuals.MArrayLM2.Rd':
+       ‘residuals.MArrayLM2’
+     
+     The \usage entries for S3 methods should use the \method markup and not
+     their full name.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking files in ‘vignettes’ ... NOTE
+     ```
+     The following directory looks like a leftover from 'knitr':
+       ‘figure’
+     Please remove from your package.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     'library' or 'require' call not declared from: ‘doParallel’
+     ```
+
 # VISTA (1.2.0)
 
 * GitHub: <https://github.com/cparsania/VISTA>
@@ -7648,8 +7844,8 @@ Run `revdepcheck::revdep_details(, "vsclust")` for more info
 *   checking examples ... ERROR
      ```
      ...
-     Warning in for (jjj in order(jseq)[p:1L]) { :
-       closing unused connection 4 (<-localhost:11988)
+     Warning in for (i in seq_len(n)) { :
+       closing unused connection 4 (<-localhost:11396)
      Error in `yulab_abort()`:
      ! Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
      Caused by error in `handle_data()`:

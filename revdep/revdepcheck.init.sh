@@ -20,6 +20,7 @@ false && R --quiet --no-save <<EOF
      "bbm",
      "bbm-macros",
      "breakurl",
+     "chicago",
      "cite",
      "collectbox",
      "comment",

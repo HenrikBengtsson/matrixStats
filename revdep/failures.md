@@ -1,112 +1,3 @@
-# BSgenome ()
-
-* GitHub: <https://github.com/HenrikBengtsson/matrixStats>
-* Email: <mailto:henrikb@braju.com>
-
-Run `revdepcheck::revdep_details(, "BSgenome")` for more info
-
-## Error before installation
-
-### Devel
-
-```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
-...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘BH’ ...
-* package ‘BH’ successfully unpacked and SHA256 sums checked
-* DONE (BH)
-* installing *binary* package ‘BiocBaseUtils’ ...
-* package ‘BiocBaseUtils’ successfully unpacked and SHA256 sums checked
-...
-* DONE (TxDb.Hsapiens.UCSC.hg38.knownGene)
-* installing *binary* package ‘TxDb.Mmusculus.UCSC.mm10.knownGene’ ...
-* package ‘TxDb.Mmusculus.UCSC.mm10.knownGene’ successfully unpacked and SHA256 sums checked
-* DONE (TxDb.Mmusculus.UCSC.mm10.knownGene)
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpoCWlaM/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: There were 12 warnings (use warnings() to see them)
-
-
-```
-### CRAN
-
-```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
-...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘BH’ ...
-* package ‘BH’ successfully unpacked and SHA256 sums checked
-* DONE (BH)
-* installing *binary* package ‘BiocBaseUtils’ ...
-* package ‘BiocBaseUtils’ successfully unpacked and SHA256 sums checked
-...
-* DONE (TxDb.Hsapiens.UCSC.hg38.knownGene)
-* installing *binary* package ‘TxDb.Mmusculus.UCSC.mm10.knownGene’ ...
-* package ‘TxDb.Mmusculus.UCSC.mm10.knownGene’ successfully unpacked and SHA256 sums checked
-* DONE (TxDb.Mmusculus.UCSC.mm10.knownGene)
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpoCWlaM/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: There were 12 warnings (use warnings() to see them)
-
-
-```
 # BulkSignalR (1.6.0)
 
 * GitHub: <https://github.com/jcolinge/BulkSignalR>
@@ -178,112 +69,75 @@ ERROR: loading failed
 
 
 ```
-# celda ()
+# GTEs (1.0.0)
 
-* GitHub: <https://github.com/HenrikBengtsson/matrixStats>
-* Email: <mailto:henrikb@braju.com>
+* GitHub: <https://github.com/yzhou1999/GTEs>
+* Email: <mailto:yangz@stu.hit.edu.cn>
+* GitHub mirror: <https://github.com/cran/GTEs>
 
-Run `revdepcheck::revdep_details(, "celda")` for more info
+Run `revdepcheck::revdep_details(, "GTEs")` for more info
 
-## Error before installation
+## In both
+
+*   checking whether package ‘GTEs’ can be installed ... ERROR
+     ```
+     Installation failed.
+     See ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/new/GTEs.Rcheck/00install.out’ for details.
+     ```
+
+## Installation
 
 ### Devel
 
 ```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
+* installing *source* package ‘GTEs’ ...
+** this is package ‘GTEs’ version ‘1.0.0’
+** package ‘GTEs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (GCC) 13.3.1 20240611 (Red Hat 13.3.1-2)’
+g++ -std=gnu++20 -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG  -I'/scratch/henrik/revdep/matrixStats/library/GTEs/Rcpp/include' -I'/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
+In file included from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Core:247,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Dense:1,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/RcppEigenForward.h:28,
 ...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘alabaster.schemas’ ...
-* package ‘alabaster.schemas’ successfully unpacked and SHA256 sums checked
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpkAqSVz/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘singleCellTK’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘singleCellTK’ had non-zero exit status
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:734:39:   required from ‘constexpr Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:529:17:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/Matrix.h:394:108:   required from ‘Eigen::Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Scalar_ = double; int Rows_ = -1; int Cols_ = -1; int Options_ = 0; int MaxRows_ = -1; int MaxCols_ = -1]’
+utils.cpp:36:53:   required from here
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+make: *** [/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/etc/Makeconf:199: utils.o] Error 1
+ERROR: compilation failed for package ‘GTEs’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/new/GTEs.Rcheck/GTEs’
 
 
 ```
 ### CRAN
 
 ```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
+* installing *source* package ‘GTEs’ ...
+** this is package ‘GTEs’ version ‘1.0.0’
+** package ‘GTEs’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++ (GCC) 13.3.1 20240611 (Red Hat 13.3.1-2)’
+g++ -std=gnu++20 -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG  -I'/scratch/henrik/revdep/matrixStats/library/GTEs/Rcpp/include' -I'/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include' -I/usr/local/include    -fpic  -g -O2   -c RcppExports.cpp -o RcppExports.o
+In file included from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Core:247,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/Dense:1,
+                 from /scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/RcppEigenForward.h:28,
 ...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘alabaster.schemas’ ...
-* package ‘alabaster.schemas’ successfully unpacked and SHA256 sums checked
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpkAqSVz/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘singleCellTK’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘singleCellTK’ had non-zero exit status
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:734:39:   required from ‘constexpr Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/PlainObjectBase.h:529:17:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Derived = Eigen::Matrix<double, -1, -1>]’
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/Matrix.h:394:108:   required from ‘Eigen::Matrix<Scalar_, Rows_, Cols_, Options_, MaxRows_, MaxCols_>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double, double>, const Eigen::Map<Eigen::Matrix<double, -1, -1> >, const Eigen::Product<Eigen::Product<Eigen::Product<Eigen::Map<Eigen::Matrix<double, -1, -1> >, Eigen::Map<Eigen::Matrix<double, -1, -1> >, 0>, Eigen::Matrix<double, -1, -1>, 0>, Eigen::Transpose<const Eigen::Map<Eigen::Matrix<double, -1, -1> > >, 0> >; Scalar_ = double; int Rows_ = -1; int Cols_ = -1; int Options_ = 0; int MaxRows_ = -1; int MaxCols_ = -1]’
+utils.cpp:36:53:   required from here
+/scratch/henrik/revdep/matrixStats/library/GTEs/RcppEigen/include/Eigen/src/Core/DenseCoeffsBase.h:62:7: warning: ignoring attributes on template argument ‘Eigen::internal::packet_traits<double>::type’ {aka ‘__m128d’} [-Wignored-attributes]
+   62 |       PacketReturnType;
+      |       ^~~~~~~~~~~~~~~~
+make: *** [/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/etc/Makeconf:199: utils.o] Error 1
+ERROR: compilation failed for package ‘GTEs’
+* removing ‘/scratch/henrik/revdep/matrixStats/checks/GTEs/old/GTEs.Rcheck/GTEs’
 
 
 ```
@@ -431,16 +285,16 @@ Run `revdepcheck::revdep_details(, "SingleCellSignalR")` for more info
 ### Devel
 
 ```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
+Testing for internet connectivity via https_proxy... success!
+✖ Remote server is down. 
+"https://partage-dev.montp.inserm.fr:9192/CBSB/"
+ℹ /wynton/home/cbi/hb/.cache/R/BulkSignalR first set up.
+Warning: download failed
+  web resource path: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
+  local file path: ‘/wynton/home/cbi/hb/.cache/R/BulkSignalR/resources/35139d668e8dee_gobp.rds’
+  reason: Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_disk()`:
+! Failure when receiving data from the peer [partage-dev.montp.inserm.fr]:
 ...
 Warning: bfcadd() failed; resource removed
   rid: BFC1
@@ -454,20 +308,20 @@ Error: loading failed
 Execution halted
 
 
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
 * installing *binary* package ‘abind’ ...
 * package ‘abind’ successfully unpacked and SHA256 sums checked
 * DONE (abind)
 * installing *binary* package ‘backports’ ...
 * package ‘backports’ successfully unpacked and SHA256 sums checked
+* DONE (backports)
+* installing *binary* package ‘base64enc’ ...
+* package ‘base64enc’ successfully unpacked and SHA256 sums checked
+* DONE (base64enc)
+* installing *binary* package ‘bit’ ...
 ...
 
 The downloaded source packages are in
-	‘/scratch/hb/Rtmpa2v9Vi/downloaded_packages’
+	‘/scratch/hb/Rtmphr1NVE/downloaded_packages’
 Error in (function (libdir, packages, quiet, repos)  : 
   all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
 In addition: Warning messages:
@@ -481,16 +335,16 @@ In addition: Warning messages:
 ### CRAN
 
 ```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
+Testing for internet connectivity via https_proxy... success!
+✖ Remote server is down. 
+"https://partage-dev.montp.inserm.fr:9192/CBSB/"
+ℹ /wynton/home/cbi/hb/.cache/R/BulkSignalR first set up.
+Warning: download failed
+  web resource path: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
+  local file path: ‘/wynton/home/cbi/hb/.cache/R/BulkSignalR/resources/35139d668e8dee_gobp.rds’
+  reason: Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_disk()`:
+! Failure when receiving data from the peer [partage-dev.montp.inserm.fr]:
 ...
 Warning: bfcadd() failed; resource removed
   rid: BFC1
@@ -504,20 +358,20 @@ Error: loading failed
 Execution halted
 
 
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
 * installing *binary* package ‘abind’ ...
 * package ‘abind’ successfully unpacked and SHA256 sums checked
 * DONE (abind)
 * installing *binary* package ‘backports’ ...
 * package ‘backports’ successfully unpacked and SHA256 sums checked
+* DONE (backports)
+* installing *binary* package ‘base64enc’ ...
+* package ‘base64enc’ successfully unpacked and SHA256 sums checked
+* DONE (base64enc)
+* installing *binary* package ‘bit’ ...
 ...
 
 The downloaded source packages are in
-	‘/scratch/hb/Rtmpa2v9Vi/downloaded_packages’
+	‘/scratch/hb/Rtmphr1NVE/downloaded_packages’
 Error in (function (libdir, packages, quiet, repos)  : 
   all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
 In addition: Warning messages:
@@ -540,112 +394,3 @@ Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
 *   R CMD check timed out
 
 
-# variancePartition ()
-
-* GitHub: <https://github.com/HenrikBengtsson/matrixStats>
-* Email: <mailto:henrikb@braju.com>
-
-Run `revdepcheck::revdep_details(, "variancePartition")` for more info
-
-## Error before installation
-
-### Devel
-
-```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
-...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘aod’ ...
-* package ‘aod’ successfully unpacked and SHA256 sums checked
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpuDztuF/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘zenith’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘zenith’ had non-zero exit status
-
-
-```
-### CRAN
-
-```
-Found pkg-config cflags and libs!
-Using PKG_CFLAGS=
-Using PKG_LIBS=-L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 
-Downloaded CA bundle from https://curl.se/ca/cacert.pem 
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c aes.c -o aes.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c base64.c -o base64.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bignum.c -o bignum.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c cert.c -o cert.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c compatibility.c -o compatibility.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c diffie.c -o diffie.o
-...
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c rsa.c -o rsa.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c signing.c -o signing.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c ssl.c -o ssl.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c stream.c -o stream.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c write.c -o write.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c x25519.c -o x25519.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/bcrypt_pbkdf.c -o bcrypt/bcrypt_pbkdf.o
-gcc -std=gnu2x -I"/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/include" -DNDEBUG -DSTRICT_R_HEADERS -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c bcrypt/blowfish.c -o bcrypt/blowfish.o
-ar rcs bcrypt/libstatbcrypt.a bcrypt/bcrypt_pbkdf.o bcrypt/blowfish.o
-gcc -std=gnu2x -shared -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -L/usr/local/lib64 -o openssl.so aes.o base64.o bignum.o cert.o compatibility.o diffie.o envelope.o error.o hash.o info.o keygen.o keys.o onload.o openssh.o password.o pbkdf.o pem.o pkcs12.o pkcs7.o pqc.o rand.o rsa.o signing.o ssl.o stream.o write.o x25519.o -Lbcrypt -lstatbcrypt -L/usr/lib64 -l:libssl.so.1.1 -l:libcrypto.so.1.1 -L/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/lib -lR
-
-
-trying URL 'https://cloud.r-project.org/src/contrib/openssl_3.0.0.tar.gz'
-Content type 'application/x-gzip' length 1300490 bytes (1.2 MB)
-==================================================
-downloaded 1.2 MB
-
-* installing *binary* package ‘abind’ ...
-* package ‘abind’ successfully unpacked and SHA256 sums checked
-* DONE (abind)
-* installing *binary* package ‘aod’ ...
-* package ‘aod’ successfully unpacked and SHA256 sums checked
-...
-
-The downloaded source packages are in
-	‘/scratch/hb/RtmpuDztuF/downloaded_packages’
-Error in (function (libdir, packages, quiet, repos)  : 
-  all(packages %in% rownames(installed.packages(libdir[1]))) is not TRUE
-In addition: Warning messages:
-1: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘zenith’ had non-zero exit status
-2: In utils::install.packages(pkgs = pkgs, lib = lib, repos = myrepos,  :
-  installation of package ‘zenith’ had non-zero exit status
-
-
-```
