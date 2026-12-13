@@ -78,12 +78,13 @@ Run `revdepcheck::revdep_details(, "AlpsNMR")` for more info
 
 *   checking re-building of vignette outputs ... WARNING
      ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘Vig01-introduction-to-alpsnmr.Rmd’ using rmarkdown
-     Warning: LaTeX Warning: You have requested package `/scratch/henrik/revdep/matrixStats/library/AlpsNMR/BiocStyle/resources/tex/Bioconductor',
-     Warning:                but the package provides `Bioconductor'.
-     --- finished re-building ‘Vig01-introduction-to-alpsnmr.Rmd’
+     ...
+      17.                         \-base::socketConnection(...)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'Vig01-introduction-to-alpsnmr.Rmd' failed with diagnostics:
+     cannot open the connection
+     --- failed re-building ‘Vig01-introduction-to-alpsnmr.Rmd’
      
      --- re-building ‘Vig01b-introduction-to-alpsnmr-old-api.Rmd’ using rmarkdown
      Warning: LaTeX Warning: You have requested package `/scratch/henrik/revdep/matrixStats/library/AlpsNMR/BiocStyle/resources/tex/Bioconductor',
@@ -97,7 +98,8 @@ Run `revdepcheck::revdep_details(, "AlpsNMR")` for more info
      LaTeX failed to compile /scratch/henrik/revdep/matrixStats/checks/AlpsNMR/new/AlpsNMR.Rcheck/vign_test/AlpsNMR/vignettes/Vig02-handling-metadata-and-annotations.tex. See https://yihui.org/tinytex/r/#debugging for debugging tips. See Vig02-handling-metadata-and-annotations.log for more info.
      --- failed re-building ‘Vig02-handling-metadata-and-annotations.Rmd’
      
-     SUMMARY: processing the following file failed:
+     SUMMARY: processing the following files failed:
+       ‘Vig01-introduction-to-alpsnmr.Rmd’
        ‘Vig02-handling-metadata-and-annotations.Rmd’
      
      Error: Vignette re-building failed.
@@ -217,24 +219,6 @@ Run `revdepcheck::revdep_details(, "AMARETTO")` for more info
      ```
      Found the following files/directories:
        ‘Downloads’
-     ```
-
-# amplican (1.35.6)
-
-* GitHub: <https://github.com/valenlab/amplican>
-* Email: <mailto:eivind.valen@gmail.com>
-
-Run `revdepcheck::revdep_details(, "amplican")` for more info
-
-## In both
-
-*   checking for portable file names ... WARNING
-     ```
-     Found the following files with non-portable file names:
-       vignettes/figures/amplican event level resolution.png
-       vignettes/figures/amplican event level resolution.svg
-     These are not fully portable file names.
-     See section ‘Package structure’ in the ‘Writing R Extensions’ manual.
      ```
 
 # anglemania (1.4.0)
@@ -503,6 +487,57 @@ Run `revdepcheck::revdep_details(, "bnem")` for more info
        All declared Imports should be used.
      ```
 
+# BSgenome (1.82.0)
+
+* GitHub: <https://github.com/Bioconductor/BSgenome>
+* Email: <mailto:hpages.on.github@gmail.com>
+
+Run `revdepcheck::revdep_details(, "BSgenome")` for more info
+
+## In both
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     ...
+       generic 'breakpoints' and siglist 'OnDiskLongTable'
+       generic 'breakpoints' and siglist 'OnDiskLongTable_old'
+       generic 'coerce' and siglist 'RdsCollection,RdsNamedSequences'
+       generic 'dim' and siglist 'OnDiskLongTable'
+       generic 'dim' and siglist 'OnDiskLongTable_old'
+       generic 'dimnames' and siglist 'OnDiskLongTable'
+       generic 'dimnames' and siglist 'OnDiskLongTable_old'
+       generic 'dimnames' and siglist 'XtraSNPlocs'
+       generic 'extractAt' and siglist 'BSgenome'
+       generic 'length' and siglist 'OnDiskNamedSequences'
+       generic 'names' and siglist 'FastaNamedSequences'
+       generic 'names' and siglist 'TwobitNamedSequences'
+       generic 'seqinfo' and siglist 'FastaNamedSequences'
+       generic 'seqinfo' and siglist 'RdaNamedSequences'
+       generic 'seqinfo' and siglist 'RdsNamedSequences'
+       generic 'seqinfo' and siglist 'TwobitNamedSequences'
+       generic 'seqnames' and siglist 'OnDiskNamedSequences'
+       generic 'show' and siglist 'OnDiskLongTable'
+       generic 'show' and siglist 'OnDiskLongTable_old'
+       generic 'show' and siglist 'OnDiskNamedSequences'
+       generic 'spatialIndex' and siglist 'OnDiskLongTable'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     ':::' calls which should be '::':
+       ‘S4Vectors:::makeClassinfoRowForCompactPrinting’
+       ‘S4Vectors:::makePrettyMatrixForCompactPrinting’
+       See the note in ?`:::` about the use of this operator.
+     Unexported objects imported by ':::' calls:
+       ‘rtracklayer:::.DNAString_to_twoBit’ ‘rtracklayer:::.TwoBits_export’
+       ‘rtracklayer:::checkArgFormat’ ‘rtracklayer:::twoBitPath’
+       See the note in ?`:::` about the use of this operator.
+     ```
+
 # BulkSignalR (1.6.0)
 
 * GitHub: <https://github.com/jcolinge/BulkSignalR>
@@ -534,12 +569,12 @@ Run `revdepcheck::revdep_details(, "BulkSignalR")` for more info
 *** installing help indices
 *** copying figures
 ...
-  fpath: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
-  reason: download failed
-Error: package or namespace load failed for ‘BulkSignalR’:
  .onLoad failed in loadNamespace() for 'BulkSignalR', details:
-  call: .util_download(x, rid[i], proxy, progress, config, "bfcadd()", 
-  error: bfcadd() failed; see warnings()
+  call: mutate(tbl, rpath = unname(bfcrpath(x, rids = rids)))
+  error: ℹ In argument: `rpath = unname(bfcrpath(x, rids = rids))`.
+Caused by error:
+! Could not connect to database:
+unable to open database file
 Error: loading failed
 Execution halted
 ERROR: loading failed
@@ -561,12 +596,12 @@ ERROR: loading failed
 *** installing help indices
 *** copying figures
 ...
-  fpath: ‘https://partage-dev.montp.inserm.fr:9192/CBSB/SignalR/resources/gobp.rds’
-  reason: download failed
+ℹ /wynton/home/cbi/hb/.cache/R/BulkSignalR first set up.
+✖ No cache result found.
 Error: package or namespace load failed for ‘BulkSignalR’:
  .onLoad failed in loadNamespace() for 'BulkSignalR', details:
-  call: .util_download(x, rid[i], proxy, progress, config, "bfcadd()", 
-  error: bfcadd() failed; see warnings()
+  call: .readRDSFromCache(bfc = bfc, resourceName = resourceName)
+  error: 
 Error: loading failed
 Execution halted
 ERROR: loading failed
@@ -580,38 +615,6 @@ ERROR: loading failed
 * Email: <mailto:selvi@ds.dfci.harvard.edu>
 
 Run `revdepcheck::revdep_details(, "bumphunter")` for more info
-
-## Newly broken
-
-*   checking tests ...
-     ```
-     ...
-       Content type 'application/x-gzip' length 44507458 bytes (42.4 MB)
-       ============================
-       downloaded 24.1 MB
-       
-       Saving _problems/test_annotation-99.R
-       [ FAIL 1 | WARN 4 | SKIP 0 | PASS 13 ]
-       
-       ══ Failed tests ════════════════════════════════════════════════════════════════
-       ── Error ('test_annotation.R:99:1'): (code run outside of `test_that()`) ───────
-       Error in `download.file(resource(con), destfile)`: download from 'http://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_36/gencode.v36.annotation.gtf.gz' failed
-       Backtrace:
-           ▆
-        1. ├─BiocIO::import("http://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_36/gencode.v36.annotation.gtf.gz") at test_annotation.R:99:1
-        2. └─BiocIO::import("http://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_36/gencode.v36.annotation.gtf.gz")
-        3.   ├─BiocIO::import(FileForFormat(con), ...)
-        4.   └─BiocIO::import(FileForFormat(con), ...)
-        5.     ├─BiocIO::import(con, ...)
-        6.     └─rtracklayer::import(con, ...)
-        7.       └─rtracklayer (local) .local(con, format, text, ...)
-        8.         └─utils::download.file(resource(con), destfile)
-       
-       [ FAIL 1 | WARN 4 | SKIP 0 | PASS 13 ]
-       Error:
-       ! Test failures.
-       Execution halted
-     ```
 
 ## In both
 
@@ -798,6 +801,45 @@ Run `revdepcheck::revdep_details(, "ChIPpeakAnno")` for more info
      ```
      Found the following files/directories:
        ‘testseq.fasta’
+     ```
+
+# cifti (0.5.0)
+
+* Email: <mailto:muschellij2@gmail.com>
+* GitHub mirror: <https://github.com/cran/cifti>
+
+Run `revdepcheck::revdep_details(, "cifti")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     ---
+     Backtrace:
+          ▆
+       1. └─cifti::read_cifti(file.path(test_dir, "Conte69.MyelinAndCorrThickness.32k_fs_LR.dscalar.nii"))
+       2.   └─cifti::get_cifti_type(fname, verbose = verbose) at cifti/R/read_cifti.R:24:3
+       3.     └─base::lapply(...) at cifti/R/get_cifti_type.R:28:3
+       4.       └─cifti (local) FUN(X[[i]], ...)
+       5.         ├─base::do.call(run_func, args = args) at cifti/R/get_cifti_type.R:30:5
+       6.         └─cifti (local) `<fn>`(...)
+       7.           └─cifti::matrix_ind_map_nodes(fname) at cifti/R/parse_volume.R:67:3
+       8.             └─cifti::cifti_xml(fname) at cifti/R/matrix_ind_map_nodes.R:11:3
+       9.               └─cifti::cifti_xml_txt(...) at cifti/R/cifti_xml.R:53:3
+      10.                 └─cifti::nifti_2_hdr(fname = fname) at cifti/R/cifti_xml.R:13:5
+      11.                   └─base::file(fname, "rb") at cifti/R/nifti_2_hdr.R:15:3
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'test_dims_MSC.Rmd' failed with diagnostics:
+     cannot open the connection
+     --- failed re-building ‘test_dims_MSC.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘test_dims_MSC.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
      ```
 
 # cliqueMS (1.28.0)
@@ -1266,7 +1308,7 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
        Error in crlmm(cels[c(1, 1, 2)]) : sample identifiers are not unique
        
        
-       RUNIT TEST PROTOCOL -- Tue Dec  8 18:49:25 2026 
+       RUNIT TEST PROTOCOL -- Sat Dec 12 22:19:32 2026 
        *********************************************** 
        Number of test functions: 3 
        Number of errors: 1 
@@ -1291,7 +1333,7 @@ Run `revdepcheck::revdep_details(, "crlmm")` for more info
      ```
      ...
      LaTeX2e <2026-11-01>
-     L3 programming layer <2026-11-26>
+     L3 programming layer <2026-12-02>
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/article.cls
      Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
      (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/share/texmf/tex/latex/Sweave.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/base/fontenc.sty)) (/wynton/home/cbi/hb/.TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
@@ -1520,6 +1562,45 @@ Run `revdepcheck::revdep_details(, "cytofQC")` for more info
      checkRd: (-1) initialGuess.Rd:33-34: Lost braces in \itemize; \value handles \item{}{} directly
      ```
 
+# cytomapper (1.26.0)
+
+* GitHub: <https://github.com/BodenmillerGroup/cytomapper>
+* Email: <mailto:lasse.meyer@dqbm.uzh.ch>
+
+Run `revdepcheck::revdep_details(, "cytomapper")` for more info
+
+## In both
+
+*   checking tests ...
+     ```
+     ...
+         'test_shiny_snapshots.R:35:1', 'test_shiny_snapshots.R:50:1',
+         'test_shiny_snapshots.R:64:1'
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Failure ('test_loadImages.R:81:3'): loadImages function reads in correct objects. ──
+       Expected `cur_files` to be identical to `cur_files_2`.
+       Differences:
+       Attributes: < Component "listData": Component "E34_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "G01_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "J02_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       ── Failure ('test_loadImages.R:82:3'): loadImages function reads in correct objects. ──
+       Expected `object.size(cur_files)` to equal `object.size(cur_files_2)`.
+       Differences:
+       Mean relative difference: 0.01648352
+       ── Failure ('test_loadImages.R:123:3'): loadImages function reads in correct objects. ──
+       Expected `cur_files_2` to be identical to `cur_files_3`.
+       Differences:
+       Attributes: < Component "listData": Component "E34_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "G01_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       Attributes: < Component "listData": Component "J02_imc": Attributes: < Component "seed": Attributes: < Component "type": 'is.NA' value mismatch: 1 in current 0 in target > > >
+       
+       [ FAIL 3 | WARN 0 | SKIP 10 | PASS 3036 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
 # cytoMEM (1.18.0)
 
 * GitHub: <https://github.com/cytolab/cytoMEM>
@@ -1558,7 +1639,7 @@ Run `revdepcheck::revdep_details(, "DaparToolshed")` for more info
 *   checking for detritus in the temp directory ... NOTE
      ```
      Found the following files/directories:
-       ‘tmp2hq5w8lv’ ‘tmpws4id3lt’
+       ‘tmprri7eirf’ ‘tmpw1vbszt5’
      ```
 
 # DCATS (1.12.0)
@@ -1739,37 +1820,6 @@ Run `revdepcheck::revdep_details(, "DepecheR")` for more info
 * Email: <mailto:yafeng.zhu@outlook.com>
 
 Run `revdepcheck::revdep_details(, "DEqMS")` for more info
-
-## Newly broken
-
-*   checking re-building of vignette outputs ... ERROR
-     ```
-     Error(s) in re-building vignettes:
-       ...
-     --- re-building ‘DEqMS-package-vignette.Rmd’ using rmarkdown
-     trying URL 'https://ftp.ebi.ac.uk/pride-archive/2016/06/PXD004163/Yan_miR_Protein_table.flatprottable.txt'
-     
-     Quitting from DEqMS-package-vignette.Rmd:63-70 [DownloadProteinTable]
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     <error/rlang_error>
-     Error in `download.file()`:
-     ! cannot open URL 'https://ftp.ebi.ac.uk/pride-archive/2016/06/PXD004163/Yan_miR_Protein_table.flatprottable.txt'
-     ---
-     Backtrace:
-         ▆
-      1. └─utils::download.file(...)
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     
-     Error: processing vignette 'DEqMS-package-vignette.Rmd' failed with diagnostics:
-     cannot open URL 'https://ftp.ebi.ac.uk/pride-archive/2016/06/PXD004163/Yan_miR_Protein_table.flatprottable.txt'
-     --- failed re-building ‘DEqMS-package-vignette.Rmd’
-     
-     SUMMARY: processing the following file failed:
-       ‘DEqMS-package-vignette.Rmd’
-     
-     Error: Vignette re-building failed.
-     Execution halted
-     ```
 
 ## In both
 
@@ -3631,10 +3681,10 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid2727580.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid2727580: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid2727580.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid2727580.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1733295.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1733295: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1733295.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1733295.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -3645,9 +3695,9 @@ Run `revdepcheck::revdep_details(, "irace")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid2727580: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid2727580.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid2727580.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid1733295: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid1733295.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid1733295.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -4365,6 +4415,16 @@ Run `revdepcheck::revdep_details(, "MetabolicSurv")` for more info
 
 Run `revdepcheck::revdep_details(, "methrix")` for more info
 
+## Newly broken
+
+*   checking re-building of vignette outputs ...sh: line 1: 1974254 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methrix/new/methrix.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/RtmpiZKWGu/file1dc645287aa58d'
+     ```
+      ERROR
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘methrix.Rmd’ using rmarkdown
+     ```
+
 ## In both
 
 *   checking R code for possible problems ... NOTE
@@ -4387,7 +4447,25 @@ Run `revdepcheck::revdep_details(, "methrix")` for more info
 
 Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
 
-## In both
+## Newly broken
+
+*   checking re-building of vignette outputs ...sh: line 1: 2019513 Killed                  '/wynton/home/cbi/shared/software/CBI/_rocky8/R-4.6.2-gcc13/lib64/R/bin/R' --vanilla --no-echo > '/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/build_vignettes.log' 2>&1 < '/scratch/hb/Rtmpnl9pPU/file1dc51c7465b1e'
+     ```
+      ERROR
+     Error(s) in re-building vignettes:
+       ...
+     --- re-building ‘methylationArrayAnalysis.Rmd’ using rmarkdown
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure2-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure3-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure4-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure5-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure6-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure7-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure8-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/methylationArrayAnalysis/new/methylationArrayAnalysis.Rcheck/vign_test/methylationArrayAnalysis/vignettes/methylationArrayAnalysis_files/figure-html/figure9-1.png" but not available.
+     ```
+
+## Newly fixed
 
 *   checking re-building of vignette outputs ... ERROR
      ```
@@ -4418,6 +4496,8 @@ Run `revdepcheck::revdep_details(, "methylationArrayAnalysis")` for more info
      Error: Vignette re-building failed.
      Execution halted
      ```
+
+## In both
 
 *   checking whether package ‘methylationArrayAnalysis’ can be installed ... WARNING
      ```
@@ -4506,46 +4586,6 @@ Run `revdepcheck::revdep_details(, "microbiomeExplorer")` for more info
      checkRd: (-1) plotBeta.Rd:46: Lost braces
          46 | \item{plotTitle}{Plot title. By default, becomes PCoA (code{dist.method}).}
             |                                                            ^
-     ```
-
-# migest (2.0.6)
-
-* GitHub: <https://github.com/guyabel/migest>
-* Email: <mailto:g.j.abel@gmail.com>
-* GitHub mirror: <https://github.com/cran/migest>
-
-Run `revdepcheck::revdep_details(, "migest")` for more info
-
-## Newly broken
-
-*   checking examples ... ERROR
-     ```
-     ...
-     > library(dplyr)
-     
-     Attaching package: ‘dplyr’
-     
-     The following objects are masked from ‘package:stats’:
-     
-         filter, lag
-     
-     The following objects are masked from ‘package:base’:
-     
-         intersect, setdiff, setequal, union
-     
-     > library(tidyr)
-     > library(tibble)
-     > library(countrycode)
-     > #' # download Abel and Cohen (2019) estimates
-     > f <- url("https://ndownloader.figshare.com/files/38016762") %>%
-     +   read.csv() %>%
-     +   as_tibble()
-     Warning in open.connection(file, "rt") :
-       cannot open URL 'https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/38016762/bilat_mig.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ff06dacca0bd4b78c42274ace031d878/20261209/auto/s3/aws4_request&X-Amz-Date=20261209T102005Z&X-Amz-Expires=10&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22bilat_mig.csv%22&response-content-type=text%2Fcsv&X-Amz-Signature=2472cd735a4a3a161abb4fe0d22064bd8d3c345873247609bae7cbab8ad7b27a': HTTP status was '403 Forbidden'
-     Error in open.connection(file, "rt") : 
-       cannot open the connection to 'https://ndownloader.figshare.com/files/38016762'
-     Calls: %>% ... as_tibble -> read.csv -> read.table -> open -> open.connection
-     Execution halted
      ```
 
 # miloR (2.10.0)
@@ -4722,6 +4762,115 @@ Run `revdepcheck::revdep_details(, "miRecSurv")` for more info
      checkRd: (-1) sim.data.Rd:25: Lost braces in \enumerate; meant \describe ?
      checkRd: (-1) sim.data.Rd:26: Lost braces in \enumerate; meant \describe ?
      checkRd: (-1) sim.data.Rd:27: Lost braces in \enumerate; meant \describe ?
+     ```
+
+# mixOmics (6.38.0)
+
+* GitHub: <https://github.com/mixOmics-org/mixOmics>
+* Email: <mailto:kimanh@mixomics.org>
+
+Run `revdepcheck::revdep_details(, "mixOmics")` for more info
+
+## In both
+
+*   checking for portable file names ... NOTE
+     ```
+     ...
+       mixOmics/tests/testthat/_snaps/plotLoadings.mint.plsda/mint-plsda-loadings-ggplot2-specific-study.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-gene-names-and-plot-top-3-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-gene-names-and-plot-top-3-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pca/loadings-plot-change-labels-and-label-sizes-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-cols-and-borders-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-cols-and-borders-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-gene-names-and-plot-top-3-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-gene-names-and-plot-top-3-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.pls/loadings-plot-spls-change-labels-and-label-sizes-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-legend-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-legend-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-names-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-title-and-labels-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.plsda/loadings-plot-splsda-with-custom-title-and-labels-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-block-specific-with-contrib-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-block-specific-with-contrib-graphics.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-change-labels-and-label-sizes-ggplot2.svg
+       mixOmics/tests/testthat/_snaps/plotLoadings.sgccda/loadings-plot-diablo-change-labels-and-label-sizes-graphics.svg
+     
+     Tarballs are only required to store paths of up to 100 bytes and cannot
+     store those of more than 256 bytes, with restrictions including to 100
+     bytes for the final component.
+     See section ‘Package structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     t.test:
+       function(x, ...)
+     t.test.process:
+       function(mat.error.rate, alpha, alternative)
+     
+     scale:
+       function(x, center, scale)
+     scale.function_old:
+       function(temp, scale)
+     
+     scale:
+       function(x, center, scale)
+     scale.function:
+       function(temp, scale)
+     
+     sort:
+       function(x, decreasing, ...)
+     sort.roc:
+       function(roc)
+     
+     Apparent methods for exported generics not registered:
+       perf.assess
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.mixo_splsda: no visible binding for global variable
+       ‘color’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.mixo_splsda: no visible binding for global variable
+       ‘group’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:231-235)
+     plotLoadings.pca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pca.R:111-119)
+     plotLoadings.rcc: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.rgcca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.sgcca: no visible binding for global variable ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.pls.R:147-156)
+     plotLoadings.sgccda: no visible binding for global variable
+       ‘importance’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.sgccda: no visible binding for global variable ‘color’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:204-222)
+     plotLoadings.sgccda: no visible binding for global variable ‘group’
+       (/scratch/henrik/revdep/matrixStats/checks/mixOmics/new/mixOmics.Rcheck/00_pkg_src/mixOmics/R/plotLoadings.plsda.R:231-235)
+     Undefined global functions or variables:
+       color group importance signif.threshold size.axis
+     ```
+
+*   checking Rd \usage sections ... NOTE
+     ```
+     S3 methods shown with full name in Rd file 'perf.assess.Rd':
+       ‘perf.assess’
+     
+     The \usage entries for S3 methods should use the \method markup and not
+     their full name.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
      ```
 
 # monocle (2.42.0)
@@ -4910,6 +5059,144 @@ Run `revdepcheck::revdep_details(, "msImpute")` for more info
      See ?Deprecated.
      ```
 
+# msqrob2 (1.22.0)
+
+* GitHub: <https://github.com/statOmics/msqrob2>
+* Email: <mailto:lieven.clement@ugent.be>
+
+Run `revdepcheck::revdep_details(, "msqrob2")` for more info
+
+## In both
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/assess_normalisation-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_peptides-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_peptides_boxplot-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_normalisation_proteins_boxplot-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_charge_state-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_identifications-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_mds_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/qc_correlation_proteins-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/explore_model_matrix-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/volcanoplots-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-2.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/heatmaps-3.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/assess_logFC-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/plot_tpr_fdp-1.png" but not available.
+     The magick package is required to crop "/scratch/henrik/revdep/matrixStats/checks/msqrob2/new/msqrob2.Rcheck/vign_test/msqrob2/vignettes/staesSpikein-spectronaut_files/figure-html/volcanoplots_with_groundtruth-1.png" but not available.
+     [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+     --- finished re-building ‘staesSpikein-spectronaut.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘staesSpikein-DIA-NN.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
+# muscat (1.27.4)
+
+* GitHub: <https://github.com/HelenaLC/muscat>
+* Email: <mailto:helena@crowell.eu>
+
+Run `revdepcheck::revdep_details(, "muscat")` for more info
+
+## In both
+
+*   checking examples ... ERROR
+     ```
+     ...
+     
+         rowMedians
+     
+     The following objects are masked from ‘package:matrixStats’:
+     
+         anyMissing, rowMedians
+     
+     > 
+     > # prep. SCE for simulation
+     > ref <- prepSim(example_sce)
+     Argument `group_keep` unspecified; defaulting to retaining “ctrl”-group samples.
+     Filtering...
+     - 1157/1267 genes and 750/1556 cells retained.
+     - 2/5 subpopulations and 2/2 samples retained.
+     Estimating gene and cell parameters...
+     > 
+     > # simulate data
+     > (sim <- simData(ref, nc = 200,
+     +   p_dd = c(0.9, 0, 0.1, 0, 0, 0),
+     +   ng = 100, force = TRUE,
+     +   probs = list(NULL, NULL, c(1, 0))))
+     Error in names(x@listData) <- value : 
+       'names' attribute [2] must be the same length as the vector [1]
+     Calls: simData -> names<- -> names<-
+     Execution halted
+     ```
+
+*   checking tests ...
+     ```
+     ...
+         2. │ └─testthat:::quasi_capture(enquo(object), NULL, evaluate_promise)
+         3. │   ├─testthat (local) .capture(...)
+         4. │   │ ├─withr::with_output_sink(...)
+         5. │   │ │ └─base::force(code)
+         6. │   │ ├─base::withCallingHandlers(...)
+         7. │   │ └─base::withVisible(code)
+         8. │   └─rlang::eval_bare(quo_get_expr(.quo), quo_get_env(.quo))
+         9. └─muscat::simData(ref, ng = 100, force = TRUE)
+        10.   ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+        11.   └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+       ── Error ('test-simData.R:110:9'): Type genes & cluster phylogeny ──────────────
+       Error in `h(simpleError(msg, call))`: error in evaluating the argument 'x' in selecting a method for function 'rowData': 'names' attribute [2] must be the same length as the vector [1]
+       Backtrace:
+           ▆
+        1. ├─SummarizedExperiment::rowData(...) at test-simData.R:110:9
+        2. ├─muscat::simData(...)
+        3. │ ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+        4. │ └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+        5. └─base::.handleSimpleError(...)
+        6.   └─base (local) h(simpleError(msg, call))
+       
+       [ FAIL 8 | WARN 0 | SKIP 0 | PASS 524 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
+*   checking re-building of vignette outputs ... ERROR
+     ```
+     ...
+     
+     --- re-building ‘simulation.Rmd’ using rmarkdown
+     
+     Quitting from simulation.Rmd:136-143 [simData]
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     <error/rlang_error>
+     Error in `names(x@listData) <- value`:
+     ! 'names' attribute [2] must be the same length as the vector [1]
+     ---
+     Backtrace:
+         ▆
+      1. └─muscat::simData(...)
+      2.   ├─methods (local) `names<-`(`*tmp*`, value = sids0) at muscat/R/simData.R:317:9
+      3.   └─S4Vectors (local) `names<-`(`*tmp*`, value = sids0)
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     
+     Error: processing vignette 'simulation.Rmd' failed with diagnostics:
+     'names' attribute [2] must be the same length as the vector [1]
+     --- failed re-building ‘simulation.Rmd’
+     
+     SUMMARY: processing the following file failed:
+       ‘simulation.Rmd’
+     
+     Error: Vignette re-building failed.
+     Execution halted
+     ```
+
 # muscData (1.28.0)
 
 * GitHub: <https://github.com/HelenaLC/muscData>
@@ -5065,8 +5352,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking S3 generic/method consistency ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3589979.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3589979.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2284663.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2284663.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5077,9 +5364,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3589979: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3589979.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3589979.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2284663: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2284663.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2284663.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5095,8 +5382,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking replacement functions ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3591038.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3591038.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2285383.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2285383.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5107,9 +5394,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3591038: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3591038.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3591038.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2285383: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2285383.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2285383.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5125,7 +5412,7 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking for missing documentation entries ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3593667.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2286144.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5136,9 +5423,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3593667: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3593667.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3593667.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2286144: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2286144.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2286144.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5155,10 +5442,10 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking for code/documentation mismatches ... WARNING
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3594439.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid3594439: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3594439.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3594439.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2288488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2288488: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2288488.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2288488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5169,9 +5456,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3594439: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3594439.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3594439.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2288488: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2288488.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2288488.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5185,7 +5472,7 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking whether startup messages can be suppressed ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3589429.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2282055.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5196,9 +5483,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3589429: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3589429.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3589429.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2282055: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2282055.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2282055.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5215,10 +5502,10 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3589625.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid3589625: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3589625.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3589625.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2282896.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2282896: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2282896.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2282896.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5229,9 +5516,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3589625: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3589625.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3589625.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2282896: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2282896.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2282896.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5245,8 +5532,8 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
 *   checking foreign function calls ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3592050.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3592050.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2285502.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2285502.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5257,9 +5544,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3592050: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3592050.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3592050.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2285502: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2285502.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2285502.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5285,9 +5572,9 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3594877: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3594877.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3594877.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2289558: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2289558.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2289558.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5300,6 +5587,32 @@ Run `revdepcheck::revdep_details(, "npRmpi")` for more info
      their full name.
      See chapter ‘Writing R documentation files’ in the ‘Writing R
      Extensions’ manual.
+     ```
+
+# numbat (1.5.2)
+
+* GitHub: <https://github.com/kharchenkolab/numbat>
+* Email: <mailto:tgaoteng@gmail.com>
+* GitHub mirror: <https://github.com/cran/numbat>
+
+Run `revdepcheck::revdep_details(, "numbat")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_Fitch” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_Fitch” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘R.utils’ ‘optparse’ ‘vcfR’
+       All declared Imports should be used.
      ```
 
 # omicplotR (1.34.0)
@@ -5334,6 +5647,31 @@ Run `revdepcheck::revdep_details(, "omicsPrint")` for more info
      ```
        LazyData DB of 7.3 MB without LazyDataCompression set
        See §1.1.6 of 'Writing R Extensions'
+     ```
+
+# OncoBayes2 (0.10-0)
+
+* GitHub: <https://github.com/Novartis/OncoBayes2>
+* Email: <mailto:sebastian.weber@novartis.com>
+* GitHub mirror: <https://github.com/cran/OncoBayes2>
+
+Run `revdepcheck::revdep_details(, "OncoBayes2")` for more info
+
+## In both
+
+*   checking whether startup messages can be suppressed ... NOTE
+     ```
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     code for methods in class “Rcpp_rstantools_model_blrm_exnex” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+     
+     It looks like this package (or a package it requires) has a startup
+     message which cannot be suppressed: see ?packageStartupMessage.
      ```
 
 # OUTRIDER (1.32.0)
@@ -5421,6 +5759,28 @@ Run `revdepcheck::revdep_details(, "pandaR")` for more info
      Extensions’ manual.
      ```
 
+# PathoStat (1.40.0)
+
+* GitHub: <https://github.com/mani2012/PathoStat>
+* Email: <mailto:manimaran_1975@hotmail.com>
+
+Run `revdepcheck::revdep_details(, "PathoStat")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘ComplexHeatmap’ ‘RColorBrewer’
+       All declared Imports should be used.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘pstat_data.rda’
+     ```
+
 # PDATK (1.22.0)
 
 * GitHub: <https://github.com/bhklab/PDATK>
@@ -5490,6 +5850,22 @@ Run `revdepcheck::revdep_details(, "PDATK")` for more info
      The \usage entries must correspond to syntactically valid R code.
      See chapter ‘Writing R documentation files’ in the ‘Writing R
      Extensions’ manual.
+     ```
+
+# penppml (0.2.4)
+
+* GitHub: <https://github.com/tomzylkin/penppml>
+* Email: <mailto:joaocruz@iseg.ulisboa.pt>
+* GitHub mirror: <https://github.com/cran/penppml>
+
+Run `revdepcheck::revdep_details(, "penppml")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespace in Imports field not imported from: ‘fixest’
+       All declared Imports should be used.
      ```
 
 # PepsNMR (1.32.0)
@@ -5714,6 +6090,42 @@ Run `revdepcheck::revdep_details(, "pipeComp")` for more info
        ‘edgeR’ ‘sva’
      ```
 
+# pmp (1.26.0)
+
+* Email: <mailto:g.r.lloyd@bham.ac.uk>
+
+Run `revdepcheck::revdep_details(, "pmp")` for more info
+
+## In both
+
+*   checking tests ...
+     ```
+       Running ‘testthat.R’
+      ERROR
+     Running the tests in ‘tests/testthat.R’ failed.
+     Complete output:
+       > library(testthat)
+       > library(pmp)
+       > 
+       > test_check("pmp")
+             NRMSE 
+       0.004274663 
+       Saving _problems/test-mv_imputation-19.R
+       <simpleError in qcData[id, ]: incorrect number of dimensions>
+       [ FAIL 1 | WARN 0 | SKIP 0 | PASS 92 ]
+       
+       ══ Failed tests ════════════════════════════════════════════════════════════════
+       ── Failure ('test-mv_imputation.R:19:3'): Missing value imputation using rf method returns expected output ──
+       Expected `out` to equal `testData$mv_imputation_rf`.
+       Differences:
+       Component "Sample_4": Mean relative difference: 0.1552766
+       
+       [ FAIL 1 | WARN 0 | SKIP 0 | PASS 92 ]
+       Error:
+       ! Test failures.
+       Execution halted
+     ```
+
 # PolySTest (1.8.0)
 
 * GitHub: <https://github.com/computproteomics/PolySTest>
@@ -5738,6 +6150,25 @@ Run `revdepcheck::revdep_details(, "PolySTest")` for more info
        (/scratch/henrik/revdep/matrixStats/checks/PolySTest/new/PolySTest.Rcheck/00_pkg_src/PolySTest/R/StatTestPaired.R:304)
      Undefined global functions or variables:
        NumTests
+     ```
+
+# PostChicago (1.0.0)
+
+* GitHub: <https://github.com/FeldmannLabDKFZ/PostChicago>
+* Email: <mailto:angelika.feldmann@dkfz-heidelberg.de>
+
+Run `revdepcheck::revdep_details(, "PostChicago")` for more info
+
+## In both
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘bedgraphs’ ‘ints_aggregatePeaks_dis5.txt’
+       ‘ints_aggregatePeaks_dis5.txt.bed’
+       ‘ints_aggregatePeaks_dis5000bp.txt’
+       ‘ints_aggregatePeaks_dis5000bp.txt.bed’ ‘matrices’ ‘matrices_summits’
+       ‘oneGeneOnePeak’ ‘pheatmaps_QC.pdf’
      ```
 
 # PRONE (1.8.0)
@@ -5773,6 +6204,85 @@ Run `revdepcheck::revdep_details(, "PRONE")` for more info
      Consider adding
        importFrom("utils", "packageVersion")
      to your NAMESPACE file.
+     ```
+
+# ProteoDisco (1.20.0)
+
+* GitHub: <https://github.com/ErasmusMC-CCBC/ProteoDisco>
+* Email: <mailto:jobvriet@gmail.com>
+
+Run `revdepcheck::revdep_details(, "ProteoDisco")` for more info
+
+## In both
+
+*   checking whether package ‘ProteoDisco’ can be installed ... WARNING
+     ```
+     Found the following significant warnings:
+       Warning: replacing previous import ‘dplyr::rename’ by ‘plyr::rename’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::count’ by ‘plyr::count’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::summarize’ by ‘plyr::summarize’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::summarise’ by ‘plyr::summarise’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::mutate’ by ‘plyr::mutate’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::desc’ by ‘plyr::desc’ when loading ‘ProteoDisco’
+       Warning: replacing previous import ‘dplyr::arrange’ by ‘plyr::arrange’ when loading ‘ProteoDisco’
+     See ‘/scratch/henrik/revdep/matrixStats/checks/ProteoDisco/new/ProteoDisco.Rcheck/00install.out’ for details.
+     ```
+
+*   checking for missing documentation entries ... WARNING
+     ```
+     Undocumented S4 methods:
+       generic 'show' and siglist 'ProteoDiscography'
+     All user-level objects in a package (including S4 classes and methods)
+     should have documentation entries.
+     See chapter ‘Writing R documentation files’ in the ‘Writing R
+     Extensions’ manual.
+     ```
+
+*   checking whether the namespace can be loaded with stated dependencies ... NOTE
+     ```
+     Warning: no function found corresponding to methods exports from ‘ProteoDisco’ for: ‘show’
+     
+     A namespace must be able to be loaded with just the base namespace
+     loaded: otherwise if the namespace gets loaded by a saved object, the
+     session will be unable to start.
+     
+     Probably some imports need to be declared in the NAMESPACE file.
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     ...
+            |          ^
+     checkRd: (-1) importGenomicVariants.Rd:40: Lost braces; missing escapes or markup?
+         40 | into the {ProteoDiscography} as a {VRanges}. This genomic variants can later be incorporated within transcript 
+            |                                   ^
+     checkRd: (-1) importGenomicVariants.Rd:19: Lost braces; missing escapes or markup?
+         19 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importGenomicVariants.VCF.Rd:17: Lost braces; missing escapes or markup?
+         17 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importSpliceJunctions.Rd:39: Lost braces; missing escapes or markup?
+         39 | Input should be a {tibble} containing the following columns:
+            |                   ^
+     checkRd: (-1) importSpliceJunctions.Rd:18: Lost braces; missing escapes or markup?
+         18 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) importTranscriptSequences.Rd:15: Lost braces; missing escapes or markup?
+         15 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     checkRd: (-1) incorporateGenomicVariants.Rd:34: Lost braces; missing escapes or markup?
+         34 | \code{incorporateMutations} Incorporates SNV, MNV and InDels present in the {ProteoDiscography} on the transcripts.
+            |                                                                             ^
+     checkRd: (-1) incorporateGenomicVariants.Rd:17: Lost braces; missing escapes or markup?
+         17 | \item{ProteoDiscography}{({ProteoDiscography}): ProteoDiscography object which stores the annotation and genomic sequences.}
+            |                           ^
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘out.fasta’
      ```
 
 # ProteoMM (1.32.0)
@@ -5934,10 +6444,10 @@ Run `revdepcheck::revdep_details(, "redist")` for more info
 *   checking dependencies in R code ... NOTE
      ```
      ...
-     dev3.wynton.ucsf.edu:pid3983811.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
-     dev3.wynton.ucsf.edu:pid3983811: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3983811.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3983811.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2535945.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2535945: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2535945.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2535945.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      No OpenFabrics connection schemes reported that they were able to be
      used on a specific port.  As such, the openib BTL (OpenFabrics
@@ -5948,9 +6458,9 @@ Run `revdepcheck::revdep_details(, "redist")` for more info
        Local port:           1
        CPCs attempted:       rdmacm, udcm
      --------------------------------------------------------------------------
-     dev3.wynton.ucsf.edu:pid3983811: PSM3 can't open nic unit: 0 (err=23)
-     dev3.wynton.ucsf.edu:pid3983811.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
-     dev3.wynton.ucsf.edu:pid3983811.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
+     dev3.wynton.ucsf.edu:pid2535945: PSM3 can't open nic unit: 0 (err=23)
+     dev3.wynton.ucsf.edu:pid2535945.R: Unable to create send CQ of size 5080 on mlx5_0: Cannot allocate memory
+     dev3.wynton.ucsf.edu:pid2535945.R: Unable to initialize verbs NIC /sys/class/infiniband/mlx5_0 (unit 0:0)
      --------------------------------------------------------------------------
      Open MPI failed an OFI Libfabric library call (fi_endpoint).  This is highly
      unusual; your job may behave unpredictably (and/or abort) after this.
@@ -5965,6 +6475,21 @@ Run `revdepcheck::revdep_details(, "redist")` for more info
      ```
      Found the following files/directories:
        ‘ompi.dev3.34002’
+     ```
+
+# reservr (0.0.3)
+
+* GitHub: <https://github.com/AshesITR/reservr>
+* Email: <mailto:alexander.rosenstock@web.de>
+* GitHub mirror: <https://github.com/cran/reservr>
+
+Run `revdepcheck::revdep_details(, "reservr")` for more info
+
+## In both
+
+*   checking Rd cross-references ... NOTE
+     ```
+     Unknown package ‘evmix’ in Rd xrefs
      ```
 
 # RiboDiPA (1.22.0)
@@ -6134,45 +6659,6 @@ Run `revdepcheck::revdep_details(, "RnBeads")` for more info
      checkRd: (-1) rnb.combine.seq.Rd:28: Lost braces in \itemize; meant \describe ?
      checkRd: (-1) rnb.combine.seq.Rd:29: Lost braces in \itemize; meant \describe ?
      checkRd: (-1) rnb.combine.seq.Rd:30: Lost braces in \itemize; meant \describe ?
-     ```
-
-# robustbase (0.99-7)
-
-* Email: <mailto:maechler@stat.math.ethz.ch>
-* GitHub mirror: <https://github.com/cran/robustbase>
-
-Run `revdepcheck::revdep_details(, "robustbase")` for more info
-
-## In both
-
-*   checking re-building of vignette outputs ... ERROR
-     ```
-     ...
-      : \bibstyle{chicago
-      :                  }
-     I'm skipping whatever remains of this command
-     I found no style file---while reading file lmrob_simulation.aux
-     --- failed re-building ‘lmrob_simulation.Rnw’
-     
-     --- re-building ‘psi_functions.Rnw’ using Sweave
-     Loading required package: robustbase
-     Error: processing vignette 'psi_functions.Rnw' failed with diagnostics:
-     Running 'texi2dvi' on 'psi_functions.tex' failed.
-     BibTeX errors:
-     The top-level auxiliary file: psi_functions.aux
-     I couldn't open style file chicago.bst
-     ---line 32 of file psi_functions.aux
-      : \bibstyle{chicago
-      :                  }
-     I'm skipping whatever remains of this command
-     I found no style file---while reading file psi_functions.aux
-     --- failed re-building ‘psi_functions.Rnw’
-     
-     SUMMARY: processing the following files failed:
-       ‘fastMcd-kmini.Rnw’ ‘lmrob_simulation.Rnw’ ‘psi_functions.Rnw’
-     
-     Error: Vignette re-building failed.
-     Execution halted
      ```
 
 # rtrend (0.1.5)
@@ -6546,6 +7032,41 @@ Run `revdepcheck::revdep_details(, "sechm")` for more info
      to your NAMESPACE file.
      ```
 
+# SIAMCAT (2.18.0)
+
+* Email: <mailto:jakob.wirbel@embl.de>
+
+Run `revdepcheck::revdep_details(, "SIAMCAT")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       .travis.yml
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
+     ```
+
+*   checking S3 generic/method consistency ... NOTE
+     ```
+     Mismatches for apparent methods not registered:
+     plot:
+       function(x, ...)
+     plot.percentage.of.features.plot:
+       function(selected.weights, all.weights, verbose)
+     See section ‘Registering S3 methods’ in the ‘Writing R Extensions’
+     manual.
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘assoc_plot.pdf’ ‘assoc_plot_blue_yellow.pdf’ ‘assoc_plot_box.pdf’
+       ‘assoc_plot_fc.pdf’ ‘conf_plot.pdf’ ‘eval.pdf’ ‘interpretion.pdf’
+       ‘siamcat_output.pcl’ ‘siamcat_output.txt’ ‘volcano.pdf’
+     ```
+
 # SICtools (1.44.0)
 
 * Email: <mailto:xiaobinxing0316@gmail.com>
@@ -6627,7 +7148,21 @@ Run `revdepcheck::revdep_details(, "SimBu")` for more info
 *   checking for detritus in the temp directory ... NOTE
      ```
      Found the following files/directories:
-       ‘tmpjpqhmdy6cacert.pem’
+       ‘tmpv8gy4ozvcacert.pem’
+     ```
+
+# simona (1.12.0)
+
+* GitHub: <https://github.com/jokergoo/simona>
+* Email: <mailto:guzuguang@suat-sz.edu.cn>
+
+Run `revdepcheck::revdep_details(, "simona")` for more info
+
+## In both
+
+*   checking C++ specification ... NOTE
+     ```
+       Obsolete C++11 standard request will be ignored
      ```
 
 # Single.mTEC.Transcriptomes (1.42.0)
@@ -6657,6 +7192,45 @@ Run `revdepcheck::revdep_details(, "SingleCellStat")` for more info
      ```
      Namespace in Imports field not imported from: ‘vegan’
        All declared Imports should be used.
+     ```
+
+# singscore (1.34.0)
+
+* GitHub: <https://github.com/DavisLaboratory/singscore>
+* Email: <mailto:kharbanda.m@wehi.edu.au>
+
+Run `revdepcheck::revdep_details(, "singscore")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+     plotRankDensity_intl: no visible binding for global variable ‘upDown’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:524-530)
+     plotRankDensity_intl: no visible binding for global variable ‘hover’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:524-530)
+     plotScoreLandscape: no visible binding for global variable ‘sc1’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:245-249)
+     plotScoreLandscape: no visible binding for global variable ‘sc2’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:245-249)
+     plotScoreLandscape: no visible binding for global variable ‘count’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:256-258)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:387-394)
+     projectScoreLandscape: no visible binding for global variable
+       ‘SampleLabel’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:403-408)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:403-408)
+     projectScoreLandscape: no visible binding for global variable
+       ‘SampleText’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:413-420)
+     projectScoreLandscape: no visible binding for global variable ‘Class’
+       (/scratch/henrik/revdep/matrixStats/checks/singscore/new/singscore.Rcheck/00_pkg_src/singscore/R/plot.R:413-420)
+     Undefined global functions or variables:
+       Class Dispersion Ranks SampleLabel SampleText Score TotalScore count
+       hover label sc1 sc2 upDown value
      ```
 
 # slingshot (2.22.0)
@@ -6697,6 +7271,90 @@ Run `revdepcheck::revdep_details(, "slingshot")` for more info
      checkRd: (-1) slingParams.Rd:67-68: Lost braces in \itemize; \value handles \item{}{} directly
      checkRd: (-1) slingParams.Rd:68-70: Lost braces in \itemize; \value handles \item{}{} directly
      ```
+
+# SpaceMarkers (2.4.0)
+
+* GitHub: <https://github.com/DeshpandeLab/SpaceMarkers>
+* Email: <mailto:adeshpande@jhu.edu>
+
+Run `revdepcheck::revdep_details(, "SpaceMarkers")` for more info
+
+## In both
+
+*   checking R code for possible problems ... NOTE
+     ```
+     ...
+       ‘y_c’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:413-428)
+     calculate_gene_set_score,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:298-302)
+     calculate_gene_set_specificity,ANY: no visible binding for global
+       variable ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:898-902)
+     calculate_lr_scores,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:788)
+     calculate_lr_scores,ANY : <anonymous>: no visible global function
+       definition for ‘weighted.mean’
+       (/scratch/henrik/revdep/matrixStats/checks/SpaceMarkers/new/SpaceMarkers.Rcheck/00_pkg_src/SpaceMarkers/R/utils.R:789)
+     Undefined global functions or variables:
+       Gene as as.raster ave combn median p.adjust quantile weighted.mean
+       wilcox.test x x_c y y_c
+     Consider adding
+       importFrom("grDevices", "as.raster")
+       importFrom("methods", "as")
+       importFrom("stats", "ave", "median", "p.adjust", "quantile",
+                  "weighted.mean", "wilcox.test")
+       importFrom("utils", "combn")
+     to your NAMESPACE file (and ensure that your DESCRIPTION Imports field
+     contains 'methods').
+     ```
+
+*   checking for non-standard things in the check directory ... NOTE
+     ```
+     Found the following files/directories:
+       ‘overlapScores.png’
+     ```
+
+# spammR (1.0.0)
+
+* GitHub: <https://github.com/PNNL-CompBio/spammR>
+* Email: <mailto:sara.gosline@pnnl.gov>
+
+Run `revdepcheck::revdep_details(, "spammR")` for more info
+
+## In both
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Namespaces in Imports field not imported from:
+       ‘BiocFileCache’ ‘DT’ ‘cowplot’ ‘magrittr’ ‘readxl’ ‘sf’ ‘terra’
+       ‘tidyverse’
+       All declared Imports should be used.
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     '::' or ':::' import not declared from: ‘stringr’
+     ```
+
+# SpaNorm (1.8.0)
+
+* GitHub: <https://github.com/BhuvaLab/SpaNorm>
+* Email: <mailto:d.bhuva@uq.edu.au>
+
+Run `revdepcheck::revdep_details(, "SpaNorm")` for more info
+
+## In both
+
+*   R CMD check timed out
+
 
 # sparrow (1.20.0)
 
@@ -6758,7 +7416,7 @@ Run `revdepcheck::revdep_details(, "sparrow")` for more info
        rm_na species starts_with symbol
      ```
 
-# SparseArray (1.13.5)
+# SparseArray (1.14.0)
 
 * GitHub: <https://github.com/Bioconductor/SparseArray>
 * Email: <mailto:hpages.on.github@gmail.com>
@@ -6898,6 +7556,71 @@ Run `revdepcheck::revdep_details(, "TCA")` for more info
      checkRd: (-1) tca.Rd:35: Lost braces; missing escapes or markup?
          35 | \item{C1.map}{An \code{p1} by \code{k} matrix of 0/1 values, indicating for each of the \code{p1} covariates in \code{C1} whether to consider its potential effects on the values of each of the \code{k} sources (e.g., if position \code{i,j} in \code{C1.map} is 1 then the potential effect of the \code{i}-th covariate in \code{C1} on the {j}-th source will be considered). If \code{C1.map == NULL} then effects for all covariates in \code{C1} will be considered in each of the sources. Note that \code{C1.map} is available only if \code{constrain_mu == TRUE}.}
             |                                                                                                                                                                                                                                                                                                                                                  ^
+     ```
+
+# tidybulk (2.4.0)
+
+* GitHub: <https://github.com/stemangiola/tidybulk>
+* Email: <mailto:mangiolastefano@gmail.com>
+
+Run `revdepcheck::revdep_details(, "tidybulk")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Package in Depends field not imported from: ‘ttservice’
+       These packages need to be imported from (in the NAMESPACE file)
+       for when this namespace is loaded but not attached.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     .aggregate_duplicates_se: no visible global function definition for
+       ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     aggregate_duplicates,RangedSummarizedExperiment: no visible global
+       function definition for ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     aggregate_duplicates,SummarizedExperiment: no visible global function
+       definition for ‘where’
+       (/scratch/henrik/revdep/matrixStats/checks/tidybulk/new/tidybulk.Rcheck/00_pkg_src/tidybulk/R/aggregate_duplicates.R:184-188)
+     Undefined global functions or variables:
+       where
+     ```
+
+*   checking Rd files ... NOTE
+     ```
+     checkRd: (-1) remove_redundancy-methods.Rd:104-113: Lost braces
+        104 | select_closest_pairs = function(df) {
+            |                                     ^
+     checkRd: (-1) remove_redundancy-methods.Rd:106-111: Lost braces
+        106 |   while (df |> nrow() > 0) {
+            |                            ^
+     checkRd: (-1) rotate_dimensions-methods.Rd:76-82: Lost braces
+         76 | rotation = function(m, d) {
+            |                           ^
+     ```
+
+*   checking for unstated dependencies in vignettes ... NOTE
+     ```
+     'library' or 'require' call not declared from: ‘forcats’
+     ```
+
+# tidyexposomics (1.2.0)
+
+* GitHub: <https://github.com/BioNomad/tidyexposomics>
+* Email: <mailto:jasonlaird5353@gmail.com>
+
+Run `revdepcheck::revdep_details(, "tidyexposomics")` for more info
+
+## In both
+
+*   checking dependencies in R code ... NOTE
+     ```
+     Unexported objects imported by ':::' calls:
+       ‘fenr:::fetch_go_genes_go’ ‘fenr:::fetch_go_terms’
+       See the note in ?`:::` about the use of this operator.
      ```
 
 # topGO (2.66.0)
@@ -7047,6 +7770,23 @@ Run `revdepcheck::revdep_details(, "TRESS")` for more info
      checkRd: (-1) CallPeaks.paramEsti.Rd:10: Escaped LaTeX specials: \&
      checkRd: (-1) CallPeaks.paramEsti.Rd:23: Escaped LaTeX specials: \&
      checkRd: (-1) findBumps.Rd:8: Escaped LaTeX specials: \&
+     ```
+
+# TSENAT (1.0.0)
+
+* GitHub: <https://github.com/gallardoalba/TSENAT>
+* Email: <mailto:gallardoalba@pm.me>
+
+Run `revdepcheck::revdep_details(, "TSENAT")` for more info
+
+## In both
+
+*   checking for hidden files and directories ... NOTE
+     ```
+     Found the following hidden files and directories:
+       build/.gitkeep
+     These were most likely included in error. See section ‘Package
+     structure’ in the ‘Writing R Extensions’ manual.
      ```
 
 # VanillaICE (1.76.0)
@@ -7213,8 +7953,8 @@ Run `revdepcheck::revdep_details(, "vsclust")` for more info
 *   checking examples ... ERROR
      ```
      ...
-     Warning in for (i in seq_len(n)) { :
-       closing unused connection 4 (<-localhost:11649)
+     > xx <- clusterProfiler::compareCluster(gcSample, fun="enrichKEGG",
+     +                      organism="hsa", pvalueCutoff=0.05)
      Error in `yulab_abort()`:
      ! Failed to download 'kegg_category.rda' from https://yulab-smu.top/clusterProfiler, https://raw.githubusercontent.com/YuLab-SMU/clusterProfiler/gh-pages. Errors: https://yulab-smu.top/clusterProfiler/kegg_category.rda (Failed to perform HTTP request.
      Caused by error in `handle_data()`:
@@ -7440,5 +8180,70 @@ Run `revdepcheck::revdep_details(, "zinbwave")` for more info
      checkRd: (-1) zinbSim.Rd:26: Lost braces in \itemize; \value handles \item{}{} directly
      checkRd: (-1) zinbSim.Rd:27: Lost braces in \itemize; \value handles \item{}{} directly
      checkRd: (-1) zinbSim.Rd:28: Lost braces in \itemize; \value handles \item{}{} directly
+     ```
+
+# zitools (1.8.0)
+
+* GitHub: <https://github.com/kreutz-lab/zitools>
+* Email: <mailto:carlotta.meyring@uniklinik-freiburg.de>
+
+Run `revdepcheck::revdep_details(, "zitools")` for more info
+
+## In both
+
+*   checking for code/documentation mismatches ... WARNING
+     ```
+     ...
+                      = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
+                      useNames = TRUE, drop = TRUE)
+       Argument names in code not in docs:
+         digits
+       Mismatches in argument names:
+         Position: 7 Code: digits Docs: ...
+         Position: 8 Code: ... Docs: useNames
+         Position: 9 Code: useNames Docs: drop
+       Mismatches in argument default values:
+         Name: 'na.rm' Code: FALSE Docs: TRUE
+     \S4method{colQuantiles}{Zi}
+       Code: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
+                      = 1, by = 0.25), na.rm = FALSE, type = 7L, digits =
+                      7L, ..., useNames = TRUE, drop = TRUE)
+       Docs: function(x, rows = NULL, cols = NULL, probs = seq(from = 0, to
+                      = 1, by = 0.25), na.rm = TRUE, type = 7L, ...,
+                      useNames = TRUE, drop = TRUE)
+       Argument names in code not in docs:
+         digits
+       Mismatches in argument names:
+         Position: 7 Code: digits Docs: ...
+         Position: 8 Code: ... Docs: useNames
+         Position: 9 Code: useNames Docs: drop
+       Mismatches in argument default values:
+         Name: 'na.rm' Code: FALSE Docs: TRUE
+     ```
+
+*   checking DESCRIPTION meta-information ... NOTE
+     ```
+     License stub is invalid DCF.
+     ```
+
+*   checking R code for possible problems ... NOTE
+     ```
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:114)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:117-118)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:119-120)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:123-124)
+     calcWeights: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:125-126)
+     omit_str_zero: no visible global function definition for ‘predict’
+       (/scratch/henrik/revdep/matrixStats/checks/zitools/new/zitools.Rcheck/00_pkg_src/zitools/R/utils.R:51-54)
+     Undefined global functions or variables:
+       predict
+     Consider adding
+       importFrom("stats", "predict")
+     to your NAMESPACE file.
      ```
 
