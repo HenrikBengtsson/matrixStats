@@ -2,15 +2,15 @@
 
 ## New Features
 
-  * `rowRanges()` and `colRanges()` now accept logical matrices
-    (although this is not very useful).
+ * `rowRanges()` and `colRanges()` now accept logical matrices
+   (although this is not very useful).
 
 ## Performance
 
-  * `rowTabulates()` and `colTabulates()` can now tabulate a matrix in
-    one pass through a binning process implemented in low-level code.
+ * `rowTabulates()` and `colTabulates()` can now tabulate a matrix in
+   one pass through a binning process implemented in low-level code.
 
-## Bug fixes
+## Bug Fixes
 
  * It turns out that `long double` was never actually used as the
    internal accumulator type in the C-level code of functions such as
@@ -19,25 +19,25 @@
    current observed behavior.  In future releases, we may change this
    behavior to use `long double` meaning 80-bit floating point numbers
    are used for platforms where the feature is available.
- 
-  * `diff2()` sometimes threw segfaults due to faulty GC protection.
 
-  * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` did not pass the
-    weights in `W` for each set on to `FUN`.
+ * `diff2()` sometimes threw segfaults due to faulty GC protection.
 
-  * `colAvgsPerRowSet()` did not subset `W` by argument `cols`.
-  
-  * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
-    when `S` had no columns, i.e. there were no sets.
- 
-  * Fixes a bug where `rowCumsums()` with `double` matrices would
-    segfault if `NA` `cols` were provided.
-  
+ * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` did not pass the
+   weights in `W` for each set on to `FUN`.
+
+ * `colAvgsPerRowSet()` did not subset `W` by argument `cols`.
+
+ * `rowAvgsPerColSet()` and `colAvgsPerRowSet()` gave an internal error
+   when `S` had no columns, i.e. there were no sets.
+
+ * Fixes a bug where `rowCumsums()` with `double` matrices would
+   segfault if `NA` `cols` were provided.
+
  * `weightedMad()` ignored argument `idxs` when `w = NULL`.
- 
+
  * `weightedMad()` did not validate arguments `constant` and `center`
    when `w = NULL`.
- 
+
  * `weightedMad()` skipped R option `matrixStats.center.onUse` checks
    when `w = NULL`.
 
@@ -45,15 +45,15 @@
    results when `x` and `y` had different storage modes,
    e.g. non-integer values were truncated and, on some platforms,
    missing values were dropped.
- 
+
  * `x_OP_y()` and `t_tx_OP_y()` on integers only set the first element
    that overflowed to missing. On some platforms, any further
    overflowing elements got incorrect values instead of `NA`.
- 
-  * Resolves a bug where the internal function `allocMatrix2()` did
-    not check whether the argument `ncol` had negative length.
-    
-  * Resolves an 'rchk' check failure in `rowRanksWithTies()`.
+
+ * Resolves a bug where the internal function `allocMatrix2()` did
+   not check whether the argument `ncol` had negative length.
+
+ * Resolves an 'rchk' check failure in `rowRanksWithTies()`.
 
 ## Deprecated and Defunct
 
@@ -63,7 +63,7 @@
    now produced every 5:th call not specifying the `ties.method`
    argument.
 
- 
+
 # Version 1.5.0 [2025-01-07]
 
 ## Significant Changes
