@@ -1,5 +1,5 @@
 Package: matrixStats
-Version: 1.6.0
+Version: 1.6.0-9000
 Depends:
   R (>= 3.4.0)
 Suggests:
