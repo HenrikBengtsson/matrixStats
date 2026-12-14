@@ -84,6 +84,23 @@ Z2 <- colAvgsPerRowSet(X, W = W, S = S, FUN = colWeightedMeans)
 print(Z2)
 
 # - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Weighted FUN() must receive 'W' subset to each set's columns / rows
+# - - - - - - - - - - - - - - - - - - - - - - - - - -
+rowWMean <- function(x, W, ...) rowSums(x * W) / rowSums(W)
+Z <- rowAvgsPerColSet(X, W = W, S = S, FUN = rowWMean)
+Z0 <- cbind(s1 = rowWMean(X[, S[, 1L]], W[, S[, 1L]]),
+            s2 = rowWMean(X[, S[, 2L]], W[, S[, 2L]]),
+            s3 = rowWMean(X[, S[, 3L]], W[, S[, 3L]]))
+stopifnot(identical(drop(Z), Z0))
+
+colWMean <- function(x, W, ...) colSums(x * W) / colSums(W)
+Z <- colAvgsPerRowSet(X, W = W, S = S, FUN = colWMean)
+Z0 <- rbind(s1 = colWMean(X[S[, 1L], ], W[S[, 1L], ]),
+            s2 = colWMean(X[S[, 2L], ], W[S[, 2L], ]),
+            s3 = colWMean(X[S[, 3L], ], W[S[, 3L], ]))
+stopifnot(identical(drop(Z), Z0))
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - -
 # Result should always be a matrix, including when nrow(X) <= 1
 # (https://github.com/HenrikBengtsson/matrixStats/issues/108)
 # - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -137,3 +154,16 @@ X <- matrix(numeric(0), nrow = 0, ncol = 8)
 Z0 <- rowAvgsPerColSet(X, S = S, FUN = rowMeans2)
 Z0_ref <- matrix(numeric(0), nrow = 0, ncol = ncol(S))
 stopifnot(identical(Z0, Z0_ref))
+
+
+## No sets, i.e. 'S' has zero columns
+X <- matrix(1:12, nrow = 3L, ncol = 4L)
+S <- matrix(1:4, nrow = 2L)
+S0 <- S[, 0L, drop = FALSE]
+for (n in 0:3) {
+  Xn <- X[seq_len(n), , drop = FALSE]
+  Z <- rowAvgsPerColSet(Xn, S = S0)
+  stopifnot(identical(dim(Z), c(n, 0L)))
+  Z <- colAvgsPerRowSet(t(Xn), S = S0)
+  stopifnot(identical(dim(Z), c(0L, n)))
+}

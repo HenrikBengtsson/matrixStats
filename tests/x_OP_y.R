@@ -1,6 +1,6 @@
 library("matrixStats")
 
-x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
+x_OP_y_R <- function(x, y, OP, commute = FALSE, na.rm = FALSE) {
   if (na.rm) {
     xnok <- is.na(x)
     ynok <- is.na(y)
@@ -16,13 +16,23 @@ x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
     y[ynok] <- unit
   }
 
-  ans <- switch(OP,
-    "+" = x + y,
-    "-" = x - y,
-    "*" = x * y,
-    "/" = x / y,
-    stop("Unknown 'OP' operator: ", OP)
-  )
+  if (commute) {
+    ans <- switch(OP,
+      "+" = y + x,
+      "-" = y - x,
+      "*" = y * x,
+      "/" = y / x,
+      stop("Unknown 'OP' operator: ", OP)
+    )
+  } else {
+    ans <- switch(OP,
+      "+" = x + y,
+      "-" = x - y,
+      "*" = x * y,
+      "/" = x / y,
+      stop("Unknown 'OP' operator: ", OP)
+    )
+  }
 
   if (na.rm) {
     ans[anok] <- NA_real_
@@ -33,8 +43,8 @@ x_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
 
 
 
-t_tx_OP_y_R <- function(x, y, OP, na.rm = FALSE) {
-  t(x_OP_y_R(x = t(x), y = y, OP = OP, na.rm = na.rm))
+t_tx_OP_y_R <- function(x, y, OP, commute = FALSE, na.rm = FALSE) {
+  t(x_OP_y_R(x = t(x), y = y, OP = OP, commute = commute, na.rm = na.rm))
 }
 
 
@@ -47,18 +57,20 @@ y <- 1:nrow(x)
 storage.mode(y) <- storage.mode(x)
 
 for (OP in c("+", "-", "*", "/")) {
-  for (na.rm in c(FALSE, TRUE)) {
-    cat(sprintf("OP = '%s', na.rm = %s\n", OP, na.rm))
+  for (commute in c(FALSE, TRUE)) {
+    for (na.rm in c(FALSE, TRUE)) {
+      cat(sprintf("OP = '%s', commute = %s, na.rm = %s\n", OP, commute, na.rm))
 
-    a0 <- x_OP_y_R(x, y, OP, na.rm = na.rm)
-    a1 <- x_OP_y(x, y, OP, na.rm = na.rm)
-    str(a1)
-    stopifnot(all.equal(a1, a0))
+      a0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      a1 <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      str(a1)
+      stopifnot(all.equal(a1, a0))
 
-    b0 <- t_tx_OP_y_R(x, y, OP, na.rm = na.rm)
-    b1 <- t_tx_OP_y(x, y, OP, na.rm = na.rm)
-    str(b1)
-    stopifnot(all.equal(b1, b0))
+      b0 <- t_tx_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      b1 <- t_tx_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      str(b1)
+      stopifnot(all.equal(b1, b0))
+    }
   }
 }
 
@@ -80,17 +92,19 @@ for (which in c("x", "y", "both")) {
   }
 
   for (OP in c("+", "-", "*", "/")) {
-    for (na.rm in c(FALSE, TRUE)) {
-      cat(sprintf("OP = '%s', na.rm = %s\n", OP, na.rm))
-      a0 <- x_OP_y_R(x, y, OP, na.rm = na.rm)
-      a1 <- x_OP_y(x, y, OP, na.rm = na.rm)
-      str(a1)
-      stopifnot(all.equal(a1, a0))
+    for (commute in c(FALSE, TRUE)) {
+      for (na.rm in c(FALSE, TRUE)) {
+        cat(sprintf("OP = '%s', commute = %s, na.rm = %s\n", OP, commute, na.rm))
+        a0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+        a1 <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+        str(a1)
+        stopifnot(all.equal(a1, a0))
 
-      b0 <- t_tx_OP_y_R(x, y, OP, na.rm = na.rm)
-      b1 <- t_tx_OP_y(x, y, OP, na.rm = na.rm)
-      str(b1)
-      stopifnot(all.equal(b1, b0))
+        b0 <- t_tx_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+        b1 <- t_tx_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+        str(b1)
+        stopifnot(all.equal(b1, b0))
+      }
     }
   }
 }
@@ -105,18 +119,20 @@ y <- 1:ncol(x)
 storage.mode(y) <- storage.mode(x)
 
 for (OP in c("+", "-", "*", "/")) {
-  for (na.rm in c(FALSE, TRUE)) {
-    cat(sprintf("OP = '%s', na.rm = %s\n", OP, na.rm))
+  for (commute in c(FALSE, TRUE)) {
+    for (na.rm in c(FALSE, TRUE)) {
+      cat(sprintf("OP = '%s', commute = %s, na.rm = %s\n", OP, commute, na.rm))
 
-    a0 <- x_OP_y_R(x, y, OP, na.rm = na.rm)
-    a1 <- x_OP_y(x, y, OP, na.rm = na.rm)
-    str(a1)
-    stopifnot(all.equal(a1, a0))
+      a0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      a1 <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      str(a1)
+      stopifnot(all.equal(a1, a0))
 
-    b0 <- t_tx_OP_y_R(x, y, OP, na.rm = na.rm)
-    b1 <- t_tx_OP_y(x, y, OP, na.rm = na.rm)
-    str(b1)
-    stopifnot(all.equal(b1, b0))
+      b0 <- t_tx_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+      b1 <- t_tx_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+      str(b1)
+      stopifnot(all.equal(b1, b0))
+    }
   }
 }
 
@@ -141,16 +157,76 @@ for (x in xs) {
       str(list(x = x, y = y))
 
       for (OP in c("+", "-", "*", "/")) {
-        for (na.rm in c(FALSE, TRUE)) {
-          cat(sprintf("mode = '%s', OP = '%s', na.rm = %s\n", mode, OP, na.rm))
-          suppressWarnings({
-            z0 <- x_OP_y_R(x, y, OP, na.rm = na.rm)
-            z <- x_OP_y(x, y, OP, na.rm = na.rm)
-          })
-          str(z)
-          stopifnot(all.equal(z, z0))
+        for (commute in c(FALSE, TRUE)) {
+          for (na.rm in c(FALSE, TRUE)) {
+            cat(sprintf("mode = '%s', OP = '%s', commute = %s, na.rm = %s\n", mode, OP, commute, na.rm))
+            suppressWarnings({
+              z0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+              z <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+            })
+            str(z)
+            stopifnot(all.equal(z, z0))
+          }
         }
       }
     } # for (mode ...)
   } # for (y ...)
 } # for (x ...)
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Non-integer doubles combined with integers
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+xd <- matrix(c(1.5, 2.5, NA_real_, 4.5), nrow = 2L)
+xi <- matrix(c(1L, 2L, NA_real_, 4L), nrow = 2L)
+for (args in list(list(x = xd, y = 1:2), list(x = xi, y = c(1.5, NA_real_)))) {
+  x <- args$x
+  y <- args$y
+  for (OP in c("+", "-", "*", "/")) {
+    for (commute in c(FALSE, TRUE)) {
+      for (na.rm in c(FALSE, TRUE)) {
+        cat(sprintf("mode = '%s', OP = '%s', commute = %s, na.rm = %s\n",
+                    storage.mode(x), OP, commute, na.rm))
+        a0 <- x_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+        a1 <- x_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+        stopifnot(all.equal(a1, a0))
+
+        b0 <- t_tx_OP_y_R(x, y, OP, commute = commute, na.rm = na.rm)
+        b1 <- t_tx_OP_y(x, y, OP, commute = commute, na.rm = na.rm)
+        stopifnot(all.equal(b1, b0))
+      }
+    }
+  }
+}
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Operator specified as an integer
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+x <- matrix(c(1.5, 2.5, 3.5, 4.5), nrow = 2L)
+y <- c(2, 3)
+OPs <- c("+", "-", "*", "/")
+for (op in seq_along(OPs)) {
+  stopifnot(
+    identical(x_OP_y(x, y, OP = op), x_OP_y(x, y, OP = OPs[op])),
+    identical(t_tx_OP_y(x, y, OP = op), t_tx_OP_y(x, y, OP = OPs[op]))
+  )
+}
+
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# Integer overflow
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+x <- matrix(c(.Machine$integer.max, .Machine$integer.max, 1L, 1L), nrow = 2L)
+expected <- suppressWarnings(x + 1L)
+for (fcn in list(x_OP_y, t_tx_OP_y)) {
+  for (commute in c(FALSE, TRUE)) {
+    for (na.rm in c(FALSE, TRUE)) {
+      res <- tryCatch(fcn(x, 1L, OP = "+", commute = commute, na.rm = na.rm),
+                      warning = identity)
+      stopifnot(inherits(res, "warning"))
+      z <- suppressWarnings(fcn(x, 1L, OP = "+", commute = commute, na.rm = na.rm))
+      stopifnot(identical(z, expected))
+    }
+  }
+}

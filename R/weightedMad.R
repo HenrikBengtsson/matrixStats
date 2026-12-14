@@ -35,8 +35,25 @@
 #' @export
 weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
                         constant = 1.4826, center = NULL, ...) {
+  # Argument 'constant':
+  if (length(constant) != 1L)
+    stop(sprintf("Argument '%s' is not a scalar: %.0f", "constant", length(constant)))
+  if (!is.numeric(constant))
+    stop(sprintf("Argument '%s' is not numeric: %s", "constant", mode(constant)))
+
+  # Argument 'center':
+  if (!is.null(center) && length(center) != 1L)
+    stop(sprintf("Argument '%s' is not a scalar or NULL: %.0f", "center", length(center)))
+  if (!is.null(center)) {
+    ## https://github.com/HenrikBengtsson/matrixStats/issues/187
+    centerOnUse("weightedMad")
+  }
+
+
   # No weights? Fall back to non-weighted method.
   if (is.null(w)) {
+    # Apply subset on x
+    if (!is.null(idxs)) x <- x[idxs]
     if (is.null(center)) center <- median(x, na.rm = na.rm)
     return(mad(x, center = center, constant = constant, na.rm = na.rm, ...))
   }
@@ -51,17 +68,6 @@ weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
     # Apply subset on w
     w <- w[idxs]
   }
-
-  # Argument 'constant':
-  if (length(constant) != 1L)
-    stop(sprintf("Argument '%s' is not a scalar: %.0f", "constant", length(constant)))
-  if (!is.numeric(constant))
-    stop(sprintf("Argument '%s' is not numeric: %s", "constant", mode(constant)))
-
-  # Argument 'center':
-  if (!is.null(center) && length(center) != 1L)
-    stop(sprintf("Argument '%s' is not a scalar or NULL: %.0f", "center", length(center)))
-
 
   # Apply subset on x
   if (!is.null(idxs)) {
@@ -124,9 +130,6 @@ weightedMad <- function(x, w = NULL, idxs = NULL, na.rm = FALSE,
   # Estimate the mean?
   if (is.null(center)) {
     center <- weightedMedian(x, w = w, na.rm = NA)
-  } else {
-    ## https://github.com/HenrikBengtsson/matrixStats/issues/187
-    centerOnUse("weightedMad")
   }
 
   # Estimate the standard deviation

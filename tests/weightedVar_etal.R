@@ -80,3 +80,10 @@ for (name in names(fcns)) {
 
   cat(sprintf("%s()...DONE\n", name))
 } # for (name ...)
+
+
+## weightedMad() with 'idxs' and without weights
+x <- c(1, 2, 4, 100, 1000)
+for (idxs in list(1:3, c(5L, 1L), -1L, c(TRUE, FALSE, TRUE, FALSE, TRUE))) {
+  stopifnot(all.equal(weightedMad(x, idxs = idxs), mad(x[idxs])))
+}
